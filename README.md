@@ -87,21 +87,21 @@ The GitHub workflow checks public repositories, arXiv, MathOverflow, Mathematics
 
 <!-- ANAXIA:RADAR:START -->
 
-**Public metadata capture · 2026\-11\-30T10:31:59\+00:00**
+**Public metadata capture · 2026\-11\-30T23:37:41\+00:00**
 
 | Repositories | Papers | Community questions | Blog posts | Review candidates | Sources refreshed |
 | ---: | ---: | ---: | ---: | ---: | ---: |
-| 529 | 110 | 80 | 16 | 13 | 8 |
+| 528 | 105 | 80 | 16 | 9 | 10 |
 
 Configured, bounded sources; candidate language and community answer flags do not establish that a conjecture is open or solved.
 
-Coverage: 2 source(s) stale/unavailable; 9 source(s) reached a limit or reported incomplete results.
+Coverage: 0 source(s) stale/unavailable; 9 source(s) reached a limit or reported incomplete results.
 
 **Latest review candidates**
 
-- [Cycles and Symmetries of Non\-Transitive Dice with Minimal and Uniform Winning Advantages](https://arxiv.org/abs/2610.40321v3) — reported open candidate; review required.
-- [Pietsch's favourite problem on singular traces](https://arxiv.org/abs/2611.34559v1) — reported open candidate; review required.
-- [On infinite torsion of abelian varieties over large algebraic fields of positive characteristic](https://arxiv.org/abs/2611.34528v1) — reported open candidate; review required.
+- [The weighted Böttcher\-Wenzel inequality: cases of equality and a Ky Fan norm form](https://arxiv.org/abs/2611.28196v3) — reported open candidate; review required.
+- [Arithmetic normality and pseudorandomness of $p$\-adic scaling maps](https://arxiv.org/abs/2611.37793v1) — reported open candidate; review required.
+- [Randomized versus deterministic optimization for convex and symmetric input classes](https://arxiv.org/abs/2611.37642v1) — reported open candidate; review required.
 
 [Full research radar](docs/RESEARCH-RADAR.md) · [Machine-readable snapshot](data/research-radar.json)
 
