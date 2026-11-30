@@ -1,11 +1,11 @@
 {
-  "captured_at_utc": "2026-11-29T17:49:13.543085+00:00",
+  "captured_at_utc": "2026-11-30T00:11:24.427274+00:00",
   "repositories": [
     {
       "upstream": "leanprover-community/mathlib4",
       "path": "mathematics/mathlib4",
       "role": "formal mathematical library",
-      "commit": "c042a7bf6001deb9020469883c42fef0c35024be",
+      "commit": "98f3735536eaaf5893fe84b2281de25724fbb342",
       "default_branch": "master"
     },
     {
@@ -26,14 +26,14 @@
       "upstream": "gap-system/gap",
       "path": "mathematics/gap",
       "role": "computational discrete algebra",
-      "commit": "7526cf41595def4e95b47b883a4a29b2041c79d0",
+      "commit": "45951bd4c4c613a24ff41cfa88e1c59fe592331e",
       "default_branch": "master"
     },
     {
       "upstream": "creelie/eBLLM",
       "path": "engines/anaxia",
       "role": "construction engine and public research source catalogue",
-      "commit": "5bca168e6491d8d551d83e74472b2747cb5e71b2",
+      "commit": "87336e0385457df1305c6be2af99129be056e2db",
       "default_branch": "main"
     },
     {
