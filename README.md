@@ -87,11 +87,11 @@ The GitHub workflow checks public repositories, arXiv, MathOverflow, Mathematics
 
 <!-- ANAXIA:RADAR:START -->
 
-**Public metadata capture · 2026\-11\-30T23:37:41\+00:00**
+**Public metadata capture · 2026\-12\-01T16:33:02\+00:00**
 
 | Repositories | Papers | Community questions | Blog posts | Review candidates | Sources refreshed |
 | ---: | ---: | ---: | ---: | ---: | ---: |
-| 528 | 105 | 80 | 16 | 9 | 10 |
+| 529 | 114 | 80 | 16 | 12 | 10 |
 
 Configured, bounded sources; candidate language and community answer flags do not establish that a conjecture is open or solved.
 
@@ -99,9 +99,9 @@ Coverage: 0 source(s) stale/unavailable; 9 source(s) reached a limit or reported
 
 **Latest review candidates**
 
-- [The weighted Böttcher\-Wenzel inequality: cases of equality and a Ky Fan norm form](https://arxiv.org/abs/2611.28196v3) — reported open candidate; review required.
-- [Arithmetic normality and pseudorandomness of $p$\-adic scaling maps](https://arxiv.org/abs/2611.37793v1) — reported open candidate; review required.
-- [Randomized versus deterministic optimization for convex and symmetric input classes](https://arxiv.org/abs/2611.37642v1) — reported open candidate; review required.
+- [A proof of Minh's conjecture](https://arxiv.org/abs/2611.41902v1) — reported open candidate; review required.
+- [An Optimal Interior $C^\{2,β\}$ Estimate for the Complex Monge\-Ampère Equation](https://arxiv.org/abs/2611.41865v1) — reported open candidate; review required.
+- [Auslander\-Reiten translation and the representation dimension of tame algebras](https://arxiv.org/abs/2611.41684v1) — reported open candidate; review required.
 
 [Full research radar](docs/RESEARCH-RADAR.md) · [Machine-readable snapshot](data/research-radar.json)
 
