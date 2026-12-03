@@ -1,39 +1,39 @@
 {
-  "captured_at_utc": "2026-12-02T10:49:31.466264+00:00",
+  "captured_at_utc": "2026-12-03T13:21:20.813893+00:00",
   "repositories": [
     {
       "upstream": "leanprover-community/mathlib4",
       "path": "mathematics/mathlib4",
       "role": "formal mathematical library",
-      "commit": "d57c5c8635ee4661fcf7e2ba62780b4e10acdf89",
+      "commit": "81f44aafd59c559a5f0474bfed4f95187cd79b39",
       "default_branch": "master"
     },
     {
       "upstream": "sympy/sympy",
       "path": "mathematics/sympy",
       "role": "symbolic algebra",
-      "commit": "d2b1ed3c02a081e054d83575a25c81b6c89d7129",
+      "commit": "8ad83882d2eb6f01594c8fbf91d1f480ff69808a",
       "default_branch": "master"
     },
     {
       "upstream": "flintlib/flint",
       "path": "mathematics/flint",
       "role": "exact and rigorous arithmetic",
-      "commit": "7ba1360cd9a71a7a3e226c267dd713ab30e1d410",
+      "commit": "5b0b5bef3f04e624da914704a287c7279e526773",
       "default_branch": "main"
     },
     {
       "upstream": "gap-system/gap",
       "path": "mathematics/gap",
       "role": "computational discrete algebra",
-      "commit": "d761ad4985cdd368f513b0b998b666a0ceae5cea",
+      "commit": "b390c3bf785efb8674db9c5c87aa816fc95595ac",
       "default_branch": "master"
     },
     {
       "upstream": "creelie/eBLLM",
       "path": "engines/anaxia",
       "role": "construction engine and public research source catalogue",
-      "commit": "560200cbce3d25f3eb3f0d9bf3bb815622d9076c",
+      "commit": "b01a87074390e492ef6755516c8df39dd37d0396",
       "default_branch": "main"
     },
     {
@@ -49,7 +49,7 @@
       "upstream": "harmonic-ai/aristotle",
       "path": "engines/aristotle",
       "role": "optional hosted code-verification client; current API is not a pure-mathematics or Lean verification service",
-      "commit": "36b7809a336fb8d17f64311b9440483672ff9774",
+      "commit": "b122f1cb4d00be5b0e05ffb2f5a20659e36ad0f1",
       "default_branch": "main",
       "license_note": "Proprietary Aristotle API terms, with MIT-licensed vendored tomli; source retained unmodified."
     },
