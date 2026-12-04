@@ -90,6 +90,18 @@ class ResearchRadarTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             radar.read_blog(spec, lambda _: body.replace(b'https://terrytao.wordpress.com/2026', b'https://evil.test/2026'))
 
+    def test_excluded_keywords_drop_repositories_by_name_or_topic(self):
+        cfg = config(per_page=5)
+        cfg['exclude_keywords'] = ['celestial']
+        rows = [repo(1, 'example/celestial-infrared'), repo(2, 'example/shadow', topics=['celestial-holography']),
+                repo(3, 'example/hodge-closure', description='Lean closure of the Hodge argument')]
+        snapshot = radar.refresh(cfg, fetch=lambda _: json.dumps(rows), now=NOW)
+        self.assertEqual([x['name'] for x in snapshot['repositories']], ['example/hodge-closure'])
+        self.assertEqual(snapshot['summary']['repositories'], 1)
+        cfg['exclude_keywords'] = ['']
+        with self.assertRaises(ValueError):
+            radar.validate_config(cfg)
+
     def test_bounded_gzip_and_deflate_decoding(self):
         raw = b'{"items": []}'
         self.assertEqual(radar.decompress_body(gzip.compress(raw)), raw)

@@ -211,6 +211,9 @@ def validate_config(config):
             kind = 'questions' if provider == 'stackexchange' else 'feed'
             specs.append({'key': provider + ':' + kind + ':' + digest, 'provider': provider, 'kind': kind,
                           'query': entry, 'per_page': size, 'max_pages': pages})
+    words = config.get('exclude_keywords', [])
+    if not isinstance(words, list) or len(words) > 20 or not all(isinstance(x, str) and 1 <= len(x.strip()) <= 64 for x in words):
+        raise ValueError('exclude_keywords must list at most 20 words of 1 to 64 characters')
     if not specs:
         raise ValueError('At least one public research source is required')
     if len({spec['key'] for spec in specs}) != len(specs):
@@ -472,6 +475,16 @@ def candidates_for(papers):
     return sorted(candidates, key=lambda x: (x['paper_updated_at'], x['id']), reverse=True)
 
 
+def excluded(entry, words):
+    """True when a configured keyword occurs in the record's name, text or topics."""
+    if not words:
+        return False
+    fields = [entry.get(key) or '' for key in ('name', 'description', 'abstract', 'title', 'url')]
+    fields += list(entry.get('topics') or [])
+    text = ' '.join(str(x) for x in fields).lower()
+    return any(word.strip().lower() in text for word in words)
+
+
 def refresh(config, previous=None, fetch=None, now=None, mode='live'):
     """Return a complete snapshot in memory; raise before writes on total failure."""
     specs = validate_config(config)
@@ -528,6 +541,9 @@ def refresh(config, previous=None, fetch=None, now=None, mode='live'):
     if not successes:
         errors = '; '.join(x['key'] + ': ' + x['error'] for x in sources)
         raise RuntimeError('No research source refreshed; existing files were preserved. ' + errors)
+    words = config.get('exclude_keywords', [])
+    for source in sources:
+        source['entries'] = [entry for entry in source['entries'] if not excluded(entry, words)]
     records = {}
     for source in sources:
         for entry in source['entries']:

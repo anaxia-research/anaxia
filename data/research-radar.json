@@ -3186,22 +3186,6 @@
           "license": "MIT"
         },
         {
-          "id": "github:1458142716",
-          "provider": "github",
-          "kind": "repository",
-          "name": "anaxia-research/celestial-infrared-stability",
-          "url": "https://github.com/anaxia-research/celestial-infrared-stability",
-          "description": "Celestial holography research: Mellin residues, soft-log recovery, and reproducible dimensional checks.",
-          "updated_at": "2026-11-14T22:09:38Z",
-          "pushed_at": "2026-11-16T23:12:39Z",
-          "default_branch": "main",
-          "stars": 0,
-          "archived": false,
-          "fork": false,
-          "topics": [],
-          "license": ""
-        },
-        {
           "id": "github:1458197843",
           "provider": "github",
           "kind": "repository",
@@ -4477,31 +4461,6 @@
             "workspace"
           ],
           "license": "MPL-2.0"
-        },
-        {
-          "id": "github:1257864963",
-          "provider": "github",
-          "kind": "repository",
-          "name": "GoldenPhysicsProject/GPPVerify",
-          "url": "https://github.com/GoldenPhysicsProject/GPPVerify",
-          "description": "Lean 4 + Mathlib formalization of shadow holography: the involution s ↦ 1 − conj(s) / Δ ↦ 2 − Δ as an exact dictionary between arithmetic and celestial scattering. Kernel-checked, 0 sorry, 0 axioms; open steps named, not assumed.",
-          "updated_at": "2026-11-12T07:06:59Z",
-          "pushed_at": "2026-12-04T07:03:17Z",
-          "default_branch": "main",
-          "stars": 2,
-          "archived": false,
-          "fork": false,
-          "topics": [
-            "celestial-holography",
-            "formal-verification",
-            "lean4",
-            "mathematical-physics",
-            "mathlib",
-            "riemann-hypothesis",
-            "theorem-proving",
-            "zeta-function"
-          ],
-          "license": "Apache-2.0"
         },
         {
           "id": "github:1261993071",
@@ -18519,35 +18478,6 @@
       "observed_at_utc": "2026-12-04T09:16:00+00:00"
     },
     {
-      "id": "github:1257864963",
-      "provider": "github",
-      "kind": "repository",
-      "name": "GoldenPhysicsProject/GPPVerify",
-      "url": "https://github.com/GoldenPhysicsProject/GPPVerify",
-      "description": "Lean 4 + Mathlib formalization of shadow holography: the involution s ↦ 1 − conj(s) / Δ ↦ 2 − Δ as an exact dictionary between arithmetic and celestial scattering. Kernel-checked, 0 sorry, 0 axioms; open steps named, not assumed.",
-      "updated_at": "2026-11-12T07:06:59Z",
-      "pushed_at": "2026-12-04T07:03:17Z",
-      "default_branch": "main",
-      "stars": 2,
-      "archived": false,
-      "fork": false,
-      "topics": [
-        "celestial-holography",
-        "formal-verification",
-        "lean4",
-        "mathematical-physics",
-        "mathlib",
-        "riemann-hypothesis",
-        "theorem-proving",
-        "zeta-function"
-      ],
-      "license": "Apache-2.0",
-      "sources": [
-        "github:query:14e8d08cbf934397"
-      ],
-      "observed_at_utc": "2026-12-04T09:16:00+00:00"
-    },
-    {
       "id": "github:1261993071",
       "provider": "github",
       "kind": "repository",
@@ -25906,26 +25836,6 @@
       "fork": false,
       "topics": [],
       "license": "MIT",
-      "sources": [
-        "github:owner:anaxia-research"
-      ],
-      "observed_at_utc": "2026-12-04T09:16:00+00:00"
-    },
-    {
-      "id": "github:1458142716",
-      "provider": "github",
-      "kind": "repository",
-      "name": "anaxia-research/celestial-infrared-stability",
-      "url": "https://github.com/anaxia-research/celestial-infrared-stability",
-      "description": "Celestial holography research: Mellin residues, soft-log recovery, and reproducible dimensional checks.",
-      "updated_at": "2026-11-14T22:09:38Z",
-      "pushed_at": "2026-11-16T23:12:39Z",
-      "default_branch": "main",
-      "stars": 0,
-      "archived": false,
-      "fork": false,
-      "topics": [],
-      "license": "",
       "sources": [
         "github:owner:anaxia-research"
       ],
@@ -36263,7 +36173,7 @@
     }
   ],
   "summary": {
-    "repositories": 526,
+    "repositories": 524,
     "papers": 111,
     "candidates": 14,
     "questions": 80,

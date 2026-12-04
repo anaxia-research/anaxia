@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="docs/assets/anaxia-hero.png">
-  <img src="docs/assets/anaxia-hero.gif" alt="anaxia. Mathematical research with local models and exact certificates." width="100%">
+  <img src="docs/assets/anaxia-hero.gif" alt="anaxia. Mathematical research with exact certificates." width="100%">
 </picture>
 
 <p align="center">
@@ -9,11 +9,92 @@
 
 # anaxia
 
-anaxia studies mathematical conjectures using exact arithmetic, reproducible experiments, and optional model proposals. Each result records the statement, its domain, and the evidence a reader can check. The exact tools run on Python's standard library with no model or API key.
+anaxia is the research engine of the [eBLLM](https://github.com/anaxia-research/eBLLM) project, built and maintained by **Deep Bhattacharjee**. It keeps every construction as a route with its input, its output and the obligations it must discharge, and checks finite statements in exact rational arithmetic. Its three main programmes are the **Yang–Mills mass gap**, the **Hodge conjecture** and the **Riemann hypothesis**.
 
-[Get started](#get-started) · [ann workbench](#ann-research-workbench) · [Research targets](#research-targets) · [Research radar](#research-radar) · [Model setup](docs/MODELS.md) · [Paper audits](docs/PAPER-AUDIT.md)
+[Main programmes](#main-programmes) · [Bhattacharjee constructions](#bhattacharjee-constructions) · [New mathematics and the conjectures it serves](#new-mathematics-and-the-conjectures-it-serves) · [Get started](#get-started) · [Research radar](#research-radar) · [eBLLM](https://github.com/anaxia-research/eBLLM)
 
 [![Workspace checks](https://github.com/anaxia-research/anaxia/actions/workflows/checks.yml/badge.svg)](https://github.com/anaxia-research/anaxia/actions/workflows/checks.yml) [![Research radar](https://github.com/anaxia-research/anaxia/actions/workflows/research-radar.yml/badge.svg)](https://github.com/anaxia-research/anaxia/actions/workflows/research-radar.yml)
+
+## Main programmes
+
+| Programme | Paper | Formal checks | What the paper proves | What is still open |
+| --- | --- | --- | --- | --- |
+| Yang–Mills existence and mass gap | [Proof of the Yang–Mills Gap from a Finite-Volume Bound](https://doi.org/10.20944/preprints202611.1282.v3) (Preprints 202611.1282) | [4y-m](https://github.com/anaxia-research/4y-m) | A mass gap for four-dimensional SU(2) Yang–Mills theory in every Wightman continuum limit along the asymptotic-freedom tuning, from one pressure bound on one box of fixed physical size; the bound itself on the strong-coupling side and on part of the first strip | The bound on the rest of the first strip, 1/3 < β ≤ 0.600203, which is reduced to the linked polymers with two meeting points |
+| Hodge conjecture | [Hodge Conjecture for Abelian Varieties](https://doi.org/10.20944/preprints202602.0462.v8) (Preprints 202602.0462) | [fermat-hodge-](https://github.com/anaxia-research/fermat-hodge-) | Hodge classes on powers of K3 surfaces and abelian varieties reduced to two statements (F2) and (F3′); the Bhattacharjee mirror criterion: a mirror stamp at one CM point gives every Weil class on abelian sixfolds of Weil type | The construction of a mirror stamp, and (F3′) |
+| Riemann hypothesis | [Proof of the Riemann, Generalized Riemann and Extended Riemann Hypotheses over ℚ<sup>cm</sup>](https://doi.org/10.20944/preprints202606.1350.v7) (Preprints 202606.1350) | [liouville-energy-rh](https://github.com/anaxia-research/liouville-energy-rh) | RH and GRH for Dirichlet L-functions through the window theorem of L. Alpöge's announced Lean 4 formalisation, written out in full; the extended Riemann hypothesis for abelian fields and for Hecke and Artin L-functions of totally real and CM fields | The extended Riemann hypothesis for every number field |
+
+Each paper states which of its steps are theorems and which are hypotheses. The Lean repositories check the arithmetic and the finite combinatorics of the papers, report their axioms, and name each theorem in the tables below.
+
+## Bhattacharjee constructions
+
+Every row below is a construction of Deep Bhattacharjee used in one of the papers. "Origin" says whether the idea is his own or whose idea he started from. "Lean" gives the theorem names, or says that the construction is new mathematics that is proved in the paper and not formalised.
+
+### Yang–Mills mass gap · [paper](https://doi.org/10.20944/preprints202611.1282.v3) · [Lean](https://github.com/anaxia-research/4y-m)
+
+| Author | Construction | How it is built | Origin | Lean | Aimed at |
+| --- | --- | --- | --- | --- | --- |
+| Deep Bhattacharjee | Bhattacharjee's quasi-heat flow (Appendix P) | Follows the spin coefficients of the Wilson weight as the coupling moves, by a diffusion on the spins with a wall below spin 0; a heat flow in form and its reverse in effect, carrying the smooth weights of strong coupling to the rough weights of weak coupling | His own; the form is that of the heat flow on SU(2) | `YangMills.QuasiHeatFlow.quasi_heat_flow`, `YangMills.QuasiHeatFlow.clebsch_gordan_wall`, `YangMills.QuasiHeatFlow.leak_sum`, `YangMills.QuasiHeatFlow.heat_damps`; the smearing kernel and the transfer functor: New mathematics, not formalised in Lean; proved in the paper | Weak coupling, where the gap is still open |
+| Deep Bhattacharjee | Quasi-Lee–Yang zeros | The vortex fugacity, the nodes and antinodes of the Lee–Yang circle, a knotted vortex tube bounding a solid trefoil, and the conditions Z\* and +Z\* that turn the one-cube datum into zero-free regions of the complex coupling | After the Lee–Yang circle theorem | `YangMills.QuasiLeeYang.stack_on_line`, `YangMills.QuasiLeeYang.vieta_norm` | Zero-free regions, the one-cube datum |
+| Deep Bhattacharjee | Bhattacharjee's surgery | A closed polymer is read as a surface; where it touches itself along a link it is cut, and the seam factor 2<sup>m</sup>/(m+1)! of the Haar measure pays for the cut | His own invention | `YangMills.Surgery.c_submul`, `YangMills.Surgery.seam_prod`; the pairing bound and the lift to one more dimension: New mathematics, not formalised in Lean; proved in the paper | The first strip, reduced to the polymers the surgery does not separate |
+| Deep Bhattacharjee | Bhattacharjee's gluing of pieces | A self-touching surface is read through the region it bounds, split into small pieces and glued back with a weight at each cut that depends only on its size | His own refinement of the surgery | `YangMills.Gluing.seam_count`, `YangMills.Gluing.link_count` | Fat and thin self-touching surfaces |
+| Deep Bhattacharjee | Stars and dense sites | The 24 plaquettes at a site, their partitions into triangles of signed unit vectors, and the minimal dense supports | His own | `YangMills.DenseSites.triangle_partitions`, `YangMills.DenseSites.partial_star_min` | The second rung |
+| Deep Bhattacharjee | Seam paying, three sheets, corner graphs, cut and tree of pieces | An exploration in which each new seam pays for itself; the corner graphs at a site where seams meet; the cut at the seams away from a meeting point, with the pieces hung on a tree | His own | `YangMills.SeamPay.phi_le_one`, `YangMills.ThreeSheets.sixcycle_total`, `YangMills.MeetingPoint.seam_component`, `YangMills.AllMeet.four_over_eta`, `YangMills.MeetingNodes.nodes_iso` | Polymers with one meeting point |
+| Deep Bhattacharjee | Bhattacharjee's junction split | Two loops crossing at two junctions part into two closed curves at most half a loop apart; blocks with a meeting point become hubs of the tree of pieces | His own | `YangMills.JunctionSplit.split_conds`, `YangMills.JunctionSplit.split_hub_mono` | Polymers whose blocks hold one meeting site |
+| Deep Bhattacharjee | Residual route and the reverse force | A longer base box pays for the polymers that wrap around it; one step of the orbit is split into a doubling and a passage through the couplings | His own | `YangMills.LongBaseBox.wrap_long`, `YangMills.StepEnergy.width_bound` | The orbit bound at the end of the first strip |
+| Deep Bhattacharjee | Surface patches and continuation by cubes | Character formula for an orientable patch with boundary loops; cube moves multiply the weight by a fixed factor | His own | `YangMills.CubeContinuations.family1` | Near-dense supports |
+| Deep Bhattacharjee | Two static sources and the flux sheet | The flux between two Polyakov loops written as a background chain plus a closed ripple, compensated against a centre vortex | His own | `YangMills.TwoSources.compensation_final` | Confinement of static sources |
+| Deep Bhattacharjee | Bhattacharjee's level matching (Appendix R) | A matching of the levels of a cube with those of its blocked image, with remainder ε, gives Tr A<sup>2m</sup> ≤ e<sup>ε</sup> Tr B<sup>m</sup> | His own | `YangMills.ClosureConjecture.matched_trace` | The refinement bound (R) |
+| Deep Bhattacharjee | Bhattacharjee's mirror inequality | Reflection positivity through a plane between two halves of a torus compares boxes of different lengths at one coupling | After Osterwalder–Seiler reflection positivity | `YangMills.Mirror.mirror_sq` | Comparison of box lengths |
+| Deep Bhattacharjee | Bhattacharjee's torch | The incompatible polymers of a closed polymer bounded by a partition function instead of an exponential | After the Fernández–Procacci criterion | `YangMills.FenceFlow.fp_target`; its application to the first step: New mathematics, not formalised in Lean; proved in the paper | The far second meeting point |
+| Deep Bhattacharjee | Bhattacharjee's perforated grid | The hyperplanes between two meeting points are a grid and the support passes through its holes along cycles | His own | `YangMills.FenceFlow.section_weights`; the sections lemma: New mathematics, not formalised in Lean; proved in the paper | The far second meeting point |
+| Deep Bhattacharjee | Bhattacharjee's fence flow | The fence between the exactly weighed part and the rest is pushed outward while that shortens it, and stops at a neck | After Perelman's curve shortening and his cutting of the Ricci flow at necks | `YangMills.FenceFlow.fence_submodular`, `YangMills.FenceFlow.exists_block` | The far second meeting point |
+| Deep Bhattacharjee | Bhattacharjee's neck surgery | The support is cut at a thin neck and each side is capped by one plaquette, leaving two supports with one meeting point each | After Perelman's Ricci flow with surgery | `YangMills.NeckSurgery.size_bound`, `YangMills.NeckSurgery.one_point_parts` | The far second meeting point |
+| Deep Bhattacharjee | Bhattacharjee's slide | At a free slab between the meeting points the plaquettes crossing it are removed and the right part is shifted back | His own | `YangMills.Slide.slide_saves`; closedness of the slid support: New mathematics, not formalised in Lean; proved in the paper | The far second meeting point |
+| Deep Bhattacharjee | Bhattacharjee's forced size | Two seams meeting at two sites force a support of at least max(26, 4r) plaquettes | His own | New mathematics, not formalised in Lean; proved in the paper, with an integer programme in the supplementary files | The far second meeting point |
+| Deep Bhattacharjee | Bhattacharjee's discovering exploration | Each candidate weighs 1/B instead of 1/5 below the end of the strip, and a declared meeting point is paid by a hub factor | His own | New mathematics, not formalised in Lean; proved in the paper, computed with the scripts in the supplementary files | The far second meeting point |
+
+### Hodge conjecture · [paper](https://doi.org/10.20944/preprints202602.0462.v8) · [Lean](https://github.com/anaxia-research/fermat-hodge-)
+
+| Author | Construction | How it is built | Origin | Lean | Aimed at |
+| --- | --- | --- | --- | --- | --- |
+| Deep Bhattacharjee | Bhattacharjee bundles and the Bhattacharjee route | Koszul cubes of the 32 signed threefolds Z<sub>ζ</sub> in E<sub>0</sub><sup>6</sup>, stacked in towers; a perfect complex whose Chern character carries the Weil class and whose obstructions vanish deforms over the whole Weil family | Builds on Markman's secant sheaves and on the semiregularity map of Bloch and of Buchweitz–Flenner; the bundle at E<sub>0</sub><sup>6</sup> and the route are his | `Bhattacharjee.w6_from_bb`, `Bhattacharjee.not_w6_from_proved`, `Bhattacharjee.r_target_sixfold` | (F2): Weil classes on abelian sixfolds |
+| Deep Bhattacharjee | Orbit transport | An exact equivalence of derived categories carries a complex with the right Ext² count to another abelian variety with the same property, so the deformation argument moves along the whole orbit | His own; uses Mukai's Fourier transform and Orlov's equivalences | `Orbit.orbit_from_bb`, `Orbit.rank_count` | (F2) |
+| Deep Bhattacharjee | Pontryagin towers | Towers of Pontryagin products 𝒪<sub>Z</sub> ⋆ L<sup>t</sup> of the signed threefolds with powers of the polarisation, whose Chern character is 32t<sup>6</sup>(α + ᾱ) | His own; uses the Pontryagin product on abelian varieties and Mukai's Fourier transform | `Towers.rr_line_tower`, `Towers.rr_tower_tower`, `Towers.page_values` | (F2) |
+| Deep Bhattacharjee | Survival inequality and the two theta edges | For any convolution of the 260 pieces with Ext² of the right size, χ(E,E) = 41048 and the low Ext groups twisted by Pic<sup>0</sup> must satisfy one linear inequality | His own | `Survival.survival_bound`, `Survival.two_theta` | (F2) |
+| Deep Bhattacharjee | Support bound | The groups of degree two of a convolution bounded from below by where they sit, since the differential joins two blocks only along paths of the gluing graph | His own | `Support.support_bound`, `Support.row_three` | (F2) |
+| Deep Bhattacharjee | Bhattacharjee mirror stamps and the mirror criterion | A complex fixed by the inversion ι up to its mirror, whose obstructions lie in the part that ι reverses; such a stamp at one CM point gives every Weil class on the family | His own, from his symmetry matrix M<sup>a,b,…,n</sup> and its mirror M<sup>n,…,b,a</sup> | `Mirror.w6_from_mirror_stamp`, `Mirror.w6_from_symmetric_bundle`, `Mirror.no_w6_without_stamp` | (F2) and the Hodge conjecture for abelian varieties; the stamp itself is not yet constructed |
+| Deep Bhattacharjee | Symmetric deformation lemma | An ι-invariant Kuranishi construction whose obstruction map is equivariant | His own; uses the deformation theory of Buchweitz–Flenner and Pridham | New mathematics, not formalised in Lean; proved in the paper | (F2) |
+| Deep Bhattacharjee | The mirror matrix | M(t) = P(t)⊗P(t)⊗P(t), the circulant matrix of Ext Poincaré polynomials of the 32 signed threefolds, with its spectrum | His own | `Mirror.eigenvalues`, `Mirror.closed_trace`, `Mirror.dims_signed`, `Mirror.row_sums` | (F2) |
+| Deep Bhattacharjee | Fixed-point formula for the mirror Euler characteristic | χ<sub>ι</sub> counted over the 4096 points of 2-torsion, with each threefold paired to its partner of opposite sign | His own; after the Lefschetz fixed-point formula | `Mirror.chi_iota_260`, `Mirror.partner_reverses_sign`, `Mirror.sign_free_on_two_torsion` | (F2) |
+| Deep Bhattacharjee | Mirror survival inequality and the demands on a stamp | χ + χ<sub>ι</sub> ≤ 4 dim Hom<sub>+</sub> + 228, and the five orbits a stamp must meet | His own | `Mirror.mirror_survival`, `Mirror.demands`, `Mirror.five_orbits` | (F2) |
+| Deep Bhattacharjee | Units on the Weil plane | Over ℚ(i) only ±1 can be imposed on the Weil plane; i reverses it, the Eisenstein units fix it | His own | `Mirror.i_reverses_weil`, `Mirror.eisenstein_units_fix_weil` | (F2) |
+
+### Riemann hypothesis over number fields · [paper](https://doi.org/10.20944/preprints202606.1350.v7) · [Lean](https://github.com/anaxia-research/liouville-energy-rh)
+
+| Author | Construction | How it is built | Origin | Lean | Aimed at |
+| --- | --- | --- | --- | --- | --- |
+| Deep Bhattacharjee | Energy of ideals | The energy method carried from ℚ to a number field: the energy of the ideals is equivalent to the position of the zeros of ζ<sub>K</sub> | Extends the energy method of L. Alpöge's proof from ℚ to number fields | New mathematics, not formalised in Lean; proved in the paper | The extended Riemann hypothesis |
+| Deep Bhattacharjee | Windowed energy principle for Hecke families | A family energy bounded on windows at arbitrarily large heights makes every member zero-free to the right of the line | His own form of the window theorem for families | `ReadableRH.windowed_energy_principle` | The extended Riemann hypothesis |
+| Deep Bhattacharjee | Visible and invisible parts of ζ<sub>K</sub> | ζ<sub>K</sub> split into the part the Dirichlet characters see and the part they cannot | His own | New mathematics, not formalised in Lean; proved in the paper | The extended Riemann hypothesis for non-abelian fields |
+| Deep Bhattacharjee | Central complex conjugation criterion | The theorem of Axiom Math for Dedekind zeta functions extended to every Hecke and Artin L-function of a totally real or CM field, by a criterion of central complex conjugation and Brauer induction | Extends the theorem of Axiom Math; uses Brauer's induction theorem | `ReadableRH.TotallyRealCM.matrix_two_eq_pm_one`, `ReadableRH.TotallyRealCM.central_of_faithful`, `ReadableRH.TotallyRealCM.closure_eq_top_of_characters` | ERH over totally real and CM fields |
+| Deep Bhattacharjee | Reach of the input | Exactly which Artin L-functions the input reaches, through Brauer induction relative to an abelian normal subgroup | His own | `ReadableRH.TwoGroupsAndReach.apply_eq_neg_one_iff_injective` | The boundary of the method |
+| Deep Bhattacharjee | Ring class characters of real quadratic fields | The extended Riemann hypothesis for these characters and for generalized dihedral fields with real quadratic subfield, with consequences for indefinite binary quadratic forms | His own | New mathematics, not formalised in Lean; proved in the paper | ERH beyond ℚ<sup>cm</sup> |
+
+anaxia itself grew out of constructions in his earlier papers on equivariant classes for hyperbolic groups, on non-commutativity in hypercomplex structures, and on Calabi–Yau saturation.
+
+## New mathematics and the conjectures it serves
+
+Some constructions rest on theories that the formal libraries do not yet contain: derived categories and Kuranishi spaces, Haar measures on lattice gauge fields at the level used here, and the analytic theory of Hecke L-functions over general number fields. For those the Lean repositories check every finite and arithmetic consequence, and the structural argument is proved in the paper.
+
+| New mathematics | Conjecture it serves | Idea taken from | Status |
+| --- | --- | --- | --- |
+| Symmetric deformation lemma; mirror stamps | Hodge conjecture for abelian varieties, through (F2) | His own, with the deformation theory of Buchweitz–Flenner and Pridham | The criterion is proved; a stamp is not yet constructed |
+| Smearing kernel and transfer functor of the quasi-heat flow | Yang–Mills mass gap at weak coupling | His own | Proved; does not yet close the gap |
+| Pairing bound and the lift of a polymer to one more dimension (surgery) | Yang–Mills mass gap on the first strip | His own | Proved; leaves the linked polymers |
+| Fence flow and neck surgery on plaquette surfaces | Yang–Mills mass gap on the first strip | Perelman's curve shortening and Ricci flow with surgery | Proved; the far second meeting point is still open |
+| Forced size, perforated grid, slide, discovering exploration | Yang–Mills mass gap on the first strip | His own | Proved as stated; each stops at a named point |
+| Energy of ideals; visible and invisible parts of ζ<sub>K</sub> | Extended Riemann hypothesis | Extends L. Alpöge's energy method | Proved over ℚ<sup>cm</sup>; open for every number field |
+| ERH for ring class characters of real quadratic fields | Extended Riemann hypothesis beyond ℚ<sup>cm</sup> | His own | Proved in the paper |
 
 ## Get started
 
@@ -43,39 +124,39 @@ python anaxia.py diophantine examples/modular-obstruction.json --output modular-
 python anaxia.py diophantine modular-proof.json --verify
 ```
 
-The saved test results and the supported task format are documented in the [experiment digest](data/experiments/README.md) and [architecture guide](docs/ANAXIA.md).
+The saved results and the task format are documented in the [experiment digest](data/experiments/README.md) and the [architecture guide](docs/ANAXIA.md).
 
 </details>
 
 ## ann research workbench
 
-Run a local research mission, follow its graph as work completes, and export a paper draft with its evidence and an Obsidian vault. A mission supports up to 10,000 agent profiles with configurable task, concurrency, and model budgets. Built-in missions cover Yang–Mills, Hodge, the Riemann hypothesis, and four-dimensional sphere packing.
+Run a local research mission, follow its graph as work completes, and export a paper draft with its evidence and an Obsidian vault. Built-in missions cover Yang–Mills, Hodge, the Riemann hypothesis and four-dimensional sphere packing.
 
 ```sh
 python anaxia.py ann run --target polynomial-demo --export data/local/ann-exports
 python anaxia.py ann serve
 ```
 
-Open [the local workbench](http://127.0.0.1:8765/) after starting the server. [Mission setup, imported repositories, and evidence rules](docs/ANN.md)
+Open [the local workbench](http://127.0.0.1:8765/) after starting the server. [Mission setup, imported repositories and evidence rules](docs/ANN.md)
 
-## Research targets
+## Further targets
 
 | Target | Recorded evidence |
 | --- | --- |
-| Four-dimensional sphere packing | A sharp density bound covers the intermediate $D_4$ grid spacings, including nonperiodic selections of sites. The local arguments also classify which sets of 21 exact contacts guarantee containment of the 24-cell. With a center on each root ray, the volume bound covers additional near centers on vertex rays whose directions have pairwise nonpositive inner products. [Grid bounds](docs/D4-GRID-PACKINGS.md) · [Contact classification](docs/D4-PARTIAL-CONTACTS.md) · [Radial shell](docs/D4-RADIAL-SHELL.md) |
-| Riemann hypothesis | A reciprocal approximation of error $\varepsilon$ requires coefficient mass and support size of order at least $\varepsilon^{-2}$. Convergence remains open. [Coefficient bound](docs/RH-RECIPROCAL-COEFFICIENTS.md) |
-| Yang–Mills existence and mass gap | A conditional criterion works with a smaller torus window and a larger allowed pressure. A separate calculation gives gapped and gapless spectra with identical finite correlator samples. [One-scale criterion](docs/YANG-MILLS-ONE-SCALE.md) · [Correlation samples](docs/YANG-MILLS-THERMAL-GAP.md) |
-| Hodge conjecture | A dense elliptic isogeny orbit has unbounded graph degrees. A finite list of Hilbert polynomials for cycle representatives on dense fibers would suffice for a spreading argument. [Degree obstruction](docs/HODGE-DEGREE-OBSTRUCTION.md) |
-| Reflexive-polytope descent in dimension four | The coverage calculation counts cases where the pair-bound method needs stronger certificates to reach 24. [Coverage report](data/d4-coverage.json) |
-| $D_4$ kissing configuration | Exact checks verify the 24 roots and all 276 pair distances. This gives a lower bound for the kissing number. [Certificate](data/challenges/d4-kissing.json) |
-| Local changes to the $D_4$ packing | Every off-grid insertion conflicts with at least six lattice centers. The proof also rules out gaining a ball by removing six or fewer. [Vacancy proof](docs/D4-VACANCY.md) |
-| Collatz, Goldbach, Legendre, Erdős–Straus | Finite checks record terminating trajectories, prime pairs, interval primes, and unit-fraction identities in their tested ranges. [Challenge results](data/challenges/README.md) |
+| Riemann hypothesis, reciprocal approximation | A reciprocal approximation of error $\varepsilon$ requires coefficient mass and support size of order at least $\varepsilon^{-2}$. [Coefficient bound](docs/RH-RECIPROCAL-COEFFICIENTS.md) |
+| Yang–Mills, one-scale criterion | A conditional criterion with a smaller torus window and a larger allowed pressure; gapped and gapless spectra with identical finite correlator samples. [One-scale criterion](docs/YANG-MILLS-ONE-SCALE.md) · [Correlation samples](docs/YANG-MILLS-THERMAL-GAP.md) |
+| Hodge conjecture, isogeny orbits | A dense elliptic isogeny orbit has unbounded graph degrees. [Degree obstruction](docs/HODGE-DEGREE-OBSTRUCTION.md) |
+| Four-dimensional sphere packing | A sharp density bound covers the intermediate $D_4$ grid spacings, and the local arguments classify which sets of 21 exact contacts force the 24-cell. [Grid bounds](docs/D4-GRID-PACKINGS.md) · [Contact classification](docs/D4-PARTIAL-CONTACTS.md) · [Radial shell](docs/D4-RADIAL-SHELL.md) |
+| Local changes to the $D_4$ packing | Every off-grid insertion conflicts with at least six lattice centres. [Vacancy proof](docs/D4-VACANCY.md) |
+| $D_4$ kissing configuration | Exact checks of the 24 roots and all 276 pair distances. [Certificate](data/challenges/d4-kissing.json) |
+| Reflexive-polytope descent in dimension four | Counts the cases where the pair-bound method needs stronger certificates. [Coverage report](data/d4-coverage.json) |
+| Collatz, Goldbach, Legendre, Erdős–Straus | Finite checks in their tested ranges. [Challenge results](data/challenges/README.md) |
 
-See the [continuing campaign](docs/CAMPAIGNS.md) for how new attempts use prior notes and source context. The private [anaxia Research companion](https://github.com/anaxia-research/anaxia-Research) contains the Lean and Julia checks and a draft methods manuscript for authorized readers.
+See the [continuing campaign](docs/CAMPAIGNS.md) for how new attempts use earlier notes and sources.
 
 ## Model-assisted research
 
-Connect an installed model through Ollama or llama.cpp, or use your own credentials for Claude, OpenAI, or Kimi. Proposal and critique rounds can suggest identities and counterexamples. The exact verifier checks supported evidence against the original formal statement. [Model setup and request limits](docs/MODELS.md)
+Connect a local model through Ollama or llama.cpp, or use your own credentials for a hosted model. Proposal and critique rounds can suggest identities and counterexamples, and the exact verifier checks supported evidence against the original formal statement. [Model setup and request limits](docs/MODELS.md)
 
 ```sh
 python anaxia.py reason examples/quadratic-sos.json --provider ollama --model YOUR_MODEL_ID --rounds 2 --output reasoning-report.json
@@ -83,7 +164,7 @@ python anaxia.py reason examples/quadratic-sos.json --provider ollama --model YO
 
 ## Research radar
 
-The GitHub workflow checks public repositories, arXiv, MathOverflow, Mathematics Stack Exchange, and selected blogs at minute 37 each hour in UTC. It refreshes the snapshot below and reruns the registered experiments. [Source selection and coverage limits](docs/SOURCES.md)
+A scheduled workflow reads public repositories, arXiv, MathOverflow, Mathematics Stack Exchange and selected blogs every hour, refreshes the snapshot below and reruns the registered experiments. Keywords listed under `exclude_keywords` in the [watch configuration](config/research-watch.json) are left out of every capture. [Source selection and coverage limits](docs/SOURCES.md)
 
 <!-- ANAXIA:RADAR:START -->
 
@@ -91,7 +172,7 @@ The GitHub workflow checks public repositories, arXiv, MathOverflow, Mathematics
 
 | Repositories | Papers | Community questions | Blog posts | Review candidates | Sources refreshed |
 | ---: | ---: | ---: | ---: | ---: | ---: |
-| 526 | 111 | 80 | 16 | 14 | 10 |
+| 524 | 111 | 80 | 16 | 14 | 10 |
 
 Configured, bounded sources; candidate language and community answer flags do not establish that a conjecture is open or solved.
 
@@ -118,13 +199,13 @@ python anaxia.py archive status
 python anaxia.py archive search "sum of squares" --limit 20
 ```
 
-The index stores metadata and resumes from its last page. Omit `--set math` to include all subject areas. Review source excerpts and current literature before registering a formalized task. [Archive storage](docs/SOURCES.md) · [Watch configuration](config/research-watch.json)
+The index stores metadata and resumes from its last page. Omit `--set math` to include all subject areas. [Archive storage](docs/SOURCES.md)
 
 </details>
 
-## The source workspace
+## Workspace
 
-anaxia extends the OpenGluon workspace. The Python lab lives in [`anaxia/`](anaxia/), with pinned eBLLM, mathematics, and quantum toolkits available through submodules. [Integrations](docs/INTEGRATIONS.md) · [Quantum toolkit](docs/QUANTUMLIB.md) · [Pinned revisions](toolkit-lock.json)
+The Python lab lives in [`anaxia/`](anaxia/). The [eBLLM](https://github.com/anaxia-research/eBLLM) engine, the mathematics libraries and the quantum toolkits are pinned as submodules. [Integrations](docs/INTEGRATIONS.md) · [Quantum toolkit](docs/QUANTUMLIB.md) · [Pinned revisions](toolkit-lock.json)
 
 <details>
 <summary>Initialize the toolkits</summary>
@@ -133,12 +214,11 @@ anaxia extends the OpenGluon workspace. The Python lab lives in [`anaxia/`](anax
 git submodule update --init --recursive
 python anaxia.py doctor
 python anaxia.py portfolio seed
-python anaxia.py upstreams quantum
 python anaxia.py routes Yang-Mills
 python anaxia.py certify examples/rational-psd.json
 ```
 
-The original `python opengluon.py` entry point remains available. `doctor` checks submodule availability and recorded revisions.
+`doctor` checks that the submodules are present at their recorded revisions.
 
 </details>
 
@@ -148,9 +228,9 @@ The original `python opengluon.py` entry point remains available. `doctor` check
 python -m unittest discover -s tests -v
 ```
 
-Read the [architecture](docs/ANAXIA.md) and [verification notes](docs/VERIFICATION.md) before extending a checker. A [static banner](docs/assets/anaxia-hero.svg) is available alongside the animated version.
+Read the [architecture](docs/ANAXIA.md) and the [verification notes](docs/VERIFICATION.md) before extending a checker.
 
-Maintained by **Deep Bhattacharjee** under the [MIT license](LICENSE). [Contributors](CONTRIBUTORS.md) · [Third-party notices](THIRD_PARTY.md)
+Maintained by **Deep Bhattacharjee**, Electro-Gravitational Space Propulsion Laboratory, under the [MIT licence](LICENSE). [Contributors](CONTRIBUTORS.md) · [Third-party notices](THIRD_PARTY.md) · [Citation](CITATION.cff)
 
 ## Contact
 

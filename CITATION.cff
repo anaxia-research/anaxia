@@ -1,10 +1,10 @@
 cff-version: 1.2.0
 message: "Please cite the original research and software authors as appropriate."
-title: "Anaxia: Exact Mathematics Research Workbench"
+title: "anaxia: the research engine of the eBLLM project"
 type: software
 authors:
   - family-names: Bhattacharjee
     given-names: Deep
     orcid: "https://orcid.org/0000-0003-0466-750X"
-repository-code: "https://github.com/creelie/Anaxia"
+repository-code: "https://github.com/anaxia-research/anaxia"
 license: MIT

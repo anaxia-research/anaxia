@@ -1,5 +1,6 @@
 {
   "schema_version": 1,
+  "exclude_keywords": ["celestial"],
   "github": {
     "owners": ["anaxia-research"],
     "owner_per_page": 100,

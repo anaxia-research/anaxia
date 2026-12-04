@@ -4,7 +4,7 @@
 
 | Repositories | Papers | Community questions | Blog posts | Review candidates | Sources refreshed |
 | ---: | ---: | ---: | ---: | ---: | ---: |
-| 526 | 111 | 80 | 16 | 14 | 10 |
+| 524 | 111 | 80 | 16 | 14 | 10 |
 
 Configured, bounded sources; candidate language and community answer flags do not establish that a conjecture is open or solved.
 
@@ -22,8 +22,8 @@ Coverage: 0 source(s) stale/unavailable; 9 source(s) reached a limit or reported
 
 | Source | State | Last successful capture | Records | Limited |
 | --- | --- | --- | ---: | --- |
-| github: anaxia\-research | ok | 2026\-12\-04T09:16:00\+00:00 | 246 | False |
-| github: topic:theorem\-proving archived:false | ok | 2026\-12\-04T09:16:00\+00:00 | 100 | True |
+| github: anaxia\-research | ok | 2026\-12\-04T09:16:00\+00:00 | 245 | False |
+| github: topic:theorem\-proving archived:false | ok | 2026\-12\-04T09:16:00\+00:00 | 99 | True |
 | github: topic:formal\-verification topic:mathematics archived:false | ok | 2026\-12\-04T09:16:00\+00:00 | 100 | True |
 | github: topic:mathematics topic:artificial\-intelligence archived:false | ok | 2026\-12\-04T09:16:00\+00:00 | 100 | True |
 | arxiv: cat:math.\* | ok | 2026\-12\-04T09:16:00\+00:00 | 60 | True |
