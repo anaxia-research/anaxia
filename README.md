@@ -87,11 +87,11 @@ The GitHub workflow checks public repositories, arXiv, MathOverflow, Mathematics
 
 <!-- ANAXIA:RADAR:START -->
 
-**Public metadata capture · 2026\-12\-03T16:48:52\+00:00**
+**Public metadata capture · 2026\-12\-04T09:16:00\+00:00**
 
 | Repositories | Papers | Community questions | Blog posts | Review candidates | Sources refreshed |
 | ---: | ---: | ---: | ---: | ---: | ---: |
-| 528 | 112 | 80 | 16 | 12 | 10 |
+| 526 | 111 | 80 | 16 | 14 | 10 |
 
 Configured, bounded sources; candidate language and community answer flags do not establish that a conjecture is open or solved.
 
@@ -99,9 +99,9 @@ Coverage: 0 source(s) stale/unavailable; 9 source(s) reached a limit or reported
 
 **Latest review candidates**
 
-- [Minkowski inequality for mean\-convex spheres](https://arxiv.org/abs/2612.04335v1) — reported open candidate; review required.
-- [Lower bounds for inner product and Kronecker powers: composite moduli, threshold gates, and linear circuits of every depth](https://arxiv.org/abs/2612.00720v2) — reported open candidate; review required.
-- [Polynomial bounds for quasiplanar graphs](https://arxiv.org/abs/2611.21416v3) — reported open candidate; review required.
+- [Lexicographic amplification for directed hypergraphs](https://arxiv.org/abs/2612.06264v1) — reported open candidate; review required.
+- [Minkowski inequality for surfaces](https://arxiv.org/abs/2612.06212v1) — reported open candidate; review required.
+- [On Generalizations of Maiorana\-McFarland and $\\mathcal\{PS\}\_\{ap\}$ Functions](https://arxiv.org/abs/2603.28485v2) — reported open candidate; review required.
 
 [Full research radar](docs/RESEARCH-RADAR.md) · [Machine-readable snapshot](data/research-radar.json)
 
