@@ -187,11 +187,11 @@ A scheduled workflow reads public repositories, arXiv, MathOverflow, Mathematics
 
 <!-- ANAXIA:RADAR:START -->
 
-**Public metadata capture · 2026\-12\-04T18:17:53\+00:00**
+**Public metadata capture · 2026\-12\-05T01:17:11\+00:00**
 
 | Repositories | Papers | Community questions | Blog posts | Review candidates | Sources refreshed |
 | ---: | ---: | ---: | ---: | ---: | ---: |
-| 526 | 111 | 80 | 16 | 14 | 10 |
+| 525 | 111 | 80 | 16 | 14 | 10 |
 
 Configured, bounded sources; candidate language and community answer flags do not establish that a conjecture is open or solved.
 
