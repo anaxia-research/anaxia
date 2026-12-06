@@ -1,18 +1,18 @@
 {
-  "captured_at_utc": "2026-12-06T00:01:28.748406+00:00",
+  "captured_at_utc": "2026-12-06T07:28:42.220715+00:00",
   "repositories": [
     {
       "upstream": "leanprover-community/mathlib4",
       "path": "mathematics/mathlib4",
       "role": "formal mathematical library",
-      "commit": "913696b210883bcac87e56594fe0dc6822048c1a",
+      "commit": "8ed06483967d2f045784290a954e8d762c25e179",
       "default_branch": "master"
     },
     {
       "upstream": "sympy/sympy",
       "path": "mathematics/sympy",
       "role": "symbolic algebra",
-      "commit": "f2b51ff964e0a45753142a3e4ff03c604daa2aa8",
+      "commit": "ca1d613d21c10f567e3253f6a3ff3f7eb6331eca",
       "default_branch": "master"
     },
     {
@@ -33,7 +33,7 @@
       "upstream": "creelie/eBLLM",
       "path": "engines/anaxia",
       "role": "construction engine and public research source catalogue",
-      "commit": "032b421e94f4a41b6fb315349384d2b09d347e08",
+      "commit": "a0d8928faa48dd224bfe2051d8e8d2f6acc7b5d4",
       "default_branch": "main"
     },
     {
