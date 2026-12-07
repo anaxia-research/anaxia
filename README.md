@@ -198,11 +198,11 @@ A scheduled workflow reads public repositories, arXiv, MathOverflow, Mathematics
 
 <!-- ANAXIA:RADAR:START -->
 
-**Public metadata capture · 2026\-12\-07T00:34:16\+00:00**
+**Public metadata capture · 2026\-12\-07T08:51:30\+00:00**
 
 | Repositories | Papers | Community questions | Blog posts | Review candidates | Sources refreshed |
 | ---: | ---: | ---: | ---: | ---: | ---: |
-| 523 | 111 | 80 | 16 | 14 | 10 |
+| 522 | 113 | 80 | 16 | 11 | 10 |
 
 Configured, bounded sources; candidate language and community answer flags do not establish that a conjecture is open or solved.
 
@@ -210,9 +210,9 @@ Coverage: 0 source(s) stale/unavailable; 9 source(s) reached a limit or reported
 
 **Latest review candidates**
 
-- [Lexicographic amplification for directed hypergraphs](https://arxiv.org/abs/2612.06264v1) — reported open candidate; review required.
-- [Minkowski inequality for surfaces](https://arxiv.org/abs/2612.06212v1) — reported open candidate; review required.
-- [On Generalizations of Maiorana\-McFarland and $\\mathcal\{PS\}\_\{ap\}$ Functions](https://arxiv.org/abs/2603.28485v2) — reported open candidate; review required.
+- [Producing supersingular curves of genus five](https://arxiv.org/abs/2410.20262v3) — reported open candidate; review required.
+- [Sparse arc\-disjoint spanning strong subdigraphs in dense digraphs](https://arxiv.org/abs/2612.07611v1) — reported open candidate; review required.
+- [Unit arcs with prescribed chord: a one\-parameter refinement of Moser's worm problem](https://arxiv.org/abs/2612.07404v1) — reported open candidate; review required.
 
 [Full research radar](docs/RESEARCH-RADAR.md) · [Machine-readable snapshot](data/research-radar.json)
 
