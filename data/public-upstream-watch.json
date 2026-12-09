@@ -1,10 +1,10 @@
 {
   "schema": "anaxia-public-upstream-watch-v1",
-  "captured_at_utc": "2026-12-09T05:38:55.313459+00:00",
-  "repository_count": 3460,
+  "captured_at_utc": "2026-12-09T20:42:42.337393+00:00",
+  "repository_count": 3461,
   "owners": {
     "creelie": 10,
-    "google": 2961,
+    "google": 2962,
     "google-deepmind": 472,
     "quantumlib": 17
   },
@@ -199,7 +199,7 @@
       "archived": false,
       "default_branch": "master",
       "pushed_at": "2026-11-12T08:10:29Z",
-      "updated_at": "2026-12-08T12:01:05Z",
+      "updated_at": "2026-12-09T10:12:30Z",
       "monitoring": "public-metadata"
     },
     {
@@ -343,7 +343,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-10-21T09:06:11Z",
-      "updated_at": "2026-12-08T17:21:09Z",
+      "updated_at": "2026-12-09T10:56:35Z",
       "monitoring": "public-metadata"
     },
     {
@@ -415,7 +415,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-11-11T12:20:16Z",
-      "updated_at": "2026-12-09T02:36:23Z",
+      "updated_at": "2026-12-09T18:16:47Z",
       "monitoring": "public-metadata"
     },
     {
@@ -451,7 +451,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-04-22T17:58:21Z",
-      "updated_at": "2026-12-08T23:02:51Z",
+      "updated_at": "2026-12-09T16:41:26Z",
       "monitoring": "public-metadata"
     },
     {
@@ -463,7 +463,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-12-03T09:17:47Z",
-      "updated_at": "2026-12-09T04:46:16Z",
+      "updated_at": "2026-12-09T16:17:37Z",
       "monitoring": "public-metadata"
     },
     {
@@ -475,7 +475,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-12-04T14:24:44Z",
-      "updated_at": "2026-12-08T05:24:36Z",
+      "updated_at": "2026-12-09T13:57:02Z",
       "monitoring": "public-metadata"
     },
     {
@@ -486,7 +486,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-10-13T09:48:04Z",
+      "pushed_at": "2026-12-09T15:27:36Z",
       "updated_at": "2026-12-08T17:36:50Z",
       "monitoring": "public-metadata"
     },
@@ -499,7 +499,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-01-13T19:18:14Z",
-      "updated_at": "2026-12-08T07:24:36Z",
+      "updated_at": "2026-12-09T15:20:49Z",
       "monitoring": "public-metadata"
     },
     {
@@ -535,7 +535,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-07-21T16:01:28Z",
-      "updated_at": "2026-12-06T17:19:17Z",
+      "updated_at": "2026-12-09T16:09:44Z",
       "monitoring": "public-metadata"
     },
     {
@@ -547,7 +547,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-10-06T11:23:42Z",
-      "updated_at": "2026-12-04T08:06:20Z",
+      "updated_at": "2026-12-09T11:34:08Z",
       "monitoring": "public-metadata"
     },
     {
@@ -559,7 +559,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2022-09-08T18:15:53Z",
-      "updated_at": "2026-12-09T02:34:51Z",
+      "updated_at": "2026-12-09T12:59:09Z",
       "monitoring": "public-metadata"
     },
     {
@@ -630,7 +630,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-09T05:38:14Z",
+      "pushed_at": "2026-12-09T06:38:03Z",
       "updated_at": "2026-12-08T07:13:09Z",
       "monitoring": "public-metadata"
     },
@@ -967,7 +967,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-12-08T23:34:21Z",
-      "updated_at": "2026-12-08T10:33:34Z",
+      "updated_at": "2026-12-09T18:25:18Z",
       "monitoring": "public-metadata"
     },
     {
@@ -1134,7 +1134,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-08T19:57:33Z",
+      "pushed_at": "2026-12-09T20:08:35Z",
       "updated_at": "2026-12-07T15:22:35Z",
       "monitoring": "public-metadata"
     },
@@ -1255,7 +1255,7 @@
       "archived": false,
       "default_branch": "master",
       "pushed_at": "2026-06-17T13:51:27Z",
-      "updated_at": "2026-12-09T03:36:27Z",
+      "updated_at": "2026-12-09T17:18:03Z",
       "monitoring": "public-metadata"
     },
     {
@@ -1302,7 +1302,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-02T11:17:10Z",
+      "pushed_at": "2026-12-09T18:28:59Z",
       "updated_at": "2026-10-27T09:31:16Z",
       "monitoring": "public-metadata"
     },
@@ -1759,7 +1759,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-11-16T15:06:37Z",
-      "updated_at": "2026-11-20T10:26:22Z",
+      "updated_at": "2026-12-09T19:29:06Z",
       "monitoring": "public-metadata"
     },
     {
@@ -1974,8 +1974,8 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-09T05:31:51Z",
-      "updated_at": "2026-12-09T02:36:22Z",
+      "pushed_at": "2026-12-09T20:37:06Z",
+      "updated_at": "2026-12-09T19:51:36Z",
       "monitoring": "public-metadata"
     },
     {
@@ -1998,8 +1998,8 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-09T02:35:36Z",
-      "updated_at": "2026-12-09T03:48:06Z",
+      "pushed_at": "2026-12-09T19:34:09Z",
+      "updated_at": "2026-12-09T20:41:54Z",
       "monitoring": "public-metadata"
     },
     {
@@ -2010,7 +2010,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-07T18:19:51Z",
+      "pushed_at": "2026-12-09T18:07:18Z",
       "updated_at": "2026-12-08T19:29:04Z",
       "monitoring": "public-metadata"
     },
@@ -2022,7 +2022,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-07T18:19:51Z",
+      "pushed_at": "2026-12-09T18:07:18Z",
       "updated_at": "2026-12-08T03:30:21Z",
       "monitoring": "public-metadata"
     },
@@ -2034,7 +2034,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-07T18:19:49Z",
+      "pushed_at": "2026-12-09T18:07:18Z",
       "updated_at": "2026-12-08T03:30:50Z",
       "monitoring": "public-metadata"
     },
@@ -2046,7 +2046,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-07T18:19:50Z",
+      "pushed_at": "2026-12-09T18:07:18Z",
       "updated_at": "2026-12-08T03:30:30Z",
       "monitoring": "public-metadata"
     },
@@ -2058,7 +2058,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-07T18:19:49Z",
+      "pushed_at": "2026-12-09T18:07:18Z",
       "updated_at": "2026-12-08T03:30:41Z",
       "monitoring": "public-metadata"
     },
@@ -2070,7 +2070,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-07T18:19:49Z",
+      "pushed_at": "2026-12-09T18:07:18Z",
       "updated_at": "2026-12-08T03:30:37Z",
       "monitoring": "public-metadata"
     },
@@ -2082,7 +2082,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-07T18:19:24Z",
+      "pushed_at": "2026-12-09T18:07:18Z",
       "updated_at": "2026-12-08T03:31:22Z",
       "monitoring": "public-metadata"
     },
@@ -2094,7 +2094,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-07T18:19:25Z",
+      "pushed_at": "2026-12-09T18:07:19Z",
       "updated_at": "2026-12-08T03:31:17Z",
       "monitoring": "public-metadata"
     },
@@ -2106,7 +2106,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-07T18:19:25Z",
+      "pushed_at": "2026-12-09T18:07:19Z",
       "updated_at": "2026-12-08T03:31:10Z",
       "monitoring": "public-metadata"
     },
@@ -2118,7 +2118,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-07T18:19:26Z",
+      "pushed_at": "2026-12-09T18:07:19Z",
       "updated_at": "2026-12-08T03:31:00Z",
       "monitoring": "public-metadata"
     },
@@ -2130,7 +2130,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-07T18:19:27Z",
+      "pushed_at": "2026-12-09T18:07:19Z",
       "updated_at": "2026-12-08T03:30:45Z",
       "monitoring": "public-metadata"
     },
@@ -2142,7 +2142,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-07T18:19:24Z",
+      "pushed_at": "2026-12-09T18:07:19Z",
       "updated_at": "2026-12-06T18:53:30Z",
       "monitoring": "public-metadata"
     },
@@ -2154,7 +2154,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-07T18:17:19Z",
+      "pushed_at": "2026-12-09T18:07:19Z",
       "updated_at": "2026-12-06T18:53:28Z",
       "monitoring": "public-metadata"
     },
@@ -2166,7 +2166,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-07T18:17:19Z",
+      "pushed_at": "2026-12-09T18:07:19Z",
       "updated_at": "2026-12-06T18:53:27Z",
       "monitoring": "public-metadata"
     },
@@ -2178,7 +2178,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-07T18:16:59Z",
+      "pushed_at": "2026-12-09T18:07:19Z",
       "updated_at": "2026-12-06T18:53:28Z",
       "monitoring": "public-metadata"
     },
@@ -2190,7 +2190,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-07T18:16:55Z",
+      "pushed_at": "2026-12-09T18:07:20Z",
       "updated_at": "2026-12-06T18:35:48Z",
       "monitoring": "public-metadata"
     },
@@ -2202,7 +2202,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-07T18:16:55Z",
+      "pushed_at": "2026-12-09T18:07:20Z",
       "updated_at": "2026-12-06T18:53:08Z",
       "monitoring": "public-metadata"
     },
@@ -2214,7 +2214,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-07T18:16:52Z",
+      "pushed_at": "2026-12-09T18:07:20Z",
       "updated_at": "2026-12-06T18:53:06Z",
       "monitoring": "public-metadata"
     },
@@ -2226,7 +2226,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-07T18:16:52Z",
+      "pushed_at": "2026-12-09T18:07:20Z",
       "updated_at": "2026-12-05T15:12:36Z",
       "monitoring": "public-metadata"
     },
@@ -2238,7 +2238,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-07T18:16:50Z",
+      "pushed_at": "2026-12-09T18:07:20Z",
       "updated_at": "2026-12-05T15:12:37Z",
       "monitoring": "public-metadata"
     },
@@ -2250,7 +2250,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-07T18:16:25Z",
+      "pushed_at": "2026-12-09T18:07:20Z",
       "updated_at": "2026-12-05T15:12:39Z",
       "monitoring": "public-metadata"
     },
@@ -2262,7 +2262,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-07T18:16:26Z",
+      "pushed_at": "2026-12-09T18:07:20Z",
       "updated_at": "2026-12-05T15:12:40Z",
       "monitoring": "public-metadata"
     },
@@ -2274,7 +2274,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-07T18:16:23Z",
+      "pushed_at": "2026-12-09T18:07:20Z",
       "updated_at": "2026-12-05T15:12:42Z",
       "monitoring": "public-metadata"
     },
@@ -2286,7 +2286,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-07T18:16:24Z",
+      "pushed_at": "2026-12-09T18:07:21Z",
       "updated_at": "2026-12-05T15:12:43Z",
       "monitoring": "public-metadata"
     },
@@ -2298,7 +2298,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-07T18:16:21Z",
+      "pushed_at": "2026-12-09T18:07:21Z",
       "updated_at": "2026-12-05T15:12:44Z",
       "monitoring": "public-metadata"
     },
@@ -2310,7 +2310,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-07T18:15:49Z",
+      "pushed_at": "2026-12-09T18:07:21Z",
       "updated_at": "2026-12-05T15:12:46Z",
       "monitoring": "public-metadata"
     },
@@ -2322,7 +2322,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-07T18:15:39Z",
+      "pushed_at": "2026-12-09T18:07:21Z",
       "updated_at": "2026-12-05T15:12:47Z",
       "monitoring": "public-metadata"
     },
@@ -2334,7 +2334,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-07T18:15:39Z",
+      "pushed_at": "2026-12-09T18:07:21Z",
       "updated_at": "2026-12-05T15:12:48Z",
       "monitoring": "public-metadata"
     },
@@ -2346,7 +2346,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-08T09:31:33Z",
+      "pushed_at": "2026-12-09T19:54:02Z",
       "updated_at": "2026-12-05T15:12:50Z",
       "monitoring": "public-metadata"
     },
@@ -2358,7 +2358,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-07T18:14:53Z",
+      "pushed_at": "2026-12-09T19:53:59Z",
       "updated_at": "2026-12-05T15:12:51Z",
       "monitoring": "public-metadata"
     },
@@ -2370,7 +2370,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-07T18:14:50Z",
+      "pushed_at": "2026-12-09T18:07:22Z",
       "updated_at": "2026-12-05T15:12:52Z",
       "monitoring": "public-metadata"
     },
@@ -2382,7 +2382,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-07T18:14:52Z",
+      "pushed_at": "2026-12-09T18:07:22Z",
       "updated_at": "2026-12-05T15:12:53Z",
       "monitoring": "public-metadata"
     },
@@ -2394,7 +2394,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-07T18:15:06Z",
+      "pushed_at": "2026-12-09T18:07:23Z",
       "updated_at": "2026-12-07T05:07:30Z",
       "monitoring": "public-metadata"
     },
@@ -2406,7 +2406,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-08T19:22:22Z",
+      "pushed_at": "2026-12-09T18:07:23Z",
       "updated_at": "2026-12-06T10:11:02Z",
       "monitoring": "public-metadata"
     },
@@ -2418,7 +2418,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-07T18:16:27Z",
+      "pushed_at": "2026-12-09T19:52:49Z",
       "updated_at": "2026-12-09T05:03:03Z",
       "monitoring": "public-metadata"
     },
@@ -2430,7 +2430,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-08T23:23:45Z",
+      "pushed_at": "2026-12-09T19:50:11Z",
       "updated_at": "2026-12-08T10:57:54Z",
       "monitoring": "public-metadata"
     },
@@ -2442,7 +2442,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-07T18:57:51Z",
+      "pushed_at": "2026-12-09T19:52:07Z",
       "updated_at": "2026-12-08T03:29:51Z",
       "monitoring": "public-metadata"
     },
@@ -2454,8 +2454,8 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-08T23:52:05Z",
-      "updated_at": "2026-12-08T19:29:14Z",
+      "pushed_at": "2026-12-09T19:54:45Z",
+      "updated_at": "2026-12-09T10:21:11Z",
       "monitoring": "public-metadata"
     },
     {
@@ -2466,7 +2466,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-07T19:02:37Z",
+      "pushed_at": "2026-12-09T19:56:03Z",
       "updated_at": "2026-12-08T19:29:07Z",
       "monitoring": "public-metadata"
     },
@@ -2478,7 +2478,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-07T19:02:47Z",
+      "pushed_at": "2026-12-09T19:57:10Z",
       "updated_at": "2026-12-08T21:32:17Z",
       "monitoring": "public-metadata"
     },
@@ -2490,8 +2490,8 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-09T00:30:43Z",
-      "updated_at": "2026-12-09T03:05:07Z",
+      "pushed_at": "2026-12-09T20:01:04Z",
+      "updated_at": "2026-12-09T07:32:22Z",
       "monitoring": "public-metadata"
     },
     {
@@ -2502,7 +2502,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-07T18:20:09Z",
+      "pushed_at": "2026-12-09T18:07:18Z",
       "updated_at": "2026-12-08T21:00:14Z",
       "monitoring": "public-metadata"
     },
@@ -2527,7 +2527,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-11-23T16:21:58Z",
-      "updated_at": "2026-12-08T20:05:05Z",
+      "updated_at": "2026-12-09T11:19:35Z",
       "monitoring": "public-metadata"
     },
     {
@@ -2563,7 +2563,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2024-02-05T10:32:18Z",
-      "updated_at": "2026-12-04T10:42:51Z",
+      "updated_at": "2026-12-09T15:20:54Z",
       "monitoring": "public-metadata"
     },
     {
@@ -2599,7 +2599,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-12-07T06:08:40Z",
-      "updated_at": "2026-12-08T22:42:36Z",
+      "updated_at": "2026-12-09T15:42:02Z",
       "monitoring": "public-metadata"
     },
     {
@@ -2659,7 +2659,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-12-02T22:55:38Z",
-      "updated_at": "2026-12-08T08:05:48Z",
+      "updated_at": "2026-12-09T19:54:10Z",
       "monitoring": "public-metadata"
     },
     {
@@ -2683,7 +2683,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-12-08T09:21:28Z",
-      "updated_at": "2026-12-09T00:49:27Z",
+      "updated_at": "2026-12-09T14:14:00Z",
       "monitoring": "public-metadata"
     },
     {
@@ -2755,7 +2755,7 @@
       "archived": false,
       "default_branch": "master",
       "pushed_at": "2022-12-12T11:28:07Z",
-      "updated_at": "2026-12-08T05:35:00Z",
+      "updated_at": "2026-12-09T12:03:20Z",
       "monitoring": "public-metadata"
     },
     {
@@ -3055,7 +3055,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-12-08T01:22:46Z",
-      "updated_at": "2026-11-29T01:45:39Z",
+      "updated_at": "2026-12-09T11:17:13Z",
       "monitoring": "public-metadata"
     },
     {
@@ -3079,7 +3079,7 @@
       "archived": false,
       "default_branch": "master",
       "pushed_at": "2023-01-04T15:38:37Z",
-      "updated_at": "2026-12-08T03:14:30Z",
+      "updated_at": "2026-12-09T20:21:25Z",
       "monitoring": "public-metadata"
     },
     {
@@ -3247,7 +3247,7 @@
       "archived": true,
       "default_branch": "main",
       "pushed_at": "2025-09-15T13:59:33Z",
-      "updated_at": "2026-11-20T12:55:35Z",
+      "updated_at": "2026-12-09T13:40:16Z",
       "monitoring": "public-metadata"
     },
     {
@@ -3487,7 +3487,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-10-05T22:08:14Z",
-      "updated_at": "2026-12-07T14:26:41Z",
+      "updated_at": "2026-12-09T18:48:24Z",
       "monitoring": "public-metadata"
     },
     {
@@ -3606,8 +3606,8 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-09T01:09:47Z",
-      "updated_at": "2026-12-09T05:20:13Z",
+      "pushed_at": "2026-12-09T19:12:40Z",
+      "updated_at": "2026-12-09T20:37:34Z",
       "monitoring": "public-metadata"
     },
     {
@@ -3619,7 +3619,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-12-03T20:59:18Z",
-      "updated_at": "2026-12-09T05:20:15Z",
+      "updated_at": "2026-12-09T12:57:31Z",
       "monitoring": "public-metadata"
     },
     {
@@ -3630,7 +3630,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-07T23:49:42Z",
+      "pushed_at": "2026-12-09T12:40:37Z",
       "updated_at": "2026-12-07T12:54:49Z",
       "monitoring": "public-metadata"
     },
@@ -3642,8 +3642,8 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-08T22:29:31Z",
-      "updated_at": "2026-12-09T00:27:52Z",
+      "pushed_at": "2026-12-09T08:10:29Z",
+      "updated_at": "2026-12-09T11:36:39Z",
       "monitoring": "public-metadata"
     },
     {
@@ -3654,8 +3654,8 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-09T03:38:15Z",
-      "updated_at": "2026-12-09T01:57:50Z",
+      "pushed_at": "2026-12-09T20:01:34Z",
+      "updated_at": "2026-12-09T19:21:13Z",
       "monitoring": "public-metadata"
     },
     {
@@ -3979,7 +3979,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-11-20T18:01:51Z",
-      "updated_at": "2026-12-03T10:58:30Z",
+      "updated_at": "2026-12-09T15:35:07Z",
       "monitoring": "public-metadata"
     },
     {
@@ -3991,7 +3991,7 @@
       "archived": false,
       "default_branch": "master",
       "pushed_at": "2026-12-08T02:42:36Z",
-      "updated_at": "2026-12-08T11:32:28Z",
+      "updated_at": "2026-12-09T16:38:38Z",
       "monitoring": "public-metadata"
     },
     {
@@ -4003,7 +4003,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-12-03T00:33:34Z",
-      "updated_at": "2026-12-08T00:05:47Z",
+      "updated_at": "2026-12-09T07:12:47Z",
       "monitoring": "public-metadata"
     },
     {
@@ -4051,7 +4051,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-12-08T16:31:41Z",
-      "updated_at": "2026-12-03T19:15:49Z",
+      "updated_at": "2026-12-09T17:09:46Z",
       "monitoring": "public-metadata"
     },
     {
@@ -4446,7 +4446,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-08T22:29:47Z",
+      "pushed_at": "2026-12-09T08:11:46Z",
       "updated_at": "2026-12-08T10:40:13Z",
       "monitoring": "public-metadata"
     },
@@ -4459,7 +4459,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-05-19T18:32:30Z",
-      "updated_at": "2026-06-30T16:49:01Z",
+      "updated_at": "2026-12-09T17:57:44Z",
       "monitoring": "public-metadata"
     },
     {
@@ -4483,7 +4483,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-12-08T01:00:02Z",
-      "updated_at": "2026-12-08T14:10:39Z",
+      "updated_at": "2026-12-09T17:41:13Z",
       "monitoring": "public-metadata"
     },
     {
@@ -4578,8 +4578,8 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-11-25T02:50:22Z",
-      "updated_at": "2026-12-09T03:20:39Z",
+      "pushed_at": "2026-12-09T05:49:53Z",
+      "updated_at": "2026-12-09T19:29:06Z",
       "monitoring": "public-metadata"
     },
     {
@@ -4663,7 +4663,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-11-10T18:46:47Z",
-      "updated_at": "2026-12-09T02:24:08Z",
+      "updated_at": "2026-12-09T17:08:18Z",
       "monitoring": "public-metadata"
     },
     {
@@ -4819,7 +4819,7 @@
       "archived": false,
       "default_branch": "v2",
       "pushed_at": "2026-11-03T18:47:40Z",
-      "updated_at": "2026-12-08T00:53:00Z",
+      "updated_at": "2026-12-09T12:18:00Z",
       "monitoring": "public-metadata"
     },
     {
@@ -5107,7 +5107,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-11-18T13:03:23Z",
-      "updated_at": "2026-12-08T15:17:55Z",
+      "updated_at": "2026-12-09T17:47:38Z",
       "monitoring": "public-metadata"
     },
     {
@@ -5155,7 +5155,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-11-02T17:40:33Z",
-      "updated_at": "2026-12-05T21:47:42Z",
+      "updated_at": "2026-12-09T17:47:50Z",
       "monitoring": "public-metadata"
     },
     {
@@ -5238,7 +5238,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-08T13:26:30Z",
+      "pushed_at": "2026-12-09T15:07:06Z",
       "updated_at": "2026-10-30T22:11:18Z",
       "monitoring": "public-metadata"
     },
@@ -5275,7 +5275,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-08-31T20:09:25Z",
-      "updated_at": "2026-12-05T01:04:18Z",
+      "updated_at": "2026-12-09T14:54:37Z",
       "monitoring": "public-metadata"
     },
     {
@@ -5286,8 +5286,8 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-09T00:34:12Z",
-      "updated_at": "2026-12-08T14:04:05Z",
+      "pushed_at": "2026-12-09T20:34:33Z",
+      "updated_at": "2026-12-09T15:20:58Z",
       "monitoring": "public-metadata"
     },
     {
@@ -5431,7 +5431,7 @@
       "archived": false,
       "default_branch": "master",
       "pushed_at": "2026-12-07T11:39:33Z",
-      "updated_at": "2026-12-07T23:56:41Z",
+      "updated_at": "2026-12-09T12:34:46Z",
       "monitoring": "public-metadata"
     },
     {
@@ -5647,7 +5647,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-09-04T09:49:34Z",
-      "updated_at": "2026-12-09T00:08:29Z",
+      "updated_at": "2026-12-09T15:20:44Z",
       "monitoring": "public-metadata"
     },
     {
@@ -5779,7 +5779,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-11-09T17:55:38Z",
-      "updated_at": "2026-11-20T08:53:40Z",
+      "updated_at": "2026-12-09T19:29:05Z",
       "monitoring": "public-metadata"
     },
     {
@@ -5815,7 +5815,7 @@
       "archived": true,
       "default_branch": "master",
       "pushed_at": "2025-03-15T06:20:32Z",
-      "updated_at": "2026-12-09T00:10:05Z",
+      "updated_at": "2026-12-09T16:32:16Z",
       "monitoring": "public-metadata"
     },
     {
@@ -5874,8 +5874,8 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-08T21:23:22Z",
-      "updated_at": "2026-11-10T23:01:42Z",
+      "pushed_at": "2026-12-09T11:13:07Z",
+      "updated_at": "2026-12-09T16:32:29Z",
       "monitoring": "public-metadata"
     },
     {
@@ -5911,7 +5911,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-11-16T03:08:51Z",
-      "updated_at": "2026-12-09T04:29:40Z",
+      "updated_at": "2026-12-09T19:38:13Z",
       "monitoring": "public-metadata"
     },
     {
@@ -5923,7 +5923,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-12-03T01:13:06Z",
-      "updated_at": "2026-12-09T03:38:44Z",
+      "updated_at": "2026-12-09T16:31:01Z",
       "monitoring": "public-metadata"
     },
     {
@@ -5982,7 +5982,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "master",
-      "pushed_at": "2026-11-03T19:37:14Z",
+      "pushed_at": "2026-12-09T08:25:46Z",
       "updated_at": "2026-11-18T19:20:37Z",
       "monitoring": "public-metadata"
     },
@@ -6031,7 +6031,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2025-08-18T20:49:30Z",
-      "updated_at": "2026-12-09T00:05:49Z",
+      "updated_at": "2026-12-09T07:17:18Z",
       "monitoring": "public-metadata"
     },
     {
@@ -6294,7 +6294,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-09T01:53:33Z",
+      "pushed_at": "2026-12-09T18:57:38Z",
       "updated_at": "2026-12-08T22:42:12Z",
       "monitoring": "public-metadata"
     },
@@ -6306,8 +6306,8 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-08T21:06:05Z",
-      "updated_at": "2026-12-09T03:54:12Z",
+      "pushed_at": "2026-12-09T18:01:13Z",
+      "updated_at": "2026-12-09T19:03:25Z",
       "monitoring": "public-metadata"
     },
     {
@@ -6318,8 +6318,8 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-08T23:34:37Z",
-      "updated_at": "2026-12-09T01:57:32Z",
+      "pushed_at": "2026-12-09T19:46:59Z",
+      "updated_at": "2026-12-09T19:03:06Z",
       "monitoring": "public-metadata"
     },
     {
@@ -6330,8 +6330,8 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-09T00:39:40Z",
-      "updated_at": "2026-12-08T21:07:21Z",
+      "pushed_at": "2026-12-09T18:54:53Z",
+      "updated_at": "2026-12-09T19:03:37Z",
       "monitoring": "public-metadata"
     },
     {
@@ -6342,8 +6342,8 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-09T02:44:44Z",
-      "updated_at": "2026-12-08T01:56:54Z",
+      "pushed_at": "2026-12-09T20:27:20Z",
+      "updated_at": "2026-12-09T19:02:48Z",
       "monitoring": "public-metadata"
     },
     {
@@ -6354,8 +6354,8 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-09T04:22:17Z",
-      "updated_at": "2026-12-09T05:29:25Z",
+      "pushed_at": "2026-12-09T20:33:20Z",
+      "updated_at": "2026-12-09T19:25:09Z",
       "monitoring": "public-metadata"
     },
     {
@@ -6378,8 +6378,8 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-08T21:00:16Z",
-      "updated_at": "2026-12-09T05:29:14Z",
+      "pushed_at": "2026-12-09T17:49:30Z",
+      "updated_at": "2026-12-09T20:09:16Z",
       "monitoring": "public-metadata"
     },
     {
@@ -6486,7 +6486,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-09T05:22:04Z",
+      "pushed_at": "2026-12-09T19:27:53Z",
       "updated_at": "2026-12-09T04:50:38Z",
       "monitoring": "public-metadata"
     },
@@ -6511,7 +6511,7 @@
       "archived": true,
       "default_branch": "master",
       "pushed_at": "2021-07-05T14:02:41Z",
-      "updated_at": "2026-11-23T22:34:13Z",
+      "updated_at": "2026-12-09T17:35:27Z",
       "monitoring": "public-metadata"
     },
     {
@@ -6582,8 +6582,8 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-08T22:18:35Z",
-      "updated_at": "2026-12-09T00:21:54Z",
+      "pushed_at": "2026-12-09T10:11:29Z",
+      "updated_at": "2026-12-09T19:52:26Z",
       "monitoring": "public-metadata"
     },
     {
@@ -6594,8 +6594,8 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-02T14:12:06Z",
-      "updated_at": "2026-12-09T00:54:59Z",
+      "pushed_at": "2026-12-09T17:01:01Z",
+      "updated_at": "2026-12-09T19:25:44Z",
       "monitoring": "public-metadata"
     },
     {
@@ -6607,7 +6607,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-12-02T14:22:29Z",
-      "updated_at": "2026-12-02T12:40:41Z",
+      "updated_at": "2026-12-09T19:29:05Z",
       "monitoring": "public-metadata"
     },
     {
@@ -6787,7 +6787,7 @@
       "archived": true,
       "default_branch": "main",
       "pushed_at": "2023-04-10T00:02:26Z",
-      "updated_at": "2026-11-11T02:25:49Z",
+      "updated_at": "2026-12-09T17:00:01Z",
       "monitoring": "public-metadata"
     },
     {
@@ -6882,7 +6882,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-09T03:58:51Z",
+      "pushed_at": "2026-12-09T19:07:50Z",
       "updated_at": "2026-12-09T03:16:49Z",
       "monitoring": "public-metadata"
     },
@@ -6918,7 +6918,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "master",
-      "pushed_at": "2026-12-08T22:05:39Z",
+      "pushed_at": "2026-12-09T17:55:27Z",
       "updated_at": "2026-11-19T19:28:47Z",
       "monitoring": "public-metadata"
     },
@@ -7158,7 +7158,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-09T03:54:30Z",
+      "pushed_at": "2026-12-09T20:33:13Z",
       "updated_at": "2026-12-08T14:57:51Z",
       "monitoring": "public-metadata"
     },
@@ -7422,8 +7422,8 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-09T04:26:49Z",
-      "updated_at": "2026-12-08T18:52:39Z",
+      "pushed_at": "2026-12-09T19:10:10Z",
+      "updated_at": "2026-12-09T19:29:18Z",
       "monitoring": "public-metadata"
     },
     {
@@ -7494,8 +7494,8 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-09T05:35:30Z",
-      "updated_at": "2026-12-09T05:38:21Z",
+      "pushed_at": "2026-12-09T20:29:53Z",
+      "updated_at": "2026-12-09T20:41:40Z",
       "monitoring": "public-metadata"
     },
     {
@@ -7590,7 +7590,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2025-11-20T02:33:17Z",
+      "pushed_at": "2026-12-09T09:06:31Z",
       "updated_at": "2026-10-14T14:39:32Z",
       "monitoring": "public-metadata"
     },
@@ -7854,7 +7854,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-02T14:42:27Z",
+      "pushed_at": "2026-12-09T14:26:12Z",
       "updated_at": "2026-11-30T06:40:12Z",
       "monitoring": "public-metadata"
     },
@@ -7998,7 +7998,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-08T22:45:56Z",
+      "pushed_at": "2026-12-09T08:40:11Z",
       "updated_at": "2026-11-11T23:30:21Z",
       "monitoring": "public-metadata"
     },
@@ -8035,7 +8035,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-10-01T21:37:15Z",
-      "updated_at": "2026-12-09T05:33:31Z",
+      "updated_at": "2026-12-09T20:27:11Z",
       "monitoring": "public-metadata"
     },
     {
@@ -8239,7 +8239,7 @@
       "archived": false,
       "default_branch": "master",
       "pushed_at": "2026-06-17T17:35:18Z",
-      "updated_at": "2026-12-08T17:38:32Z",
+      "updated_at": "2026-12-09T16:00:42Z",
       "monitoring": "public-metadata"
     },
     {
@@ -8296,10 +8296,10 @@
       "url": "https://github.com/google/audio-to-tactile",
       "description": "Feeling sound with tactile interfaces.",
       "fork": false,
-      "archived": true,
+      "archived": false,
       "default_branch": "main",
       "pushed_at": "2024-08-27T19:32:37Z",
-      "updated_at": "2026-11-28T20:42:50Z",
+      "updated_at": "2026-12-09T18:49:49Z",
       "monitoring": "public-metadata"
     },
     {
@@ -8527,7 +8527,7 @@
       "archived": true,
       "default_branch": "master",
       "pushed_at": "2025-03-02T07:46:39Z",
-      "updated_at": "2026-12-06T22:19:53Z",
+      "updated_at": "2026-12-09T12:34:21Z",
       "monitoring": "public-metadata"
     },
     {
@@ -8550,7 +8550,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-08T21:56:54Z",
+      "pushed_at": "2026-12-09T14:32:17Z",
       "updated_at": "2026-11-10T18:36:56Z",
       "monitoring": "public-metadata"
     },
@@ -8610,8 +8610,8 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-08T22:21:22Z",
-      "updated_at": "2026-12-09T05:20:19Z",
+      "pushed_at": "2026-12-09T19:17:17Z",
+      "updated_at": "2026-12-09T20:06:08Z",
       "monitoring": "public-metadata"
     },
     {
@@ -8743,7 +8743,7 @@
       "archived": false,
       "default_branch": "master",
       "pushed_at": "2026-12-07T22:24:41Z",
-      "updated_at": "2026-11-11T23:48:53Z",
+      "updated_at": "2026-12-09T16:32:12Z",
       "monitoring": "public-metadata"
     },
     {
@@ -8934,7 +8934,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-09T02:39:30Z",
+      "pushed_at": "2026-12-09T20:22:46Z",
       "updated_at": "2026-11-12T06:11:23Z",
       "monitoring": "public-metadata"
     },
@@ -9006,7 +9006,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-08T23:38:51Z",
+      "pushed_at": "2026-12-09T18:36:56Z",
       "updated_at": "2026-11-12T16:26:32Z",
       "monitoring": "public-metadata"
     },
@@ -9043,7 +9043,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-12-03T17:08:49Z",
-      "updated_at": "2026-12-08T17:32:10Z",
+      "updated_at": "2026-12-09T17:20:15Z",
       "monitoring": "public-metadata"
     },
     {
@@ -9330,8 +9330,8 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-09T04:01:36Z",
-      "updated_at": "2026-12-08T17:27:01Z",
+      "pushed_at": "2026-12-09T06:26:09Z",
+      "updated_at": "2026-12-09T11:28:16Z",
       "monitoring": "public-metadata"
     },
     {
@@ -9439,7 +9439,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-12-05T11:20:51Z",
-      "updated_at": "2026-12-08T23:18:33Z",
+      "updated_at": "2026-12-09T10:14:47Z",
       "monitoring": "public-metadata"
     },
     {
@@ -9511,7 +9511,7 @@
       "archived": false,
       "default_branch": "master",
       "pushed_at": "2026-12-03T11:09:53Z",
-      "updated_at": "2026-12-08T18:52:06Z",
+      "updated_at": "2026-12-09T20:37:41Z",
       "monitoring": "public-metadata"
     },
     {
@@ -9642,7 +9642,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-09T01:17:10Z",
+      "pushed_at": "2026-12-09T13:00:55Z",
       "updated_at": "2026-12-09T01:22:18Z",
       "monitoring": "public-metadata"
     },
@@ -9654,7 +9654,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-07T11:17:24Z",
+      "pushed_at": "2026-12-09T14:56:47Z",
       "updated_at": "2026-12-05T12:57:36Z",
       "monitoring": "public-metadata"
     },
@@ -9703,7 +9703,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2023-05-23T23:56:49Z",
-      "updated_at": "2026-12-06T16:21:17Z",
+      "updated_at": "2026-12-09T16:32:19Z",
       "monitoring": "public-metadata"
     },
     {
@@ -9739,7 +9739,7 @@
       "archived": true,
       "default_branch": "master",
       "pushed_at": "2026-12-04T09:34:03Z",
-      "updated_at": "2026-12-05T08:26:26Z",
+      "updated_at": "2026-12-09T16:31:58Z",
       "monitoring": "public-metadata"
     },
     {
@@ -9798,7 +9798,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-07T20:27:26Z",
+      "pushed_at": "2026-12-09T11:44:36Z",
       "updated_at": "2026-12-07T04:51:44Z",
       "monitoring": "public-metadata"
     },
@@ -9907,7 +9907,7 @@
       "archived": false,
       "default_branch": "master",
       "pushed_at": "2026-11-30T19:36:11Z",
-      "updated_at": "2026-09-26T00:38:01Z",
+      "updated_at": "2026-12-09T16:32:23Z",
       "monitoring": "public-metadata"
     },
     {
@@ -9931,7 +9931,7 @@
       "archived": false,
       "default_branch": "master",
       "pushed_at": "2026-11-20T16:00:13Z",
-      "updated_at": "2026-12-09T03:43:53Z",
+      "updated_at": "2026-12-09T16:14:40Z",
       "monitoring": "public-metadata"
     },
     {
@@ -10050,8 +10050,8 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-02T23:47:01Z",
-      "updated_at": "2026-12-01T04:35:26Z",
+      "pushed_at": "2026-12-09T20:00:53Z",
+      "updated_at": "2026-12-09T15:35:08Z",
       "monitoring": "public-metadata"
     },
     {
@@ -10123,7 +10123,7 @@
       "archived": false,
       "default_branch": "master",
       "pushed_at": "2026-12-08T22:06:14Z",
-      "updated_at": "2026-11-30T07:29:22Z",
+      "updated_at": "2026-12-09T16:31:58Z",
       "monitoring": "public-metadata"
     },
     {
@@ -10135,7 +10135,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-12-06T03:37:21Z",
-      "updated_at": "2026-11-30T02:46:35Z",
+      "updated_at": "2026-12-09T16:32:52Z",
       "monitoring": "public-metadata"
     },
     {
@@ -10386,8 +10386,8 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-04T06:17:15Z",
-      "updated_at": "2026-11-26T17:33:32Z",
+      "pushed_at": "2026-12-09T12:42:57Z",
+      "updated_at": "2026-12-09T16:32:42Z",
       "monitoring": "public-metadata"
     },
     {
@@ -11094,7 +11094,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "master",
-      "pushed_at": "2026-12-08T14:52:33Z",
+      "pushed_at": "2026-12-09T17:47:57Z",
       "updated_at": "2026-11-10T15:57:44Z",
       "monitoring": "public-metadata"
     },
@@ -11226,7 +11226,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "master",
-      "pushed_at": "2026-12-09T00:14:05Z",
+      "pushed_at": "2026-12-09T20:02:41Z",
       "updated_at": "2026-12-08T21:45:30Z",
       "monitoring": "public-metadata"
     },
@@ -11263,7 +11263,7 @@
       "archived": true,
       "default_branch": "master",
       "pushed_at": "2024-08-01T20:51:28Z",
-      "updated_at": "2026-12-03T11:31:26Z",
+      "updated_at": "2026-12-09T12:34:06Z",
       "monitoring": "public-metadata"
     },
     {
@@ -11550,8 +11550,8 @@
       "fork": false,
       "archived": false,
       "default_branch": "master",
-      "pushed_at": "2026-12-09T04:43:07Z",
-      "updated_at": "2026-12-08T21:51:23Z",
+      "pushed_at": "2026-12-09T20:19:56Z",
+      "updated_at": "2026-12-09T16:05:52Z",
       "monitoring": "public-metadata"
     },
     {
@@ -11644,10 +11644,10 @@
       "url": "https://github.com/google/coapblaster",
       "description": "A Java Library for implementing CoAP clients and servers.",
       "fork": false,
-      "archived": false,
+      "archived": true,
       "default_branch": "master",
       "pushed_at": "2025-12-16T00:05:55Z",
-      "updated_at": "2026-08-30T07:09:31Z",
+      "updated_at": "2026-12-09T16:44:49Z",
       "monitoring": "public-metadata"
     },
     {
@@ -11755,7 +11755,7 @@
       "archived": true,
       "default_branch": "master",
       "pushed_at": "2026-08-30T19:49:57Z",
-      "updated_at": "2026-12-08T10:39:39Z",
+      "updated_at": "2026-12-09T16:57:38Z",
       "monitoring": "public-metadata"
     },
     {
@@ -11863,7 +11863,7 @@
       "archived": true,
       "default_branch": "main",
       "pushed_at": "2023-07-12T20:25:01Z",
-      "updated_at": "2026-12-08T10:23:00Z",
+      "updated_at": "2026-12-09T18:04:38Z",
       "monitoring": "public-metadata"
     },
     {
@@ -11971,7 +11971,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-11-27T04:39:38Z",
-      "updated_at": "2026-12-07T11:17:17Z",
+      "updated_at": "2026-12-09T16:32:23Z",
       "monitoring": "public-metadata"
     },
     {
@@ -12031,7 +12031,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-12-08T16:02:38Z",
-      "updated_at": "2026-12-09T03:24:44Z",
+      "updated_at": "2026-12-09T20:00:09Z",
       "monitoring": "public-metadata"
     },
     {
@@ -12318,8 +12318,8 @@
       "fork": false,
       "archived": false,
       "default_branch": "master",
-      "pushed_at": "2026-12-08T19:30:07Z",
-      "updated_at": "2026-12-08T23:34:38Z",
+      "pushed_at": "2026-12-09T16:21:19Z",
+      "updated_at": "2026-12-09T16:39:25Z",
       "monitoring": "public-metadata"
     },
     {
@@ -12990,7 +12990,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-09T00:26:07Z",
+      "pushed_at": "2026-12-09T19:03:14Z",
       "updated_at": "2026-12-09T03:05:52Z",
       "monitoring": "public-metadata"
     },
@@ -13002,8 +13002,8 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-09T04:20:36Z",
-      "updated_at": "2026-12-07T06:21:39Z",
+      "pushed_at": "2026-12-09T19:47:12Z",
+      "updated_at": "2026-12-09T15:41:27Z",
       "monitoring": "public-metadata"
     },
     {
@@ -13015,7 +13015,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-12-01T14:17:59Z",
-      "updated_at": "2026-11-20T16:39:42Z",
+      "updated_at": "2026-12-09T16:32:50Z",
       "monitoring": "public-metadata"
     },
     {
@@ -13326,7 +13326,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-09T03:56:36Z",
+      "pushed_at": "2026-12-09T20:42:08Z",
       "updated_at": "2026-12-05T23:19:57Z",
       "monitoring": "public-metadata"
     },
@@ -13338,8 +13338,8 @@
       "fork": true,
       "archived": false,
       "default_branch": "master",
-      "pushed_at": "2026-12-09T00:57:47Z",
-      "updated_at": "2026-12-09T01:00:18Z",
+      "pushed_at": "2026-12-09T18:31:26Z",
+      "updated_at": "2026-12-09T16:19:33Z",
       "monitoring": "public-metadata"
     },
     {
@@ -13579,7 +13579,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-12-01T03:54:25Z",
-      "updated_at": "2026-11-11T23:59:02Z",
+      "updated_at": "2026-12-09T16:32:18Z",
       "monitoring": "public-metadata"
     },
     {
@@ -13591,7 +13591,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-12-01T12:57:03Z",
-      "updated_at": "2026-10-30T21:10:20Z",
+      "updated_at": "2026-12-09T16:32:28Z",
       "monitoring": "public-metadata"
     },
     {
@@ -13686,7 +13686,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-09T03:18:28Z",
+      "pushed_at": "2026-12-09T17:37:16Z",
       "updated_at": "2026-12-09T03:12:09Z",
       "monitoring": "public-metadata"
     },
@@ -13891,7 +13891,7 @@
       "archived": false,
       "default_branch": "r1.10",
       "pushed_at": "2026-12-02T23:05:30Z",
-      "updated_at": "2026-12-08T23:03:43Z",
+      "updated_at": "2026-12-09T16:32:10Z",
       "monitoring": "public-metadata"
     },
     {
@@ -14047,7 +14047,7 @@
       "archived": false,
       "default_branch": "master",
       "pushed_at": "2026-12-03T19:27:51Z",
-      "updated_at": "2026-12-05T15:11:51Z",
+      "updated_at": "2026-12-09T12:13:23Z",
       "monitoring": "public-metadata"
     },
     {
@@ -14166,7 +14166,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-09T05:31:40Z",
+      "pushed_at": "2026-12-09T19:17:33Z",
       "updated_at": "2026-12-05T21:54:39Z",
       "monitoring": "public-metadata"
     },
@@ -14370,8 +14370,8 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-08T20:16:42Z",
-      "updated_at": "2026-12-05T03:02:22Z",
+      "pushed_at": "2026-12-09T18:21:30Z",
+      "updated_at": "2026-12-09T13:10:58Z",
       "monitoring": "public-metadata"
     },
     {
@@ -14502,7 +14502,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-08T14:55:24Z",
+      "pushed_at": "2026-12-09T20:18:50Z",
       "updated_at": "2026-11-29T00:09:42Z",
       "monitoring": "public-metadata"
     },
@@ -14683,7 +14683,7 @@
       "archived": false,
       "default_branch": "master",
       "pushed_at": "2026-11-12T10:32:02Z",
-      "updated_at": "2026-12-08T10:03:17Z",
+      "updated_at": "2026-12-09T16:32:14Z",
       "monitoring": "public-metadata"
     },
     {
@@ -14755,7 +14755,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-12-09T00:51:53Z",
-      "updated_at": "2026-12-04T22:42:35Z",
+      "updated_at": "2026-12-09T10:50:33Z",
       "monitoring": "public-metadata"
     },
     {
@@ -14791,7 +14791,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-12-02T06:19:08Z",
-      "updated_at": "2026-12-09T01:37:32Z",
+      "updated_at": "2026-12-09T08:12:16Z",
       "monitoring": "public-metadata"
     },
     {
@@ -14982,7 +14982,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-08T12:18:58Z",
+      "pushed_at": "2026-12-09T13:11:48Z",
       "updated_at": "2026-12-04T13:32:26Z",
       "monitoring": "public-metadata"
     },
@@ -15246,7 +15246,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-08T16:46:53Z",
+      "pushed_at": "2026-12-09T20:08:29Z",
       "updated_at": "2026-11-25T03:55:17Z",
       "monitoring": "public-metadata"
     },
@@ -15390,7 +15390,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-08T00:17:09Z",
+      "pushed_at": "2026-12-09T16:46:13Z",
       "updated_at": "2026-11-25T21:44:16Z",
       "monitoring": "public-metadata"
     },
@@ -15570,8 +15570,8 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-08T22:43:18Z",
-      "updated_at": "2026-12-09T05:33:38Z",
+      "pushed_at": "2026-12-09T19:50:06Z",
+      "updated_at": "2026-12-09T20:19:07Z",
       "monitoring": "public-metadata"
     },
     {
@@ -15775,7 +15775,7 @@
       "archived": true,
       "default_branch": "master",
       "pushed_at": "2023-04-09T23:42:46Z",
-      "updated_at": "2026-12-03T16:26:38Z",
+      "updated_at": "2026-12-09T09:06:15Z",
       "monitoring": "public-metadata"
     },
     {
@@ -15823,7 +15823,7 @@
       "archived": true,
       "default_branch": "master",
       "pushed_at": "2024-09-19T05:27:52Z",
-      "updated_at": "2026-12-09T02:26:46Z",
+      "updated_at": "2026-12-09T12:34:19Z",
       "monitoring": "public-metadata"
     },
     {
@@ -15906,8 +15906,8 @@
       "fork": false,
       "archived": false,
       "default_branch": "master",
-      "pushed_at": "2026-12-09T03:39:42Z",
-      "updated_at": "2026-12-08T11:50:21Z",
+      "pushed_at": "2026-12-09T17:34:06Z",
+      "updated_at": "2026-12-09T15:43:37Z",
       "monitoring": "public-metadata"
     },
     {
@@ -15979,7 +15979,7 @@
       "archived": true,
       "default_branch": "main",
       "pushed_at": "2025-03-27T23:20:31Z",
-      "updated_at": "2026-12-06T16:09:11Z",
+      "updated_at": "2026-12-09T12:34:13Z",
       "monitoring": "public-metadata"
     },
     {
@@ -16014,7 +16014,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-08T20:48:38Z",
+      "pushed_at": "2026-12-09T12:05:32Z",
       "updated_at": "2026-12-03T14:40:40Z",
       "monitoring": "public-metadata"
     },
@@ -16171,7 +16171,7 @@
       "archived": false,
       "default_branch": "release-v2",
       "pushed_at": "2025-12-23T16:39:03Z",
-      "updated_at": "2026-12-08T21:13:33Z",
+      "updated_at": "2026-12-09T08:34:08Z",
       "monitoring": "public-metadata"
     },
     {
@@ -16351,7 +16351,7 @@
       "archived": false,
       "default_branch": "master",
       "pushed_at": "2026-06-05T12:40:04Z",
-      "updated_at": "2026-11-24T08:20:16Z",
+      "updated_at": "2026-12-09T10:22:06Z",
       "monitoring": "public-metadata"
     },
     {
@@ -16554,7 +16554,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "master",
-      "pushed_at": "2026-12-08T17:24:44Z",
+      "pushed_at": "2026-12-09T11:02:14Z",
       "updated_at": "2026-11-26T00:31:07Z",
       "monitoring": "public-metadata"
     },
@@ -16567,7 +16567,7 @@
       "archived": false,
       "default_branch": "master",
       "pushed_at": "2026-12-04T18:11:59Z",
-      "updated_at": "2026-12-03T05:24:09Z",
+      "updated_at": "2026-12-09T16:32:11Z",
       "monitoring": "public-metadata"
     },
     {
@@ -16662,8 +16662,8 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-09T05:22:27Z",
-      "updated_at": "2026-12-08T23:38:29Z",
+      "pushed_at": "2026-12-09T20:11:44Z",
+      "updated_at": "2026-12-09T20:37:20Z",
       "monitoring": "public-metadata"
     },
     {
@@ -16674,7 +16674,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-09T05:10:37Z",
+      "pushed_at": "2026-12-09T19:28:54Z",
       "updated_at": "2026-11-12T13:00:48Z",
       "monitoring": "public-metadata"
     },
@@ -16747,7 +16747,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-12-08T10:43:49Z",
-      "updated_at": "2026-11-22T07:27:45Z",
+      "updated_at": "2026-12-09T16:32:46Z",
       "monitoring": "public-metadata"
     },
     {
@@ -16807,7 +16807,7 @@
       "archived": false,
       "default_branch": "master",
       "pushed_at": "2026-12-08T13:44:41Z",
-      "updated_at": "2026-12-09T00:54:19Z",
+      "updated_at": "2026-12-09T12:22:39Z",
       "monitoring": "public-metadata"
     },
     {
@@ -16831,7 +16831,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-12-09T02:28:40Z",
-      "updated_at": "2026-12-08T23:18:31Z",
+      "updated_at": "2026-12-09T06:59:20Z",
       "monitoring": "public-metadata"
     },
     {
@@ -16891,7 +16891,7 @@
       "archived": false,
       "default_branch": "master",
       "pushed_at": "2026-12-08T14:08:56Z",
-      "updated_at": "2026-11-12T11:59:57Z",
+      "updated_at": "2026-12-09T16:32:10Z",
       "monitoring": "public-metadata"
     },
     {
@@ -16927,7 +16927,7 @@
       "archived": true,
       "default_branch": "main",
       "pushed_at": "2024-04-22T19:22:36Z",
-      "updated_at": "2026-12-08T08:12:22Z",
+      "updated_at": "2026-12-09T06:41:09Z",
       "monitoring": "public-metadata"
     },
     {
@@ -16963,7 +16963,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-10-02T15:48:04Z",
-      "updated_at": "2026-12-08T21:33:54Z",
+      "updated_at": "2026-12-09T18:56:04Z",
       "monitoring": "public-metadata"
     },
     {
@@ -17238,8 +17238,8 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-09T00:43:26Z",
-      "updated_at": "2026-12-09T01:35:19Z",
+      "pushed_at": "2026-12-09T15:54:18Z",
+      "updated_at": "2026-12-09T20:11:44Z",
       "monitoring": "public-metadata"
     },
     {
@@ -17287,7 +17287,7 @@
       "archived": true,
       "default_branch": "main",
       "pushed_at": "2023-05-16T14:42:30Z",
-      "updated_at": "2026-12-09T04:23:50Z",
+      "updated_at": "2026-12-09T20:11:36Z",
       "monitoring": "public-metadata"
     },
     {
@@ -17310,7 +17310,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2025-11-18T12:10:24Z",
+      "pushed_at": "2026-12-09T17:24:05Z",
       "updated_at": "2026-07-21T09:36:53Z",
       "monitoring": "public-metadata"
     },
@@ -17539,7 +17539,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-12-01T07:57:03Z",
-      "updated_at": "2026-12-08T21:45:41Z",
+      "updated_at": "2026-12-09T08:28:06Z",
       "monitoring": "public-metadata"
     },
     {
@@ -17682,7 +17682,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-09T04:08:57Z",
+      "pushed_at": "2026-12-09T20:20:42Z",
       "updated_at": "2026-12-05T23:30:13Z",
       "monitoring": "public-metadata"
     },
@@ -18055,7 +18055,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-12-07T16:54:03Z",
-      "updated_at": "2026-12-09T01:51:38Z",
+      "updated_at": "2026-12-09T16:46:09Z",
       "monitoring": "public-metadata"
     },
     {
@@ -18102,7 +18102,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-08T20:13:21Z",
+      "pushed_at": "2026-12-09T17:35:53Z",
       "updated_at": "2026-12-09T00:54:39Z",
       "monitoring": "public-metadata"
     },
@@ -18115,7 +18115,7 @@
       "archived": true,
       "default_branch": "main",
       "pushed_at": "2025-05-30T20:45:51Z",
-      "updated_at": "2026-12-08T07:28:09Z",
+      "updated_at": "2026-12-09T12:34:25Z",
       "monitoring": "public-metadata"
     },
     {
@@ -18510,7 +18510,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "master",
-      "pushed_at": "2026-12-05T00:15:11Z",
+      "pushed_at": "2026-12-09T18:28:55Z",
       "updated_at": "2026-12-09T00:50:05Z",
       "monitoring": "public-metadata"
     },
@@ -18556,10 +18556,10 @@
       "url": "https://github.com/google/git-appraise",
       "description": "Distributed code review system for Git repos",
       "fork": false,
-      "archived": false,
+      "archived": true,
       "default_branch": "master",
       "pushed_at": "2023-08-12T01:06:27Z",
-      "updated_at": "2026-12-07T12:05:17Z",
+      "updated_at": "2026-12-09T16:45:02Z",
       "monitoring": "public-metadata"
     },
     {
@@ -18580,10 +18580,10 @@
       "url": "https://github.com/google/git-appraise-web",
       "description": "Web UI for git-appraise",
       "fork": false,
-      "archived": false,
+      "archived": true,
       "default_branch": "master",
       "pushed_at": "2023-06-20T22:29:37Z",
-      "updated_at": "2026-10-08T03:21:09Z",
+      "updated_at": "2026-12-09T16:45:07Z",
       "monitoring": "public-metadata"
     },
     {
@@ -18859,7 +18859,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-11-14T03:31:34Z",
-      "updated_at": "2026-11-01T09:27:22Z",
+      "updated_at": "2026-12-09T10:12:27Z",
       "monitoring": "public-metadata"
     },
     {
@@ -19110,8 +19110,8 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-09T00:37:40Z",
-      "updated_at": "2026-12-09T05:34:16Z",
+      "pushed_at": "2026-12-09T18:30:59Z",
+      "updated_at": "2026-12-09T20:28:59Z",
       "monitoring": "public-metadata"
     },
     {
@@ -19158,7 +19158,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-08T02:17:08Z",
+      "pushed_at": "2026-12-09T17:49:27Z",
       "updated_at": "2026-07-21T09:25:00Z",
       "monitoring": "public-metadata"
     },
@@ -19183,7 +19183,7 @@
       "archived": false,
       "default_branch": "master",
       "pushed_at": "2026-12-03T22:08:04Z",
-      "updated_at": "2026-11-19T18:32:52Z",
+      "updated_at": "2026-12-09T13:06:58Z",
       "monitoring": "public-metadata"
     },
     {
@@ -19267,7 +19267,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-12-09T02:35:20Z",
-      "updated_at": "2026-12-08T14:23:21Z",
+      "updated_at": "2026-12-09T18:35:27Z",
       "monitoring": "public-metadata"
     },
     {
@@ -19303,7 +19303,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-12-09T01:50:21Z",
-      "updated_at": "2026-11-12T18:44:43Z",
+      "updated_at": "2026-12-09T16:32:45Z",
       "monitoring": "public-metadata"
     },
     {
@@ -19326,8 +19326,8 @@
       "fork": false,
       "archived": false,
       "default_branch": "master",
-      "pushed_at": "2026-12-07T15:11:31Z",
-      "updated_at": "2026-12-07T22:26:07Z",
+      "pushed_at": "2026-12-09T14:13:45Z",
+      "updated_at": "2026-12-09T17:59:09Z",
       "monitoring": "public-metadata"
     },
     {
@@ -19375,7 +19375,7 @@
       "archived": false,
       "default_branch": "master",
       "pushed_at": "2026-07-09T18:03:15Z",
-      "updated_at": "2026-12-04T13:48:52Z",
+      "updated_at": "2026-12-09T08:28:58Z",
       "monitoring": "public-metadata"
     },
     {
@@ -19543,7 +19543,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-09-10T21:55:32Z",
-      "updated_at": "2026-11-09T19:41:19Z",
+      "updated_at": "2026-12-09T17:30:47Z",
       "monitoring": "public-metadata"
     },
     {
@@ -19627,7 +19627,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-04-22T00:30:41Z",
-      "updated_at": "2026-07-22T16:37:58Z",
+      "updated_at": "2026-12-09T18:00:31Z",
       "monitoring": "public-metadata"
     },
     {
@@ -19662,7 +19662,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-07T19:02:42Z",
+      "pushed_at": "2026-12-09T20:10:28Z",
       "updated_at": "2026-11-27T18:23:47Z",
       "monitoring": "public-metadata"
     },
@@ -19878,7 +19878,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "master",
-      "pushed_at": "2026-12-02T02:33:38Z",
+      "pushed_at": "2026-12-09T19:46:49Z",
       "updated_at": "2026-11-03T13:19:27Z",
       "monitoring": "public-metadata"
     },
@@ -19890,7 +19890,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "master",
-      "pushed_at": "2026-12-04T15:23:52Z",
+      "pushed_at": "2026-12-09T19:20:28Z",
       "updated_at": "2026-12-06T10:17:05Z",
       "monitoring": "public-metadata"
     },
@@ -19915,7 +19915,7 @@
       "archived": true,
       "default_branch": "master",
       "pushed_at": "2020-11-11T02:01:37Z",
-      "updated_at": "2026-11-19T19:27:30Z",
+      "updated_at": "2026-12-09T12:34:11Z",
       "monitoring": "public-metadata"
     },
     {
@@ -19927,7 +19927,7 @@
       "archived": true,
       "default_branch": "master",
       "pushed_at": "2024-08-23T19:41:51Z",
-      "updated_at": "2026-12-04T23:23:36Z",
+      "updated_at": "2026-12-09T12:34:10Z",
       "monitoring": "public-metadata"
     },
     {
@@ -19987,7 +19987,7 @@
       "archived": true,
       "default_branch": "master",
       "pushed_at": "2020-09-28T13:57:17Z",
-      "updated_at": "2026-12-07T17:57:10Z",
+      "updated_at": "2026-12-09T17:24:28Z",
       "monitoring": "public-metadata"
     },
     {
@@ -19999,7 +19999,7 @@
       "archived": true,
       "default_branch": "master",
       "pushed_at": "2020-06-09T13:34:39Z",
-      "updated_at": "2026-11-29T13:23:12Z",
+      "updated_at": "2026-12-09T12:34:09Z",
       "monitoring": "public-metadata"
     },
     {
@@ -20011,7 +20011,7 @@
       "archived": false,
       "default_branch": "master",
       "pushed_at": "2026-02-27T13:47:34Z",
-      "updated_at": "2026-12-08T17:01:27Z",
+      "updated_at": "2026-12-09T12:34:14Z",
       "monitoring": "public-metadata"
     },
     {
@@ -20035,7 +20035,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-11-16T14:05:49Z",
-      "updated_at": "2026-12-08T08:54:22Z",
+      "updated_at": "2026-12-09T12:34:17Z",
       "monitoring": "public-metadata"
     },
     {
@@ -20130,8 +20130,8 @@
       "fork": false,
       "archived": false,
       "default_branch": "master",
-      "pushed_at": "2026-12-08T12:10:43Z",
-      "updated_at": "2026-12-07T13:00:45Z",
+      "pushed_at": "2026-12-09T14:20:36Z",
+      "updated_at": "2026-12-09T12:34:12Z",
       "monitoring": "public-metadata"
     },
     {
@@ -20190,7 +20190,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-11-25T13:37:29Z",
+      "pushed_at": "2026-12-09T14:11:00Z",
       "updated_at": "2026-11-11T18:12:23Z",
       "monitoring": "public-metadata"
     },
@@ -20203,7 +20203,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-12-07T17:16:54Z",
-      "updated_at": "2026-12-09T04:00:56Z",
+      "updated_at": "2026-12-09T12:50:52Z",
       "monitoring": "public-metadata"
     },
     {
@@ -20263,7 +20263,7 @@
       "archived": true,
       "default_branch": "master",
       "pushed_at": "2025-09-30T16:09:41Z",
-      "updated_at": "2026-12-05T04:41:43Z",
+      "updated_at": "2026-12-09T10:58:42Z",
       "monitoring": "public-metadata"
     },
     {
@@ -20335,7 +20335,7 @@
       "archived": true,
       "default_branch": "master",
       "pushed_at": "2019-07-17T16:18:01Z",
-      "updated_at": "2026-12-07T05:36:04Z",
+      "updated_at": "2026-12-09T12:34:12Z",
       "monitoring": "public-metadata"
     },
     {
@@ -20346,8 +20346,8 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-08T23:28:23Z",
-      "updated_at": "2026-12-08T01:36:32Z",
+      "pushed_at": "2026-12-09T19:51:12Z",
+      "updated_at": "2026-12-09T12:34:22Z",
       "monitoring": "public-metadata"
     },
     {
@@ -20371,7 +20371,7 @@
       "archived": false,
       "default_branch": "master",
       "pushed_at": "2026-12-01T20:44:50Z",
-      "updated_at": "2026-12-08T15:19:11Z",
+      "updated_at": "2026-12-09T12:34:19Z",
       "monitoring": "public-metadata"
     },
     {
@@ -20394,8 +20394,8 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-08T20:10:12Z",
-      "updated_at": "2026-12-09T02:56:03Z",
+      "pushed_at": "2026-12-09T20:41:35Z",
+      "updated_at": "2026-12-09T20:37:32Z",
       "monitoring": "public-metadata"
     },
     {
@@ -20406,7 +20406,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-08T18:33:05Z",
+      "pushed_at": "2026-12-09T12:26:50Z",
       "updated_at": "2026-12-04T03:21:21Z",
       "monitoring": "public-metadata"
     },
@@ -20431,7 +20431,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-12-03T19:11:02Z",
-      "updated_at": "2026-10-13T18:33:02Z",
+      "updated_at": "2026-12-09T12:34:22Z",
       "monitoring": "public-metadata"
     },
     {
@@ -20442,7 +20442,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-08T16:45:35Z",
+      "pushed_at": "2026-12-09T17:31:52Z",
       "updated_at": "2026-12-08T15:31:19Z",
       "monitoring": "public-metadata"
     },
@@ -20455,7 +20455,7 @@
       "archived": false,
       "default_branch": "master",
       "pushed_at": "2025-03-19T23:47:36Z",
-      "updated_at": "2026-12-08T11:44:16Z",
+      "updated_at": "2026-12-09T12:34:11Z",
       "monitoring": "public-metadata"
     },
     {
@@ -20467,7 +20467,7 @@
       "archived": false,
       "default_branch": "master",
       "pushed_at": "2026-07-16T20:32:38Z",
-      "updated_at": "2026-11-30T07:33:16Z",
+      "updated_at": "2026-12-09T17:38:44Z",
       "monitoring": "public-metadata"
     },
     {
@@ -20551,7 +20551,7 @@
       "archived": false,
       "default_branch": "master",
       "pushed_at": "2026-12-04T21:36:02Z",
-      "updated_at": "2026-12-06T07:20:21Z",
+      "updated_at": "2026-12-09T06:20:22Z",
       "monitoring": "public-metadata"
     },
     {
@@ -20635,7 +20635,7 @@
       "archived": true,
       "default_branch": "master",
       "pushed_at": "2024-02-09T00:34:48Z",
-      "updated_at": "2026-12-08T11:47:18Z",
+      "updated_at": "2026-12-09T09:49:23Z",
       "monitoring": "public-metadata"
     },
     {
@@ -20646,7 +20646,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-09T01:22:03Z",
+      "pushed_at": "2026-12-09T19:11:28Z",
       "updated_at": "2026-12-07T13:13:26Z",
       "monitoring": "public-metadata"
     },
@@ -20790,7 +20790,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "master",
-      "pushed_at": "2026-12-08T23:36:44Z",
+      "pushed_at": "2026-12-09T19:47:59Z",
       "updated_at": "2026-12-09T02:37:58Z",
       "monitoring": "public-metadata"
     },
@@ -20934,8 +20934,8 @@
       "fork": false,
       "archived": false,
       "default_branch": "master",
-      "pushed_at": "2026-12-09T05:33:16Z",
-      "updated_at": "2026-11-28T14:37:19Z",
+      "pushed_at": "2026-12-09T06:01:01Z",
+      "updated_at": "2026-12-09T13:15:48Z",
       "monitoring": "public-metadata"
     },
     {
@@ -20947,7 +20947,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-12-08T18:29:22Z",
-      "updated_at": "2026-12-08T21:17:49Z",
+      "updated_at": "2026-12-09T10:40:21Z",
       "monitoring": "public-metadata"
     },
     {
@@ -21055,7 +21055,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-12-07T17:01:05Z",
-      "updated_at": "2026-12-03T15:17:00Z",
+      "updated_at": "2026-12-09T12:13:23Z",
       "monitoring": "public-metadata"
     },
     {
@@ -21114,8 +21114,8 @@
       "fork": false,
       "archived": false,
       "default_branch": "master",
-      "pushed_at": "2026-12-08T23:50:54Z",
-      "updated_at": "2026-12-09T03:28:46Z",
+      "pushed_at": "2026-12-09T20:22:33Z",
+      "updated_at": "2026-12-09T16:21:51Z",
       "monitoring": "public-metadata"
     },
     {
@@ -21163,7 +21163,7 @@
       "archived": false,
       "default_branch": "master",
       "pushed_at": "2026-12-01T18:01:49Z",
-      "updated_at": "2026-12-07T22:22:55Z",
+      "updated_at": "2026-12-09T16:31:51Z",
       "monitoring": "public-metadata"
     },
     {
@@ -21282,7 +21282,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-11-16T10:05:52Z",
+      "pushed_at": "2026-12-09T16:04:45Z",
       "updated_at": "2026-11-30T08:41:54Z",
       "monitoring": "public-metadata"
     },
@@ -21606,7 +21606,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-08T13:05:04Z",
+      "pushed_at": "2026-12-09T18:11:59Z",
       "updated_at": "2026-12-03T07:55:36Z",
       "monitoring": "public-metadata"
     },
@@ -21654,7 +21654,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-09T04:37:57Z",
+      "pushed_at": "2026-12-09T18:32:25Z",
       "updated_at": "2026-12-08T21:45:41Z",
       "monitoring": "public-metadata"
     },
@@ -21762,8 +21762,8 @@
       "fork": false,
       "archived": false,
       "default_branch": "master",
-      "pushed_at": "2026-12-08T19:49:57Z",
-      "updated_at": "2026-12-08T21:42:49Z",
+      "pushed_at": "2026-12-09T11:06:01Z",
+      "updated_at": "2026-12-09T16:45:28Z",
       "monitoring": "public-metadata"
     },
     {
@@ -21835,7 +21835,7 @@
       "archived": false,
       "default_branch": "master",
       "pushed_at": "2026-09-25T16:46:26Z",
-      "updated_at": "2026-12-04T01:16:45Z",
+      "updated_at": "2026-12-09T14:54:32Z",
       "monitoring": "public-metadata"
     },
     {
@@ -21870,7 +21870,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-09T03:27:34Z",
+      "pushed_at": "2026-12-09T14:17:06Z",
       "updated_at": "2026-12-06T05:43:33Z",
       "monitoring": "public-metadata"
     },
@@ -22806,8 +22806,8 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-09T00:31:25Z",
-      "updated_at": "2026-12-07T00:59:54Z",
+      "pushed_at": "2026-12-09T20:39:16Z",
+      "updated_at": "2026-12-09T16:33:32Z",
       "monitoring": "public-metadata"
     },
     {
@@ -22818,7 +22818,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-02T20:57:30Z",
+      "pushed_at": "2026-12-09T19:40:56Z",
       "updated_at": "2026-11-12T12:56:57Z",
       "monitoring": "public-metadata"
     },
@@ -23095,7 +23095,7 @@
       "archived": false,
       "default_branch": "master",
       "pushed_at": "2026-11-11T00:00:56Z",
-      "updated_at": "2026-12-03T06:57:59Z",
+      "updated_at": "2026-12-09T07:06:34Z",
       "monitoring": "public-metadata"
     },
     {
@@ -23107,7 +23107,7 @@
       "archived": true,
       "default_branch": "main",
       "pushed_at": "2023-01-05T18:35:51Z",
-      "updated_at": "2026-12-08T21:13:28Z",
+      "updated_at": "2026-12-09T12:34:08Z",
       "monitoring": "public-metadata"
     },
     {
@@ -23203,7 +23203,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-11-19T21:14:55Z",
-      "updated_at": "2026-12-06T02:04:39Z",
+      "updated_at": "2026-12-09T17:10:29Z",
       "monitoring": "public-metadata"
     },
     {
@@ -23227,7 +23227,7 @@
       "archived": true,
       "default_branch": "master",
       "pushed_at": "2024-08-21T14:58:21Z",
-      "updated_at": "2026-12-03T02:10:17Z",
+      "updated_at": "2026-12-09T12:34:20Z",
       "monitoring": "public-metadata"
     },
     {
@@ -23262,7 +23262,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "master",
-      "pushed_at": "2026-12-08T19:38:53Z",
+      "pushed_at": "2026-12-09T18:37:39Z",
       "updated_at": "2026-12-05T11:26:40Z",
       "monitoring": "public-metadata"
     },
@@ -23562,7 +23562,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-09T02:45:44Z",
+      "pushed_at": "2026-12-09T20:04:10Z",
       "updated_at": "2026-12-08T20:03:34Z",
       "monitoring": "public-metadata"
     },
@@ -23718,7 +23718,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-08T11:30:33Z",
+      "pushed_at": "2026-12-09T06:27:31Z",
       "updated_at": "2026-12-08T11:02:56Z",
       "monitoring": "public-metadata"
     },
@@ -24151,7 +24151,7 @@
       "archived": true,
       "default_branch": "main",
       "pushed_at": "2022-04-11T16:53:29Z",
-      "updated_at": "2026-11-27T02:00:18Z",
+      "updated_at": "2026-12-09T16:32:16Z",
       "monitoring": "public-metadata"
     },
     {
@@ -24186,7 +24186,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-08T21:04:36Z",
+      "pushed_at": "2026-12-09T14:29:17Z",
       "updated_at": "2026-11-12T16:02:16Z",
       "monitoring": "public-metadata"
     },
@@ -24258,7 +24258,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-08T17:25:12Z",
+      "pushed_at": "2026-12-09T14:15:54Z",
       "updated_at": "2026-12-07T19:12:00Z",
       "monitoring": "public-metadata"
     },
@@ -24367,7 +24367,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-12-07T22:06:46Z",
-      "updated_at": "2026-12-09T05:18:49Z",
+      "updated_at": "2026-12-09T20:27:58Z",
       "monitoring": "public-metadata"
     },
     {
@@ -24378,7 +24378,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-03T19:43:51Z",
+      "pushed_at": "2026-12-09T20:29:20Z",
       "updated_at": "2026-12-09T00:50:08Z",
       "monitoring": "public-metadata"
     },
@@ -24487,7 +24487,7 @@
       "archived": true,
       "default_branch": "main",
       "pushed_at": "2025-02-13T01:27:01Z",
-      "updated_at": "2026-12-09T00:31:05Z",
+      "updated_at": "2026-12-09T10:02:09Z",
       "monitoring": "public-metadata"
     },
     {
@@ -24524,6 +24524,18 @@
       "default_branch": "master",
       "pushed_at": "2019-07-18T01:57:58Z",
       "updated_at": "2026-07-21T08:31:26Z",
+      "monitoring": "public-metadata"
+    },
+    {
+      "full_name": "google/lean-virtio",
+      "owner": "google",
+      "url": "https://github.com/google/lean-virtio",
+      "description": "An Executable Formal Specification of VIRTIO 1.4 in Lean 4",
+      "fork": false,
+      "archived": false,
+      "default_branch": "main",
+      "pushed_at": "2026-12-09T16:07:45Z",
+      "updated_at": "2026-12-09T15:17:19Z",
       "monitoring": "public-metadata"
     },
     {
@@ -24595,7 +24607,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-11-12T20:07:07Z",
-      "updated_at": "2026-12-09T03:27:35Z",
+      "updated_at": "2026-12-09T11:57:35Z",
       "monitoring": "public-metadata"
     },
     {
@@ -24678,7 +24690,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-11-24T01:04:32Z",
+      "pushed_at": "2026-12-09T18:40:00Z",
       "updated_at": "2026-12-07T05:33:57Z",
       "monitoring": "public-metadata"
     },
@@ -24703,7 +24715,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-10-23T09:32:05Z",
-      "updated_at": "2026-12-05T14:35:47Z",
+      "updated_at": "2026-12-09T14:11:44Z",
       "monitoring": "public-metadata"
     },
     {
@@ -24763,7 +24775,7 @@
       "archived": false,
       "default_branch": "master",
       "pushed_at": "2026-12-04T12:02:13Z",
-      "updated_at": "2026-12-08T22:45:04Z",
+      "updated_at": "2026-12-09T12:50:57Z",
       "monitoring": "public-metadata"
     },
     {
@@ -24894,7 +24906,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-09T05:37:20Z",
+      "pushed_at": "2026-12-09T18:34:32Z",
       "updated_at": "2026-12-08T06:48:23Z",
       "monitoring": "public-metadata"
     },
@@ -25087,7 +25099,7 @@
       "archived": true,
       "default_branch": "master",
       "pushed_at": "2023-04-14T13:37:55Z",
-      "updated_at": "2026-11-20T04:31:39Z",
+      "updated_at": "2026-12-09T08:23:27Z",
       "monitoring": "public-metadata"
     },
     {
@@ -25230,7 +25242,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-08T23:56:51Z",
+      "pushed_at": "2026-12-09T09:12:33Z",
       "updated_at": "2026-12-08T17:17:59Z",
       "monitoring": "public-metadata"
     },
@@ -25255,7 +25267,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2025-11-27T14:06:06Z",
-      "updated_at": "2026-12-05T00:36:31Z",
+      "updated_at": "2026-12-09T12:18:30Z",
       "monitoring": "public-metadata"
     },
     {
@@ -25303,7 +25315,7 @@
       "archived": false,
       "default_branch": "master",
       "pushed_at": "2026-10-08T16:10:56Z",
-      "updated_at": "2026-11-02T01:19:41Z",
+      "updated_at": "2026-12-09T10:13:44Z",
       "monitoring": "public-metadata"
     },
     {
@@ -25435,7 +25447,7 @@
       "archived": true,
       "default_branch": "master",
       "pushed_at": "2025-05-17T21:14:20Z",
-      "updated_at": "2026-12-01T06:59:25Z",
+      "updated_at": "2026-12-09T09:49:36Z",
       "monitoring": "public-metadata"
     },
     {
@@ -25471,7 +25483,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2024-08-20T04:55:24Z",
-      "updated_at": "2026-12-09T01:27:57Z",
+      "updated_at": "2026-12-09T13:17:56Z",
       "monitoring": "public-metadata"
     },
     {
@@ -25638,8 +25650,8 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-04T15:30:09Z",
-      "updated_at": "2026-12-08T20:27:43Z",
+      "pushed_at": "2026-12-09T15:52:47Z",
+      "updated_at": "2026-12-09T16:02:41Z",
       "monitoring": "public-metadata"
     },
     {
@@ -25831,7 +25843,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-11-04T07:22:26Z",
-      "updated_at": "2026-12-08T06:29:17Z",
+      "updated_at": "2026-12-09T17:15:13Z",
       "monitoring": "public-metadata"
     },
     {
@@ -25855,7 +25867,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-12-07T22:54:50Z",
-      "updated_at": "2026-12-09T03:00:38Z",
+      "updated_at": "2026-12-09T20:33:30Z",
       "monitoring": "public-metadata"
     },
     {
@@ -25951,7 +25963,7 @@
       "archived": false,
       "default_branch": "master",
       "pushed_at": "2026-10-23T02:18:57Z",
-      "updated_at": "2026-12-09T00:54:20Z",
+      "updated_at": "2026-12-09T20:36:40Z",
       "monitoring": "public-metadata"
     },
     {
@@ -25963,7 +25975,7 @@
       "archived": false,
       "default_branch": "mdl-1.x",
       "pushed_at": "2026-05-03T01:41:50Z",
-      "updated_at": "2026-12-08T21:13:35Z",
+      "updated_at": "2026-12-09T15:42:34Z",
       "monitoring": "public-metadata"
     },
     {
@@ -26008,10 +26020,10 @@
       "url": "https://github.com/google/mawfs",
       "description": "",
       "fork": false,
-      "archived": false,
+      "archived": true,
       "default_branch": "master",
       "pushed_at": "2024-03-13T15:54:15Z",
-      "updated_at": "2026-07-28T13:47:06Z",
+      "updated_at": "2026-12-09T16:45:16Z",
       "monitoring": "public-metadata"
     },
     {
@@ -26059,7 +26071,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-08-17T19:46:40Z",
-      "updated_at": "2026-12-08T22:42:21Z",
+      "updated_at": "2026-12-09T12:45:54Z",
       "monitoring": "public-metadata"
     },
     {
@@ -26070,7 +26082,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-04T05:16:23Z",
+      "pushed_at": "2026-12-09T19:07:29Z",
       "updated_at": "2026-12-06T14:24:15Z",
       "monitoring": "public-metadata"
     },
@@ -26094,8 +26106,8 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-08T17:01:18Z",
-      "updated_at": "2026-12-03T18:23:00Z",
+      "pushed_at": "2026-12-09T19:11:52Z",
+      "updated_at": "2026-12-09T09:04:18Z",
       "monitoring": "public-metadata"
     },
     {
@@ -26262,7 +26274,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-09T05:25:28Z",
+      "pushed_at": "2026-12-09T20:03:12Z",
       "updated_at": "2026-12-07T23:42:20Z",
       "monitoring": "public-metadata"
     },
@@ -26274,7 +26286,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-09T04:20:29Z",
+      "pushed_at": "2026-12-09T16:15:45Z",
       "updated_at": "2026-12-06T07:59:58Z",
       "monitoring": "public-metadata"
     },
@@ -26406,8 +26418,8 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-09T05:36:18Z",
-      "updated_at": "2026-11-11T17:54:35Z",
+      "pushed_at": "2026-12-09T19:50:26Z",
+      "updated_at": "2026-12-09T13:07:35Z",
       "monitoring": "public-metadata"
     },
     {
@@ -26442,7 +26454,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-08T21:51:55Z",
+      "pushed_at": "2026-12-09T19:31:57Z",
       "updated_at": "2026-12-07T01:49:38Z",
       "monitoring": "public-metadata"
     },
@@ -26575,7 +26587,7 @@
       "archived": true,
       "default_branch": "master",
       "pushed_at": "2023-03-08T12:27:31Z",
-      "updated_at": "2026-10-06T08:52:45Z",
+      "updated_at": "2026-12-09T10:01:17Z",
       "monitoring": "public-metadata"
     },
     {
@@ -26682,7 +26694,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "master",
-      "pushed_at": "2026-12-08T22:54:00Z",
+      "pushed_at": "2026-12-09T19:09:28Z",
       "updated_at": "2026-12-02T07:50:42Z",
       "monitoring": "public-metadata"
     },
@@ -26815,7 +26827,7 @@
       "archived": false,
       "default_branch": "master",
       "pushed_at": "2026-12-01T18:48:26Z",
-      "updated_at": "2026-12-09T01:21:36Z",
+      "updated_at": "2026-12-09T16:55:39Z",
       "monitoring": "public-metadata"
     },
     {
@@ -27055,7 +27067,7 @@
       "archived": false,
       "default_branch": "master",
       "pushed_at": "2026-12-07T17:41:19Z",
-      "updated_at": "2026-12-09T05:07:28Z",
+      "updated_at": "2026-12-09T06:42:02Z",
       "monitoring": "public-metadata"
     },
     {
@@ -27223,7 +27235,7 @@
       "archived": false,
       "default_branch": "master",
       "pushed_at": "2026-05-27T04:52:09Z",
-      "updated_at": "2026-08-01T08:11:55Z",
+      "updated_at": "2026-12-09T08:33:44Z",
       "monitoring": "public-metadata"
     },
     {
@@ -27570,7 +27582,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-09T03:38:09Z",
+      "pushed_at": "2026-12-09T20:14:17Z",
       "updated_at": "2026-12-08T23:09:57Z",
       "monitoring": "public-metadata"
     },
@@ -27774,7 +27786,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "master",
-      "pushed_at": "2026-12-09T05:32:17Z",
+      "pushed_at": "2026-12-09T11:34:41Z",
       "updated_at": "2026-12-08T17:37:06Z",
       "monitoring": "public-metadata"
     },
@@ -27871,7 +27883,7 @@
       "archived": false,
       "default_branch": "master",
       "pushed_at": "2026-10-22T08:37:21Z",
-      "updated_at": "2026-12-06T17:08:45Z",
+      "updated_at": "2026-12-09T20:32:45Z",
       "monitoring": "public-metadata"
     },
     {
@@ -27918,7 +27930,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-07T11:52:25Z",
+      "pushed_at": "2026-12-09T08:09:13Z",
       "updated_at": "2026-11-27T12:09:08Z",
       "monitoring": "public-metadata"
     },
@@ -28098,8 +28110,8 @@
       "fork": false,
       "archived": false,
       "default_branch": "master",
-      "pushed_at": "2026-12-08T23:21:07Z",
-      "updated_at": "2026-12-08T15:32:26Z",
+      "pushed_at": "2026-12-09T17:42:15Z",
+      "updated_at": "2026-12-09T16:32:01Z",
       "monitoring": "public-metadata"
     },
     {
@@ -28146,8 +28158,8 @@
       "fork": false,
       "archived": false,
       "default_branch": "master",
-      "pushed_at": "2026-12-05T10:05:41Z",
-      "updated_at": "2026-12-09T02:41:20Z",
+      "pushed_at": "2026-12-09T11:47:49Z",
+      "updated_at": "2026-12-09T11:41:04Z",
       "monitoring": "public-metadata"
     },
     {
@@ -28422,7 +28434,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-09T00:31:44Z",
+      "pushed_at": "2026-12-09T20:32:07Z",
       "updated_at": "2026-12-09T05:23:26Z",
       "monitoring": "public-metadata"
     },
@@ -28531,7 +28543,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-12-07T11:08:27Z",
-      "updated_at": "2026-12-08T16:48:25Z",
+      "updated_at": "2026-12-09T12:13:23Z",
       "monitoring": "public-metadata"
     },
     {
@@ -28674,8 +28686,8 @@
       "fork": false,
       "archived": false,
       "default_branch": "develop",
-      "pushed_at": "2026-11-27T07:22:17Z",
-      "updated_at": "2026-12-07T22:49:58Z",
+      "pushed_at": "2026-12-09T12:20:19Z",
+      "updated_at": "2026-12-09T14:44:24Z",
       "monitoring": "public-metadata"
     },
     {
@@ -28759,7 +28771,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-12-08T18:13:34Z",
-      "updated_at": "2026-12-09T05:37:24Z",
+      "updated_at": "2026-12-09T16:50:51Z",
       "monitoring": "public-metadata"
     },
     {
@@ -28782,7 +28794,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-08T23:34:43Z",
+      "pushed_at": "2026-12-09T20:30:02Z",
       "updated_at": "2026-12-08T23:18:33Z",
       "monitoring": "public-metadata"
     },
@@ -28914,7 +28926,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-08T19:54:28Z",
+      "pushed_at": "2026-12-09T18:55:01Z",
       "updated_at": "2026-11-22T09:51:49Z",
       "monitoring": "public-metadata"
     },
@@ -28950,8 +28962,8 @@
       "fork": false,
       "archived": false,
       "default_branch": "master",
-      "pushed_at": "2026-12-08T23:03:50Z",
-      "updated_at": "2026-12-09T02:56:06Z",
+      "pushed_at": "2026-12-09T19:40:35Z",
+      "updated_at": "2026-12-09T18:39:27Z",
       "monitoring": "public-metadata"
     },
     {
@@ -28974,7 +28986,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-08T15:05:13Z",
+      "pushed_at": "2026-12-09T14:32:10Z",
       "updated_at": "2026-11-20T07:53:39Z",
       "monitoring": "public-metadata"
     },
@@ -29022,8 +29034,8 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-09T05:37:28Z",
-      "updated_at": "2026-12-05T01:58:13Z",
+      "pushed_at": "2026-12-09T17:04:22Z",
+      "updated_at": "2026-12-09T14:31:36Z",
       "monitoring": "public-metadata"
     },
     {
@@ -29034,8 +29046,8 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-08T20:56:34Z",
-      "updated_at": "2026-12-09T03:18:05Z",
+      "pushed_at": "2026-12-09T19:35:32Z",
+      "updated_at": "2026-12-09T20:15:10Z",
       "monitoring": "public-metadata"
     },
     {
@@ -29070,8 +29082,8 @@
       "fork": false,
       "archived": false,
       "default_branch": "master",
-      "pushed_at": "2026-12-09T04:38:00Z",
-      "updated_at": "2026-12-09T00:45:51Z",
+      "pushed_at": "2026-12-09T18:51:16Z",
+      "updated_at": "2026-12-09T14:07:08Z",
       "monitoring": "public-metadata"
     },
     {
@@ -29683,7 +29695,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2025-02-25T19:05:35Z",
-      "updated_at": "2026-12-02T21:56:55Z",
+      "updated_at": "2026-12-09T16:45:59Z",
       "monitoring": "public-metadata"
     },
     {
@@ -29754,7 +29766,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-09T05:29:18Z",
+      "pushed_at": "2026-12-09T19:14:32Z",
       "updated_at": "2026-11-24T22:43:52Z",
       "monitoring": "public-metadata"
     },
@@ -29778,7 +29790,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "master",
-      "pushed_at": "2026-12-04T01:33:07Z",
+      "pushed_at": "2026-12-09T19:27:20Z",
       "updated_at": "2026-11-11T22:27:47Z",
       "monitoring": "public-metadata"
     },
@@ -29790,8 +29802,8 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-08T23:20:48Z",
-      "updated_at": "2026-12-09T00:54:28Z",
+      "pushed_at": "2026-12-09T20:38:18Z",
+      "updated_at": "2026-12-09T16:59:41Z",
       "monitoring": "public-metadata"
     },
     {
@@ -29815,7 +29827,7 @@
       "archived": true,
       "default_branch": "main",
       "pushed_at": "2022-05-29T14:36:30Z",
-      "updated_at": "2026-11-07T12:19:48Z",
+      "updated_at": "2026-12-09T08:52:02Z",
       "monitoring": "public-metadata"
     },
     {
@@ -29983,7 +29995,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-12-07T19:46:54Z",
-      "updated_at": "2026-11-28T12:27:33Z",
+      "updated_at": "2026-12-09T07:21:02Z",
       "monitoring": "public-metadata"
     },
     {
@@ -30042,8 +30054,8 @@
       "fork": false,
       "archived": false,
       "default_branch": "master",
-      "pushed_at": "2026-12-08T18:10:03Z",
-      "updated_at": "2026-11-06T14:28:56Z",
+      "pushed_at": "2026-12-09T19:56:24Z",
+      "updated_at": "2026-12-09T16:32:00Z",
       "monitoring": "public-metadata"
     },
     {
@@ -30763,7 +30775,7 @@
       "archived": false,
       "default_branch": "master",
       "pushed_at": "2026-11-11T03:30:14Z",
-      "updated_at": "2026-12-08T21:12:16Z",
+      "updated_at": "2026-12-09T19:53:31Z",
       "monitoring": "public-metadata"
     },
     {
@@ -31074,8 +31086,8 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-03T02:15:57Z",
-      "updated_at": "2026-12-03T22:02:23Z",
+      "pushed_at": "2026-12-09T16:15:55Z",
+      "updated_at": "2026-12-09T16:32:59Z",
       "monitoring": "public-metadata"
     },
     {
@@ -31171,7 +31183,7 @@
       "archived": false,
       "default_branch": "master",
       "pushed_at": "2026-11-26T05:07:27Z",
-      "updated_at": "2026-12-04T15:27:37Z",
+      "updated_at": "2026-12-09T19:29:03Z",
       "monitoring": "public-metadata"
     },
     {
@@ -31290,7 +31302,7 @@
       "fork": true,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-09T04:41:03Z",
+      "pushed_at": "2026-12-09T20:06:53Z",
       "updated_at": "2026-10-31T14:18:29Z",
       "monitoring": "public-metadata"
     },
@@ -31542,7 +31554,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-09T04:50:27Z",
+      "pushed_at": "2026-12-09T20:39:31Z",
       "updated_at": "2026-11-23T03:54:04Z",
       "monitoring": "public-metadata"
     },
@@ -31687,7 +31699,7 @@
       "archived": false,
       "default_branch": "master",
       "pushed_at": "2026-07-01T08:19:02Z",
-      "updated_at": "2026-12-08T18:01:04Z",
+      "updated_at": "2026-12-09T09:56:04Z",
       "monitoring": "public-metadata"
     },
     {
@@ -32239,7 +32251,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-12-08T06:12:48Z",
-      "updated_at": "2026-12-08T21:45:42Z",
+      "updated_at": "2026-12-09T07:39:52Z",
       "monitoring": "public-metadata"
     },
     {
@@ -32515,7 +32527,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-12-04T23:14:52Z",
-      "updated_at": "2026-07-21T09:16:19Z",
+      "updated_at": "2026-12-09T16:32:27Z",
       "monitoring": "public-metadata"
     },
     {
@@ -32898,7 +32910,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "master",
-      "pushed_at": "2026-12-08T14:43:27Z",
+      "pushed_at": "2026-12-09T11:31:31Z",
       "updated_at": "2026-12-04T02:50:37Z",
       "monitoring": "public-metadata"
     },
@@ -33007,7 +33019,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-12-08T16:34:06Z",
-      "updated_at": "2026-11-20T10:26:39Z",
+      "updated_at": "2026-12-09T19:29:06Z",
       "monitoring": "public-metadata"
     },
     {
@@ -33391,7 +33403,7 @@
       "archived": false,
       "default_branch": "master",
       "pushed_at": "2026-11-27T13:56:06Z",
-      "updated_at": "2026-12-03T04:25:31Z",
+      "updated_at": "2026-12-09T09:59:07Z",
       "monitoring": "public-metadata"
     },
     {
@@ -33439,7 +33451,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-11-24T21:50:21Z",
-      "updated_at": "2026-11-11T01:34:06Z",
+      "updated_at": "2026-12-09T08:27:13Z",
       "monitoring": "public-metadata"
     },
     {
@@ -33462,7 +33474,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "master",
-      "pushed_at": "2026-10-27T00:06:20Z",
+      "pushed_at": "2026-12-09T14:39:58Z",
       "updated_at": "2026-12-02T18:02:59Z",
       "monitoring": "public-metadata"
     },
@@ -33558,8 +33570,8 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-09T05:14:10Z",
-      "updated_at": "2026-11-28T20:30:57Z",
+      "pushed_at": "2026-12-09T09:24:02Z",
+      "updated_at": "2026-12-09T08:00:17Z",
       "monitoring": "public-metadata"
     },
     {
@@ -33582,7 +33594,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-04T09:56:12Z",
+      "pushed_at": "2026-12-09T19:09:20Z",
       "updated_at": "2026-12-08T00:58:48Z",
       "monitoring": "public-metadata"
     },
@@ -33607,7 +33619,7 @@
       "archived": false,
       "default_branch": "master",
       "pushed_at": "2026-11-25T19:06:56Z",
-      "updated_at": "2026-11-19T19:59:09Z",
+      "updated_at": "2026-12-09T13:37:07Z",
       "monitoring": "public-metadata"
     },
     {
@@ -33810,7 +33822,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-08T15:33:09Z",
+      "pushed_at": "2026-12-09T16:26:31Z",
       "updated_at": "2026-12-05T13:42:35Z",
       "monitoring": "public-metadata"
     },
@@ -33835,7 +33847,7 @@
       "archived": false,
       "default_branch": "master",
       "pushed_at": "2026-11-08T21:07:07Z",
-      "updated_at": "2026-12-07T22:23:37Z",
+      "updated_at": "2026-12-09T20:15:33Z",
       "monitoring": "public-metadata"
     },
     {
@@ -33859,7 +33871,7 @@
       "archived": true,
       "default_branch": "master",
       "pushed_at": "2022-06-30T06:38:28Z",
-      "updated_at": "2026-11-24T20:47:14Z",
+      "updated_at": "2026-12-09T16:31:56Z",
       "monitoring": "public-metadata"
     },
     {
@@ -33943,7 +33955,7 @@
       "archived": false,
       "default_branch": "copybara_push",
       "pushed_at": "2026-11-24T15:03:39Z",
-      "updated_at": "2026-12-07T05:30:50Z",
+      "updated_at": "2026-12-09T17:00:40Z",
       "monitoring": "public-metadata"
     },
     {
@@ -33955,7 +33967,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-12-08T13:47:32Z",
-      "updated_at": "2026-12-06T21:35:34Z",
+      "updated_at": "2026-12-09T16:32:19Z",
       "monitoring": "public-metadata"
     },
     {
@@ -34050,7 +34062,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-08T15:54:04Z",
+      "pushed_at": "2026-12-09T12:28:23Z",
       "updated_at": "2026-11-24T13:21:16Z",
       "monitoring": "public-metadata"
     },
@@ -34074,7 +34086,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-08T17:14:58Z",
+      "pushed_at": "2026-12-09T17:05:59Z",
       "updated_at": "2026-12-08T08:51:56Z",
       "monitoring": "public-metadata"
     },
@@ -34194,7 +34206,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-08T17:18:36Z",
+      "pushed_at": "2026-12-09T19:52:57Z",
       "updated_at": "2026-11-05T00:10:40Z",
       "monitoring": "public-metadata"
     },
@@ -34243,7 +34255,7 @@
       "archived": false,
       "default_branch": "master",
       "pushed_at": "2026-03-26T10:46:05Z",
-      "updated_at": "2026-12-08T08:55:12Z",
+      "updated_at": "2026-12-09T11:02:51Z",
       "monitoring": "public-metadata"
     },
     {
@@ -34254,8 +34266,8 @@
       "fork": false,
       "archived": false,
       "default_branch": "master",
-      "pushed_at": "2026-12-09T00:02:57Z",
-      "updated_at": "2026-12-08T20:22:08Z",
+      "pushed_at": "2026-12-09T09:05:23Z",
+      "updated_at": "2026-12-09T12:48:57Z",
       "monitoring": "public-metadata"
     },
     {
@@ -34290,7 +34302,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-09T02:04:57Z",
+      "pushed_at": "2026-12-09T06:57:49Z",
       "updated_at": "2026-12-05T00:23:53Z",
       "monitoring": "public-metadata"
     },
@@ -34423,7 +34435,7 @@
       "archived": false,
       "default_branch": "master",
       "pushed_at": "2026-12-07T09:24:37Z",
-      "updated_at": "2026-12-09T00:54:24Z",
+      "updated_at": "2026-12-09T12:49:59Z",
       "monitoring": "public-metadata"
     },
     {
@@ -34447,7 +34459,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-11-09T05:53:41Z",
-      "updated_at": "2026-10-07T11:29:45Z",
+      "updated_at": "2026-12-09T10:12:44Z",
       "monitoring": "public-metadata"
     },
     {
@@ -34675,7 +34687,7 @@
       "archived": false,
       "default_branch": "master",
       "pushed_at": "2026-12-08T00:00:50Z",
-      "updated_at": "2026-11-26T00:38:43Z",
+      "updated_at": "2026-12-09T15:34:59Z",
       "monitoring": "public-metadata"
     },
     {
@@ -34807,7 +34819,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-12-08T21:12:55Z",
-      "updated_at": "2026-12-03T06:53:01Z",
+      "updated_at": "2026-12-09T16:32:30Z",
       "monitoring": "public-metadata"
     },
     {
@@ -34890,7 +34902,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "develop",
-      "pushed_at": "2026-12-09T05:28:51Z",
+      "pushed_at": "2026-12-09T18:51:45Z",
       "updated_at": "2026-12-07T08:38:45Z",
       "monitoring": "public-metadata"
     },
@@ -34914,8 +34926,8 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-09T05:18:50Z",
-      "updated_at": "2026-12-08T21:28:33Z",
+      "pushed_at": "2026-12-09T20:25:50Z",
+      "updated_at": "2026-12-09T20:33:59Z",
       "monitoring": "public-metadata"
     },
     {
@@ -34926,7 +34938,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-09T05:20:49Z",
+      "pushed_at": "2026-12-09T20:01:49Z",
       "updated_at": "2026-12-07T17:28:43Z",
       "monitoring": "public-metadata"
     },
@@ -34950,7 +34962,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-08T22:09:02Z",
+      "pushed_at": "2026-12-09T14:11:40Z",
       "updated_at": "2026-12-06T20:22:33Z",
       "monitoring": "public-metadata"
     },
@@ -34962,8 +34974,8 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-09T04:01:18Z",
-      "updated_at": "2026-12-09T04:12:30Z",
+      "pushed_at": "2026-12-09T18:59:29Z",
+      "updated_at": "2026-12-09T20:27:28Z",
       "monitoring": "public-metadata"
     },
     {
@@ -34974,8 +34986,8 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-09T00:04:54Z",
-      "updated_at": "2026-11-11T13:48:24Z",
+      "pushed_at": "2026-12-09T16:57:37Z",
+      "updated_at": "2026-12-09T16:33:02Z",
       "monitoring": "public-metadata"
     },
     {
@@ -35035,7 +35047,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-12-01T05:56:41Z",
-      "updated_at": "2026-12-09T05:24:35Z",
+      "updated_at": "2026-12-09T14:31:46Z",
       "monitoring": "public-metadata"
     },
     {
@@ -35308,10 +35320,10 @@
       "url": "https://github.com/google/slo-generator",
       "description": "SLO Generator computes SLIs, SLOs, Error Budgets and Burn Rates from supported backends, then exports an SLO report to supported targets.",
       "fork": false,
-      "archived": false,
+      "archived": true,
       "default_branch": "master",
       "pushed_at": "2026-08-12T06:13:19Z",
-      "updated_at": "2026-12-01T09:11:54Z",
+      "updated_at": "2026-12-09T16:43:59Z",
       "monitoring": "public-metadata"
     },
     {
@@ -35466,7 +35478,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-07T18:06:24Z",
+      "pushed_at": "2026-12-09T08:24:21Z",
       "updated_at": "2026-11-26T14:20:21Z",
       "monitoring": "public-metadata"
     },
@@ -35586,8 +35598,8 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-09T01:27:51Z",
-      "updated_at": "2026-10-19T17:54:58Z",
+      "pushed_at": "2026-12-09T19:40:32Z",
+      "updated_at": "2026-12-09T16:32:27Z",
       "monitoring": "public-metadata"
     },
     {
@@ -35635,7 +35647,7 @@
       "archived": false,
       "default_branch": "master",
       "pushed_at": "2026-07-27T17:20:14Z",
-      "updated_at": "2026-12-07T07:45:20Z",
+      "updated_at": "2026-12-09T11:44:01Z",
       "monitoring": "public-metadata"
     },
     {
@@ -36019,7 +36031,7 @@
       "archived": false,
       "default_branch": "master",
       "pushed_at": "2026-12-04T00:25:17Z",
-      "updated_at": "2026-12-05T00:48:12Z",
+      "updated_at": "2026-12-09T20:13:11Z",
       "monitoring": "public-metadata"
     },
     {
@@ -36090,7 +36102,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-08T14:45:51Z",
+      "pushed_at": "2026-12-09T20:08:55Z",
       "updated_at": "2026-12-06T06:08:04Z",
       "monitoring": "public-metadata"
     },
@@ -36222,7 +36234,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-09T05:04:24Z",
+      "pushed_at": "2026-12-09T05:58:40Z",
       "updated_at": "2026-10-13T18:04:19Z",
       "monitoring": "public-metadata"
     },
@@ -36379,7 +36391,7 @@
       "archived": false,
       "default_branch": "gh-pages",
       "pushed_at": "2026-12-07T19:33:59Z",
-      "updated_at": "2026-12-09T03:30:38Z",
+      "updated_at": "2026-12-09T18:14:30Z",
       "monitoring": "public-metadata"
     },
     {
@@ -36882,8 +36894,8 @@
       "fork": false,
       "archived": false,
       "default_branch": "master",
-      "pushed_at": "2026-12-08T16:22:45Z",
-      "updated_at": "2026-12-09T02:56:09Z",
+      "pushed_at": "2026-12-09T20:24:45Z",
+      "updated_at": "2026-12-09T13:59:22Z",
       "monitoring": "public-metadata"
     },
     {
@@ -36979,7 +36991,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2024-11-12T21:55:18Z",
-      "updated_at": "2026-10-24T22:26:37Z",
+      "updated_at": "2026-12-09T19:51:01Z",
       "monitoring": "public-metadata"
     },
     {
@@ -37122,8 +37134,8 @@
       "fork": false,
       "archived": false,
       "default_branch": "master",
-      "pushed_at": "2026-12-09T00:21:51Z",
-      "updated_at": "2026-12-08T02:55:08Z",
+      "pushed_at": "2026-12-09T17:47:18Z",
+      "updated_at": "2026-12-09T13:14:43Z",
       "monitoring": "public-metadata"
     },
     {
@@ -37267,7 +37279,7 @@
       "archived": true,
       "default_branch": "master",
       "pushed_at": "2023-09-04T14:48:58Z",
-      "updated_at": "2026-12-07T21:42:48Z",
+      "updated_at": "2026-12-09T12:03:20Z",
       "monitoring": "public-metadata"
     },
     {
@@ -37278,7 +37290,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "master",
-      "pushed_at": "2026-12-08T18:44:26Z",
+      "pushed_at": "2026-12-09T20:40:44Z",
       "updated_at": "2026-12-07T03:33:14Z",
       "monitoring": "public-metadata"
     },
@@ -37338,7 +37350,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-11-13T18:34:02Z",
+      "pushed_at": "2026-12-09T18:59:03Z",
       "updated_at": "2026-07-28T16:54:44Z",
       "monitoring": "public-metadata"
     },
@@ -37398,8 +37410,8 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-08T22:27:55Z",
-      "updated_at": "2026-11-03T21:13:33Z",
+      "pushed_at": "2026-12-09T16:11:32Z",
+      "updated_at": "2026-12-09T16:32:37Z",
       "monitoring": "public-metadata"
     },
     {
@@ -37459,7 +37471,7 @@
       "archived": false,
       "default_branch": "master",
       "pushed_at": "2026-08-06T22:18:59Z",
-      "updated_at": "2026-12-09T00:54:28Z",
+      "updated_at": "2026-12-09T17:43:21Z",
       "monitoring": "public-metadata"
     },
     {
@@ -37567,7 +37579,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-12-08T16:04:38Z",
-      "updated_at": "2026-12-09T01:38:46Z",
+      "updated_at": "2026-12-09T13:40:56Z",
       "monitoring": "public-metadata"
     },
     {
@@ -37842,7 +37854,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-09T05:26:22Z",
+      "pushed_at": "2026-12-09T19:14:59Z",
       "updated_at": "2026-12-02T02:43:32Z",
       "monitoring": "public-metadata"
     },
@@ -37879,7 +37891,7 @@
       "archived": true,
       "default_branch": "master",
       "pushed_at": "2024-12-10T08:25:16Z",
-      "updated_at": "2026-12-03T11:31:24Z",
+      "updated_at": "2026-12-09T17:13:48Z",
       "monitoring": "public-metadata"
     },
     {
@@ -38010,7 +38022,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-01T13:24:25Z",
+      "pushed_at": "2026-12-09T15:09:40Z",
       "updated_at": "2026-12-07T16:06:37Z",
       "monitoring": "public-metadata"
     },
@@ -38022,7 +38034,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-02T12:55:20Z",
+      "pushed_at": "2026-12-09T15:16:02Z",
       "updated_at": "2026-10-08T03:28:14Z",
       "monitoring": "public-metadata"
     },
@@ -38286,7 +38298,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-11-30T19:07:55Z",
+      "pushed_at": "2026-12-09T17:32:18Z",
       "updated_at": "2026-11-15T22:26:41Z",
       "monitoring": "public-metadata"
     },
@@ -38335,7 +38347,7 @@
       "archived": false,
       "default_branch": "master",
       "pushed_at": "2026-11-16T08:06:55Z",
-      "updated_at": "2026-12-09T00:54:29Z",
+      "updated_at": "2026-12-09T16:35:14Z",
       "monitoring": "public-metadata"
     },
     {
@@ -38406,8 +38418,8 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-09T05:38:23Z",
-      "updated_at": "2026-12-08T07:39:18Z",
+      "pushed_at": "2026-12-09T20:38:38Z",
+      "updated_at": "2026-12-09T11:37:45Z",
       "monitoring": "public-metadata"
     },
     {
@@ -38418,7 +38430,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "master",
-      "pushed_at": "2026-09-01T01:43:24Z",
+      "pushed_at": "2026-12-09T17:34:39Z",
       "updated_at": "2026-09-25T16:18:47Z",
       "monitoring": "public-metadata"
     },
@@ -38430,7 +38442,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-08T14:37:58Z",
+      "pushed_at": "2026-12-09T16:42:51Z",
       "updated_at": "2026-12-07T22:13:55Z",
       "monitoring": "public-metadata"
     },
@@ -38587,7 +38599,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-12-08T19:38:04Z",
-      "updated_at": "2026-12-08T23:16:37Z",
+      "updated_at": "2026-12-09T08:31:10Z",
       "monitoring": "public-metadata"
     },
     {
@@ -38887,7 +38899,7 @@
       "archived": false,
       "default_branch": "master",
       "pushed_at": "2024-11-14T17:05:06Z",
-      "updated_at": "2026-12-09T01:48:35Z",
+      "updated_at": "2026-12-09T12:34:13Z",
       "monitoring": "public-metadata"
     },
     {
@@ -39451,7 +39463,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-12-09T03:10:42Z",
-      "updated_at": "2026-12-08T02:28:53Z",
+      "updated_at": "2026-12-09T16:32:31Z",
       "monitoring": "public-metadata"
     },
     {
@@ -39714,7 +39726,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-03T23:02:55Z",
+      "pushed_at": "2026-12-09T14:27:12Z",
       "updated_at": "2026-11-20T04:52:36Z",
       "monitoring": "public-metadata"
     },
@@ -39870,7 +39882,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-07T22:44:51Z",
+      "pushed_at": "2026-12-09T16:06:13Z",
       "updated_at": "2026-11-21T11:53:36Z",
       "monitoring": "public-metadata"
     },
@@ -40039,7 +40051,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-11-23T04:07:58Z",
-      "updated_at": "2026-11-27T22:54:27Z",
+      "updated_at": "2026-12-09T14:24:01Z",
       "monitoring": "public-metadata"
     },
     {
@@ -40146,7 +40158,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "master",
-      "pushed_at": "2026-12-08T10:21:58Z",
+      "pushed_at": "2026-12-09T14:50:14Z",
       "updated_at": "2026-12-07T17:22:59Z",
       "monitoring": "public-metadata"
     },
@@ -40183,7 +40195,7 @@
       "archived": true,
       "default_branch": "main",
       "pushed_at": "2022-08-10T14:38:07Z",
-      "updated_at": "2026-12-09T03:26:48Z",
+      "updated_at": "2026-12-09T18:03:05Z",
       "monitoring": "public-metadata"
     },
     {
@@ -40470,7 +40482,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-07T00:53:47Z",
+      "pushed_at": "2026-12-09T11:41:51Z",
       "updated_at": "2026-12-08T23:18:49Z",
       "monitoring": "public-metadata"
     },
@@ -40531,7 +40543,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-12-08T00:13:28Z",
-      "updated_at": "2026-12-09T01:26:43Z",
+      "updated_at": "2026-12-09T17:53:54Z",
       "monitoring": "public-metadata"
     },
     {
@@ -40543,7 +40555,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-10-20T05:05:38Z",
-      "updated_at": "2026-12-07T19:12:38Z",
+      "updated_at": "2026-12-09T13:10:34Z",
       "monitoring": "public-metadata"
     },
     {
@@ -40783,7 +40795,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-12-08T16:51:29Z",
-      "updated_at": "2026-12-06T22:02:09Z",
+      "updated_at": "2026-12-09T16:32:40Z",
       "monitoring": "public-metadata"
     },
     {
@@ -40794,8 +40806,8 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-09T04:42:20Z",
-      "updated_at": "2026-12-07T21:52:01Z",
+      "pushed_at": "2026-12-09T20:39:11Z",
+      "updated_at": "2026-12-09T11:42:48Z",
       "monitoring": "public-metadata"
     },
     {
@@ -40806,7 +40818,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-09T04:33:49Z",
+      "pushed_at": "2026-12-09T19:39:24Z",
       "updated_at": "2026-12-08T11:48:02Z",
       "monitoring": "public-metadata"
     },
@@ -40830,7 +40842,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "master",
-      "pushed_at": "2026-12-09T05:21:21Z",
+      "pushed_at": "2026-12-09T20:27:20Z",
       "updated_at": "2026-12-08T09:55:59Z",
       "monitoring": "public-metadata"
     },
@@ -40866,7 +40878,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-08T14:25:47Z",
+      "pushed_at": "2026-12-09T13:44:51Z",
       "updated_at": "2026-11-11T16:30:54Z",
       "monitoring": "public-metadata"
     },
@@ -40902,8 +40914,8 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-08T23:05:49Z",
-      "updated_at": "2026-12-07T13:37:19Z",
+      "pushed_at": "2026-12-09T20:20:44Z",
+      "updated_at": "2026-12-09T10:13:54Z",
       "monitoring": "public-metadata"
     },
     {
@@ -41011,7 +41023,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-10-13T18:28:35Z",
-      "updated_at": "2026-12-05T01:50:32Z",
+      "updated_at": "2026-12-09T10:27:54Z",
       "monitoring": "public-metadata"
     },
     {
@@ -41035,7 +41047,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-11-20T16:01:03Z",
-      "updated_at": "2026-12-08T15:29:19Z",
+      "updated_at": "2026-12-09T12:34:11Z",
       "monitoring": "public-metadata"
     },
     {
@@ -41094,7 +41106,7 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-08T18:50:39Z",
+      "pushed_at": "2026-12-09T20:03:05Z",
       "updated_at": "2026-12-04T18:09:20Z",
       "monitoring": "public-metadata"
     },
@@ -41178,8 +41190,8 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-07T09:46:35Z",
-      "updated_at": "2026-12-08T22:03:50Z",
+      "pushed_at": "2026-12-09T08:29:05Z",
+      "updated_at": "2026-12-09T13:06:55Z",
       "monitoring": "public-metadata"
     },
     {
@@ -41227,7 +41239,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-10-23T11:48:08Z",
-      "updated_at": "2026-12-08T03:37:03Z",
+      "updated_at": "2026-12-09T14:59:58Z",
       "monitoring": "public-metadata"
     },
     {
@@ -41251,7 +41263,7 @@
       "archived": true,
       "default_branch": "master",
       "pushed_at": "2024-01-16T08:47:30Z",
-      "updated_at": "2026-11-19T19:58:52Z",
+      "updated_at": "2026-12-09T13:38:55Z",
       "monitoring": "public-metadata"
     },
     {
@@ -41323,7 +41335,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-11-05T11:24:02Z",
-      "updated_at": "2026-12-08T23:03:05Z",
+      "updated_at": "2026-12-09T20:16:01Z",
       "monitoring": "public-metadata"
     },
     {
@@ -41370,8 +41382,8 @@
       "fork": false,
       "archived": false,
       "default_branch": "main",
-      "pushed_at": "2026-12-09T04:50:14Z",
-      "updated_at": "2026-12-08T21:47:40Z",
+      "pushed_at": "2026-12-09T18:04:01Z",
+      "updated_at": "2026-12-09T18:33:58Z",
       "monitoring": "public-metadata"
     },
     {
@@ -41491,7 +41503,7 @@
       "archived": false,
       "default_branch": "main",
       "pushed_at": "2026-12-07T04:58:12Z",
-      "updated_at": "2026-12-08T11:02:47Z",
+      "updated_at": "2026-12-09T12:01:40Z",
       "monitoring": "public-metadata"
     },
     {
