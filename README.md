@@ -198,11 +198,11 @@ A scheduled workflow reads public repositories, arXiv, MathOverflow, Mathematics
 
 <!-- ANAXIA:RADAR:START -->
 
-**Public metadata capture · 2026\-12\-09T21:35:29\+00:00**
+**Public metadata capture · 2026\-12\-10T09:56:25\+00:00**
 
 | Repositories | Papers | Community questions | Blog posts | Review candidates | Sources refreshed |
 | ---: | ---: | ---: | ---: | ---: | ---: |
-| 532 | 109 | 80 | 16 | 10 | 10 |
+| 537 | 107 | 80 | 16 | 14 | 10 |
 
 Configured, bounded sources; candidate language and community answer flags do not establish that a conjecture is open or solved.
 
@@ -210,9 +210,9 @@ Coverage: 0 source(s) stale/unavailable; 9 source(s) reached a limit or reported
 
 **Latest review candidates**
 
-- [Linear Stability in the Finite\-Dimensional $P\_λ$ Problem near $λ=1$](https://arxiv.org/abs/2612.13590v1) — reported open candidate; review required.
-- [Mixing Time of a Random Transpositions Chain on Dyck Paths](https://arxiv.org/abs/2612.13484v1) — reported open candidate; review required.
-- [Local and 2\-Local Rigidity on C\*\-Algebras](https://arxiv.org/abs/2612.09527v2) — reported open candidate; review required.
+- [Strong edge coloring of bipartite graphs with restricted Ore\-degree](https://arxiv.org/abs/2612.15484v1) — reported open candidate; review required.
+- [Comparison of Lazard ring and diagonal of algebraic cobordism](https://arxiv.org/abs/2612.15456v1) — reported open candidate; review required.
+- [Edge mappings of graphs: Turán type parameters](https://arxiv.org/abs/2402.01006v2) — reported open candidate; review required.
 
 [Full research radar](docs/RESEARCH-RADAR.md) · [Machine-readable snapshot](data/research-radar.json)
 
