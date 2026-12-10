@@ -5,7 +5,7 @@ The source-refresh workflow polls these public inventories hourly, including new
 | Owner | Public repositories |
 | --- | --- |
 | [creelie](https://github.com/creelie) | 10 |
-| [google](https://github.com/google) | 2962 |
+| [google](https://github.com/google) | 2963 |
 | [google-deepmind](https://github.com/google-deepmind) | 472 |
 | [quantumlib](https://github.com/quantumlib) | 17 |
 
