@@ -198,11 +198,11 @@ A scheduled workflow reads public repositories, arXiv, MathOverflow, Mathematics
 
 <!-- ANAXIA:RADAR:START -->
 
-**Public metadata capture · 2026\-12\-10T09:56:25\+00:00**
+**Public metadata capture · 2026\-12\-11T03:46:49\+00:00**
 
 | Repositories | Papers | Community questions | Blog posts | Review candidates | Sources refreshed |
 | ---: | ---: | ---: | ---: | ---: | ---: |
-| 537 | 107 | 80 | 16 | 14 | 10 |
+| 534 | 115 | 80 | 16 | 16 | 10 |
 
 Configured, bounded sources; candidate language and community answer flags do not establish that a conjecture is open or solved.
 
@@ -210,9 +210,9 @@ Coverage: 0 source(s) stale/unavailable; 9 source(s) reached a limit or reported
 
 **Latest review candidates**
 
-- [Strong edge coloring of bipartite graphs with restricted Ore\-degree](https://arxiv.org/abs/2612.15484v1) — reported open candidate; review required.
-- [Comparison of Lazard ring and diagonal of algebraic cobordism](https://arxiv.org/abs/2612.15456v1) — reported open candidate; review required.
-- [Edge mappings of graphs: Turán type parameters](https://arxiv.org/abs/2402.01006v2) — reported open candidate; review required.
+- [The socle of the last term in a minimal injective resolution II](https://arxiv.org/abs/2611.32486v2) — reported open candidate; review required.
+- [Arithmetic of Jacobi polynomials](https://arxiv.org/abs/2611.35364v2) — reported open candidate; review required.
+- [Complementary spectral extremals for weighted joins](https://arxiv.org/abs/2612.16427v1) — reported open candidate; review required.
 
 [Full research radar](docs/RESEARCH-RADAR.md) · [Machine-readable snapshot](data/research-radar.json)
 
