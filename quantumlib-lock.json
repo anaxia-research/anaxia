@@ -1,7 +1,7 @@
 {
   "organization": "quantumlib",
   "inventory_source": "https://api.github.com/orgs/quantumlib/repos?type=public&per_page=100",
-  "captured_at_utc": "2026-12-10T09:33:32.110091+00:00",
+  "captured_at_utc": "2026-12-11T03:24:32.801675+00:00",
   "repository_count": 17,
   "repositories": [
     {
@@ -47,7 +47,7 @@
       "clone_url": "https://github.com/quantumlib/Cirq.git",
       "path": "quantumlib/Cirq",
       "default_branch": "main",
-      "commit": "e53305fa86f83389208be476f46c7474ed7288e3",
+      "commit": "92f08371abe7a63b7640c140fa928f6e1298b126",
       "archived": false,
       "description": "Python framework for creating, editing, and running Noisy Intermediate-Scale Quantum (NISQ) circuits.",
       "license_spdx": "Apache-2.0"
@@ -203,7 +203,7 @@
       "clone_url": "https://github.com/quantumlib/unitary.git",
       "path": "quantumlib/unitary",
       "default_branch": "main",
-      "commit": "a5eea27be2d7ea32f55751f8ef845c766ca0f2d1",
+      "commit": "5836bc68f08e135c90bd865dbae9ed879fdb4f1b",
       "archived": false,
       "description": "Open-source API library providing common operations for adding quantum behaviors to games.",
       "license_spdx": "Apache-2.0"
