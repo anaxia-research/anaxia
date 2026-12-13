@@ -1,7 +1,7 @@
 {
   "organization": "quantumlib",
   "inventory_source": "https://api.github.com/orgs/quantumlib/repos?type=public&per_page=100",
-  "captured_at_utc": "2026-12-13T02:51:21.422348+00:00",
+  "captured_at_utc": "2026-12-13T17:36:13.272049+00:00",
   "repository_count": 17,
   "repositories": [
     {
@@ -59,7 +59,7 @@
       "clone_url": "https://github.com/quantumlib/OpenFermion.git",
       "path": "quantumlib/OpenFermion",
       "default_branch": "main",
-      "commit": "34adf3196cd566f4ca53893f868753786797ae2a",
+      "commit": "3da8ac07e06052b8f946afb816d89e3cf49e2353",
       "archived": false,
       "description": "Python package for compiling and analyzing quantum algorithms to simulate electronic structures.",
       "license_spdx": "Apache-2.0"
@@ -203,7 +203,7 @@
       "clone_url": "https://github.com/quantumlib/unitary.git",
       "path": "quantumlib/unitary",
       "default_branch": "main",
-      "commit": "5836bc68f08e135c90bd865dbae9ed879fdb4f1b",
+      "commit": "145b5c5014b16b219c8e5ec5286e80e5302ad762",
       "archived": false,
       "description": "Open-source API library providing common operations for adding quantum behaviors to games.",
       "license_spdx": "Apache-2.0"

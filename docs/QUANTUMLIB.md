@@ -25,7 +25,7 @@ On Windows, enabling `git config --global core.longpaths true` may help with lon
 | [.github](https://github.com/quantumlib/.github) | `quantumlib/.github` | `b6845829c0c6` | No |  |
 | [chromobius](https://github.com/quantumlib/chromobius) | `quantumlib/chromobius` | `5197c82de6b2` | No | Open-source implementation of a Möbius decoder for color codes used in quantum error correction (QEC) |
 | [Cirq](https://github.com/quantumlib/Cirq) | `quantumlib/Cirq` | `80f91ee06aad` | No | Python framework for creating, editing, and running Noisy Intermediate-Scale Quantum (NISQ) circuits. |
-| [OpenFermion](https://github.com/quantumlib/OpenFermion) | `quantumlib/OpenFermion` | `34adf3196cd5` | No | Python package for compiling and analyzing quantum algorithms to simulate electronic structures. |
+| [OpenFermion](https://github.com/quantumlib/OpenFermion) | `quantumlib/OpenFermion` | `3da8ac07e060` | No | Python package for compiling and analyzing quantum algorithms to simulate electronic structures. |
 | [OpenFermion-Cirq](https://github.com/quantumlib/OpenFermion-Cirq) | `quantumlib/OpenFermion-Cirq` | `655b00fee21c` | Yes | Quantum circuits for simulations of quantum chemistry and materials. |
 | [OpenFermion-FQE](https://github.com/quantumlib/OpenFermion-FQE) | `quantumlib/OpenFermion-FQE` | `1312727eb7cb` | No | The Fermionic Quantum Emulator (FQE) is a fermionic simulation research tool specializing in quantum circuits emulating fermion dynamics. |
 | [OpenFermion-Psi4](https://github.com/quantumlib/OpenFermion-Psi4) | `quantumlib/OpenFermion-Psi4` | `eb037657d2db` | No | OpenFermion plugin to interface with the electronic structure package Psi4. |
@@ -37,7 +37,7 @@ On Windows, enabling `git config --global core.longpaths true` may help with lon
 | [Stim](https://github.com/quantumlib/Stim) | `quantumlib/Stim` | `ffe0d043598e` | No | A fast stabilizer circuit library. |
 | [tesseract-decoder](https://github.com/quantumlib/tesseract-decoder) | `quantumlib/tesseract-decoder` | `138c99d91366` | No | Search-based decoder for quantum error correction (QEC) written in C++ and Python. |
 | [TypedUnits](https://github.com/quantumlib/TypedUnits) | `quantumlib/TypedUnits` | `2f948bd451e3` | No | A fast units and dimensions library with support for static dimensionality checking and protobuffer serialization. |
-| [unitary](https://github.com/quantumlib/unitary) | `quantumlib/unitary` | `5836bc68f08e` | No | Open-source API library providing common operations for adding quantum behaviors to games. |
+| [unitary](https://github.com/quantumlib/unitary) | `quantumlib/unitary` | `145b5c5014b1` | No | Open-source API library providing common operations for adding quantum behaviors to games. |
 
 The complete commit IDs, upstream URLs, default branches, licenses reported by GitHub, and capture time are in [`quantumlib-lock.json`](../quantumlib-lock.json). The inventory covers repositories owned by the quantumlib organization; projects linked from its profile but hosted under other owners are separate projects.
 
