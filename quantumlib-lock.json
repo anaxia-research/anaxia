@@ -1,7 +1,7 @@
 {
   "organization": "quantumlib",
   "inventory_source": "https://api.github.com/orgs/quantumlib/repos?type=public&per_page=100",
-  "captured_at_utc": "2026-12-12T11:02:25.921268+00:00",
+  "captured_at_utc": "2026-12-13T02:51:21.422348+00:00",
   "repository_count": 17,
   "repositories": [
     {
@@ -35,7 +35,7 @@
       "clone_url": "https://github.com/quantumlib/chromobius.git",
       "path": "quantumlib/chromobius",
       "default_branch": "main",
-      "commit": "c407dd3c8cbac1ace62dcf39d42b7df364461673",
+      "commit": "5197c82de6b2056cc2fc8e937a8dfd53f533eea0",
       "archived": false,
       "description": "Open-source implementation of a M\u00f6bius decoder for color codes used in quantum error correction (QEC)",
       "license_spdx": "Apache-2.0"
@@ -47,7 +47,7 @@
       "clone_url": "https://github.com/quantumlib/Cirq.git",
       "path": "quantumlib/Cirq",
       "default_branch": "main",
-      "commit": "c1c90b1bcb58a489439bf72f21f9a71c00221973",
+      "commit": "80f91ee06aad6b14a3e213d17b9886b695d09929",
       "archived": false,
       "description": "Python framework for creating, editing, and running Noisy Intermediate-Scale Quantum (NISQ) circuits.",
       "license_spdx": "Apache-2.0"
@@ -179,7 +179,7 @@
       "clone_url": "https://github.com/quantumlib/tesseract-decoder.git",
       "path": "quantumlib/tesseract-decoder",
       "default_branch": "main",
-      "commit": "e93559ae8cd6d1679acc9812805ab4f8ed564a9b",
+      "commit": "138c99d913668e9addee36a028988247f5bb12d8",
       "archived": false,
       "description": "Search-based decoder for quantum error correction (QEC) written in C++ and Python.",
       "license_spdx": "Apache-2.0"

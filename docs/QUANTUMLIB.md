@@ -23,8 +23,8 @@ On Windows, enabling `git config --global core.longpaths true` may help with lon
 | --- | --- | --- | --- | --- |
 | [.allstar](https://github.com/quantumlib/.allstar) | `quantumlib/.allstar` | `7208ff64daa1` | Yes |  |
 | [.github](https://github.com/quantumlib/.github) | `quantumlib/.github` | `b6845829c0c6` | No |  |
-| [chromobius](https://github.com/quantumlib/chromobius) | `quantumlib/chromobius` | `c407dd3c8cba` | No | Open-source implementation of a Möbius decoder for color codes used in quantum error correction (QEC) |
-| [Cirq](https://github.com/quantumlib/Cirq) | `quantumlib/Cirq` | `c1c90b1bcb58` | No | Python framework for creating, editing, and running Noisy Intermediate-Scale Quantum (NISQ) circuits. |
+| [chromobius](https://github.com/quantumlib/chromobius) | `quantumlib/chromobius` | `5197c82de6b2` | No | Open-source implementation of a Möbius decoder for color codes used in quantum error correction (QEC) |
+| [Cirq](https://github.com/quantumlib/Cirq) | `quantumlib/Cirq` | `80f91ee06aad` | No | Python framework for creating, editing, and running Noisy Intermediate-Scale Quantum (NISQ) circuits. |
 | [OpenFermion](https://github.com/quantumlib/OpenFermion) | `quantumlib/OpenFermion` | `34adf3196cd5` | No | Python package for compiling and analyzing quantum algorithms to simulate electronic structures. |
 | [OpenFermion-Cirq](https://github.com/quantumlib/OpenFermion-Cirq) | `quantumlib/OpenFermion-Cirq` | `655b00fee21c` | Yes | Quantum circuits for simulations of quantum chemistry and materials. |
 | [OpenFermion-FQE](https://github.com/quantumlib/OpenFermion-FQE) | `quantumlib/OpenFermion-FQE` | `1312727eb7cb` | No | The Fermionic Quantum Emulator (FQE) is a fermionic simulation research tool specializing in quantum circuits emulating fermion dynamics. |
@@ -35,7 +35,7 @@ On Windows, enabling `git config --global core.longpaths true` may help with lon
 | [Qualtran](https://github.com/quantumlib/Qualtran) | `quantumlib/Qualtran` | `f559b12af459` | No | Qᴜᴀʟᴛʀᴀɴ is a Python library for expressing and analyzing Fault Tolerant Quantum algorithms. |
 | [ReCirq](https://github.com/quantumlib/ReCirq) | `quantumlib/ReCirq` | `19f2df5b51f5` | No | Python modules for quantum computing applications and experiments using Cirq. Research using Cirq! |
 | [Stim](https://github.com/quantumlib/Stim) | `quantumlib/Stim` | `ffe0d043598e` | No | A fast stabilizer circuit library. |
-| [tesseract-decoder](https://github.com/quantumlib/tesseract-decoder) | `quantumlib/tesseract-decoder` | `e93559ae8cd6` | No | Search-based decoder for quantum error correction (QEC) written in C++ and Python. |
+| [tesseract-decoder](https://github.com/quantumlib/tesseract-decoder) | `quantumlib/tesseract-decoder` | `138c99d91366` | No | Search-based decoder for quantum error correction (QEC) written in C++ and Python. |
 | [TypedUnits](https://github.com/quantumlib/TypedUnits) | `quantumlib/TypedUnits` | `2f948bd451e3` | No | A fast units and dimensions library with support for static dimensionality checking and protobuffer serialization. |
 | [unitary](https://github.com/quantumlib/unitary) | `quantumlib/unitary` | `5836bc68f08e` | No | Open-source API library providing common operations for adding quantum behaviors to games. |
 
