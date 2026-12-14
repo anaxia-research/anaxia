@@ -33,9 +33,9 @@ On Windows, enabling `git config --global core.longpaths true` may help with lon
 | [qchack-2021-challenge](https://github.com/quantumlib/qchack-2021-challenge) | `quantumlib/qchack-2021-challenge` | `80c227033c1a` | Yes | The <G\|oogl\|e> challenge for Quantum Coalition Hackathon 2021 |
 | [qsim](https://github.com/quantumlib/qsim) | `quantumlib/qsim` | `2292aebd6b7d` | No | Fast C++ and Python library for state-vector simulation of quantum circuits. |
 | [Qualtran](https://github.com/quantumlib/Qualtran) | `quantumlib/Qualtran` | `f559b12af459` | No | Qᴜᴀʟᴛʀᴀɴ is a Python library for expressing and analyzing Fault Tolerant Quantum algorithms. |
-| [ReCirq](https://github.com/quantumlib/ReCirq) | `quantumlib/ReCirq` | `19f2df5b51f5` | No | Python modules for quantum computing applications and experiments using Cirq. Research using Cirq! |
+| [ReCirq](https://github.com/quantumlib/ReCirq) | `quantumlib/ReCirq` | `79729651a1d8` | No | Python modules for quantum computing applications and experiments using Cirq. Research using Cirq! |
 | [Stim](https://github.com/quantumlib/Stim) | `quantumlib/Stim` | `ffe0d043598e` | No | A fast stabilizer circuit library. |
-| [tesseract-decoder](https://github.com/quantumlib/tesseract-decoder) | `quantumlib/tesseract-decoder` | `138c99d91366` | No | Search-based decoder for quantum error correction (QEC) written in C++ and Python. |
+| [tesseract-decoder](https://github.com/quantumlib/tesseract-decoder) | `quantumlib/tesseract-decoder` | `c8f5e32aaa86` | No | Search-based decoder for quantum error correction (QEC) written in C++ and Python. |
 | [TypedUnits](https://github.com/quantumlib/TypedUnits) | `quantumlib/TypedUnits` | `2f948bd451e3` | No | A fast units and dimensions library with support for static dimensionality checking and protobuffer serialization. |
 | [unitary](https://github.com/quantumlib/unitary) | `quantumlib/unitary` | `145b5c5014b1` | No | Open-source API library providing common operations for adding quantum behaviors to games. |
 

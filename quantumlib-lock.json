@@ -1,7 +1,7 @@
 {
   "organization": "quantumlib",
   "inventory_source": "https://api.github.com/orgs/quantumlib/repos?type=public&per_page=100",
-  "captured_at_utc": "2026-12-13T17:36:13.272049+00:00",
+  "captured_at_utc": "2026-12-14T07:50:50.332410+00:00",
   "repository_count": 17,
   "repositories": [
     {
@@ -155,7 +155,7 @@
       "clone_url": "https://github.com/quantumlib/ReCirq.git",
       "path": "quantumlib/ReCirq",
       "default_branch": "main",
-      "commit": "19f2df5b51f5ee4e4f31c617b1a2246a0b4e2bd5",
+      "commit": "79729651a1d8ca796f73bdbf71a460c59b34b64b",
       "archived": false,
       "description": "Python modules for quantum computing applications and experiments using Cirq. Research using Cirq!",
       "license_spdx": "Apache-2.0"
@@ -179,7 +179,7 @@
       "clone_url": "https://github.com/quantumlib/tesseract-decoder.git",
       "path": "quantumlib/tesseract-decoder",
       "default_branch": "main",
-      "commit": "138c99d913668e9addee36a028988247f5bb12d8",
+      "commit": "c8f5e32aaa863339e0dd2cba6d7575c90933cdb1",
       "archived": false,
       "description": "Search-based decoder for quantum error correction (QEC) written in C++ and Python.",
       "license_spdx": "Apache-2.0"
