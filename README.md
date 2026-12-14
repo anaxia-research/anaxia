@@ -198,11 +198,11 @@ A scheduled workflow reads public repositories, arXiv, MathOverflow, Mathematics
 
 <!-- ANAXIA:RADAR:START -->
 
-**Public metadata capture · 2026\-12\-13T18:20:05\+00:00**
+**Public metadata capture · 2026\-12\-14T08:12:03\+00:00**
 
 | Repositories | Papers | Community questions | Blog posts | Review candidates | Sources refreshed |
 | ---: | ---: | ---: | ---: | ---: | ---: |
-| 530 | 108 | 80 | 16 | 11 | 10 |
+| 533 | 107 | 80 | 16 | 15 | 10 |
 
 Configured, bounded sources; candidate language and community answer flags do not establish that a conjecture is open or solved.
 
@@ -210,9 +210,9 @@ Coverage: 0 source(s) stale/unavailable; 9 source(s) reached a limit or reported
 
 **Latest review candidates**
 
-- [On the Smoothing Parameter of Unimodular Lattices](https://arxiv.org/abs/2403.16932v4) — reported open candidate; review required.
-- [Necessary and sufficient graphical conditions for front\-door identification of interventional distributions](https://arxiv.org/abs/2612.17270v1) — reported open candidate; review required.
-- [Linear optimality in the witsenhausen's counterexample](https://arxiv.org/abs/2610.25853v2) — reported open candidate; review required.
+- [Proving the Komlós conjecture slowly](https://arxiv.org/abs/2611.03427v2) — reported open candidate; review required.
+- [From ABC to Effective Roth and Ridout Constants for Cubic Roots](https://arxiv.org/abs/2601.11376v3) — reported open candidate; review required.
+- [Record partitions determine rooted forests: a Hopf\-algebraic approach](https://arxiv.org/abs/2612.18870v1) — reported open candidate; review required.
 
 [Full research radar](docs/RESEARCH-RADAR.md) · [Machine-readable snapshot](data/research-radar.json)
 
