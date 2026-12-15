@@ -1,7 +1,7 @@
 {
   "organization": "quantumlib",
   "inventory_source": "https://api.github.com/orgs/quantumlib/repos?type=public&per_page=100",
-  "captured_at_utc": "2026-12-14T07:50:50.332410+00:00",
+  "captured_at_utc": "2026-12-15T05:03:06.434240+00:00",
   "repository_count": 17,
   "repositories": [
     {
@@ -47,7 +47,7 @@
       "clone_url": "https://github.com/quantumlib/Cirq.git",
       "path": "quantumlib/Cirq",
       "default_branch": "main",
-      "commit": "80f91ee06aad6b14a3e213d17b9886b695d09929",
+      "commit": "df27ed86ab0739348d39c93deccedbe24c628a66",
       "archived": false,
       "description": "Python framework for creating, editing, and running Noisy Intermediate-Scale Quantum (NISQ) circuits.",
       "license_spdx": "Apache-2.0"
@@ -131,7 +131,7 @@
       "clone_url": "https://github.com/quantumlib/qsim.git",
       "path": "quantumlib/qsim",
       "default_branch": "main",
-      "commit": "2292aebd6b7d6a361a856a13fbee8bd8b60071c6",
+      "commit": "c5b60fd3ed452d3a95eba007ed4ea39fdce75b4e",
       "archived": false,
       "description": "Fast C++ and Python library for state-vector simulation of quantum circuits.",
       "license_spdx": "Apache-2.0"
@@ -203,7 +203,7 @@
       "clone_url": "https://github.com/quantumlib/unitary.git",
       "path": "quantumlib/unitary",
       "default_branch": "main",
-      "commit": "145b5c5014b16b219c8e5ec5286e80e5302ad762",
+      "commit": "6c5463bf22680ba3a642a2a5a008791e1167234b",
       "archived": false,
       "description": "Open-source API library providing common operations for adding quantum behaviors to games.",
       "license_spdx": "Apache-2.0"
