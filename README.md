@@ -198,11 +198,11 @@ A scheduled workflow reads public repositories, arXiv, MathOverflow, Mathematics
 
 <!-- ANAXIA:RADAR:START -->
 
-**Public metadata capture · 2026\-12\-14T08:12:03\+00:00**
+**Public metadata capture · 2026\-12\-15T05:34:15\+00:00**
 
 | Repositories | Papers | Community questions | Blog posts | Review candidates | Sources refreshed |
 | ---: | ---: | ---: | ---: | ---: | ---: |
-| 533 | 107 | 80 | 16 | 15 | 10 |
+| 537 | 101 | 80 | 16 | 11 | 10 |
 
 Configured, bounded sources; candidate language and community answer flags do not establish that a conjecture is open or solved.
 
@@ -210,9 +210,9 @@ Coverage: 0 source(s) stale/unavailable; 9 source(s) reached a limit or reported
 
 **Latest review candidates**
 
-- [Proving the Komlós conjecture slowly](https://arxiv.org/abs/2611.03427v2) — reported open candidate; review required.
-- [From ABC to Effective Roth and Ridout Constants for Cubic Roots](https://arxiv.org/abs/2601.11376v3) — reported open candidate; review required.
-- [Record partitions determine rooted forests: a Hopf\-algebraic approach](https://arxiv.org/abs/2612.18870v1) — reported open candidate; review required.
+- [Zero\-forcing polynomials of complements of subcubic graphs and of graphs built by unions and joins](https://arxiv.org/abs/2612.21558v1) — reported open candidate; review required.
+- [The Markov group conjecture and the Huijsmans\-de Pagter problem](https://arxiv.org/abs/2612.21502v1) — reported open candidate; review required.
+- [Convex monohedral tilings: a sharp neighbor bound and rigidity in the equality case](https://arxiv.org/abs/2612.18733v2) — reported open candidate; review required.
 
 [Full research radar](docs/RESEARCH-RADAR.md) · [Machine-readable snapshot](data/research-radar.json)
 
