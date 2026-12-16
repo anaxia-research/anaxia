@@ -198,11 +198,11 @@ A scheduled workflow reads public repositories, arXiv, MathOverflow, Mathematics
 
 <!-- ANAXIA:RADAR:START -->
 
-**Public metadata capture · 2026\-12\-16T01:29:09\+00:00**
+**Public metadata capture · 2026\-12\-16T12:50:37\+00:00**
 
 | Repositories | Papers | Community questions | Blog posts | Review candidates | Sources refreshed |
 | ---: | ---: | ---: | ---: | ---: | ---: |
-| 537 | 105 | 80 | 16 | 4 | 10 |
+| 540 | 104 | 80 | 16 | 12 | 10 |
 
 Configured, bounded sources; candidate language and community answer flags do not establish that a conjecture is open or solved.
 
@@ -210,9 +210,9 @@ Coverage: 0 source(s) stale/unavailable; 9 source(s) reached a limit or reported
 
 **Latest review candidates**
 
-- [Positivity of solutions to the thin\-film equation for $n \\geq \\frac\{87\}\{38\}$](https://arxiv.org/abs/2612.22845v1) — reported open candidate; review required.
-- [On the injectivity conjecture of Monod](https://arxiv.org/abs/2612.22720v1) — reported open candidate; review required.
-- [Sharp Upper Bounds and Critical Thresholds for the Measure of the Nodal Sets of Robin Eigenfunctions](https://arxiv.org/abs/2612.22342v1) — reported open candidate; review required.
+- [Connes\-Stormer Bernoulli shifts of same entropy are isomorphic](https://arxiv.org/abs/2612.17299v2) — reported open candidate; review required.
+- [Number of Distinct Trees Displayed by a Tree\-Child Network](https://arxiv.org/abs/2612.25105v1) — reported open candidate; review required.
+- [Spectral instability of finite\-depth Stokes waves of arbitrary amplitude](https://arxiv.org/abs/2612.24996v1) — reported open candidate; review required.
 
 [Full research radar](docs/RESEARCH-RADAR.md) · [Machine-readable snapshot](data/research-radar.json)
 
