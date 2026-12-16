@@ -198,11 +198,11 @@ A scheduled workflow reads public repositories, arXiv, MathOverflow, Mathematics
 
 <!-- ANAXIA:RADAR:START -->
 
-**Public metadata capture · 2026\-12\-15T05:34:15\+00:00**
+**Public metadata capture · 2026\-12\-16T01:29:09\+00:00**
 
 | Repositories | Papers | Community questions | Blog posts | Review candidates | Sources refreshed |
 | ---: | ---: | ---: | ---: | ---: | ---: |
-| 537 | 101 | 80 | 16 | 11 | 10 |
+| 537 | 105 | 80 | 16 | 4 | 10 |
 
 Configured, bounded sources; candidate language and community answer flags do not establish that a conjecture is open or solved.
 
@@ -210,9 +210,9 @@ Coverage: 0 source(s) stale/unavailable; 9 source(s) reached a limit or reported
 
 **Latest review candidates**
 
-- [Zero\-forcing polynomials of complements of subcubic graphs and of graphs built by unions and joins](https://arxiv.org/abs/2612.21558v1) — reported open candidate; review required.
-- [The Markov group conjecture and the Huijsmans\-de Pagter problem](https://arxiv.org/abs/2612.21502v1) — reported open candidate; review required.
-- [Convex monohedral tilings: a sharp neighbor bound and rigidity in the equality case](https://arxiv.org/abs/2612.18733v2) — reported open candidate; review required.
+- [Positivity of solutions to the thin\-film equation for $n \\geq \\frac\{87\}\{38\}$](https://arxiv.org/abs/2612.22845v1) — reported open candidate; review required.
+- [On the injectivity conjecture of Monod](https://arxiv.org/abs/2612.22720v1) — reported open candidate; review required.
+- [Sharp Upper Bounds and Critical Thresholds for the Measure of the Nodal Sets of Robin Eigenfunctions](https://arxiv.org/abs/2612.22342v1) — reported open candidate; review required.
 
 [Full research radar](docs/RESEARCH-RADAR.md) · [Machine-readable snapshot](data/research-radar.json)
 
