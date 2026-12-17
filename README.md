@@ -198,11 +198,11 @@ A scheduled workflow reads public repositories, arXiv, MathOverflow, Mathematics
 
 <!-- ANAXIA:RADAR:START -->
 
-**Public metadata capture · 2026\-12\-16T21:53:56\+00:00**
+**Public metadata capture · 2026\-12\-17T02:44:25\+00:00**
 
 | Repositories | Papers | Community questions | Blog posts | Review candidates | Sources refreshed |
 | ---: | ---: | ---: | ---: | ---: | ---: |
-| 540 | 104 | 80 | 16 | 12 | 10 |
+| 541 | 107 | 80 | 16 | 9 | 10 |
 
 Configured, bounded sources; candidate language and community answer flags do not establish that a conjecture is open or solved.
 
@@ -210,9 +210,9 @@ Coverage: 0 source(s) stale/unavailable; 9 source(s) reached a limit or reported
 
 **Latest review candidates**
 
-- [Connes\-Stormer Bernoulli shifts of same entropy are isomorphic](https://arxiv.org/abs/2612.17299v2) — reported open candidate; review required.
-- [Number of Distinct Trees Displayed by a Tree\-Child Network](https://arxiv.org/abs/2612.25105v1) — reported open candidate; review required.
-- [Spectral instability of finite\-depth Stokes waves of arbitrary amplitude](https://arxiv.org/abs/2612.24996v1) — reported open candidate; review required.
+- [A Polynomial Linearly\-Convergent Ellipsoid Search Algorithm for Riemannian Optimization on Locally Symmetric Manifolds](https://arxiv.org/abs/2612.25727v1) — reported open candidate; review required.
+- [AgenticGlobalizer: LLM\-Assisted Recovery of Global Constraints from MIP Models](https://arxiv.org/abs/2612.25630v1) — reported open candidate; review required.
+- [The number of Carmichael numbers up to $x$](https://arxiv.org/abs/2612.25606v1) — reported open candidate; review required.
 
 [Full research radar](docs/RESEARCH-RADAR.md) · [Machine-readable snapshot](data/research-radar.json)
 
