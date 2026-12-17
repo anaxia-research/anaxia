@@ -198,11 +198,11 @@ A scheduled workflow reads public repositories, arXiv, MathOverflow, Mathematics
 
 <!-- ANAXIA:RADAR:START -->
 
-**Public metadata capture · 2026\-12\-17T02:44:25\+00:00**
+**Public metadata capture · 2026\-12\-17T10:26:00\+00:00**
 
 | Repositories | Papers | Community questions | Blog posts | Review candidates | Sources refreshed |
 | ---: | ---: | ---: | ---: | ---: | ---: |
-| 541 | 107 | 80 | 16 | 9 | 10 |
+| 537 | 107 | 80 | 16 | 7 | 10 |
 
 Configured, bounded sources; candidate language and community answer flags do not establish that a conjecture is open or solved.
 
@@ -210,9 +210,9 @@ Coverage: 0 source(s) stale/unavailable; 9 source(s) reached a limit or reported
 
 **Latest review candidates**
 
-- [A Polynomial Linearly\-Convergent Ellipsoid Search Algorithm for Riemannian Optimization on Locally Symmetric Manifolds](https://arxiv.org/abs/2612.25727v1) — reported open candidate; review required.
-- [AgenticGlobalizer: LLM\-Assisted Recovery of Global Constraints from MIP Models](https://arxiv.org/abs/2612.25630v1) — reported open candidate; review required.
-- [The number of Carmichael numbers up to $x$](https://arxiv.org/abs/2612.25606v1) — reported open candidate; review required.
+- [Fourier matrices of square\-free order may have singular principal submatrices](https://arxiv.org/abs/2612.27187v1) — reported open candidate; review required.
+- [Clique Aggregation in Hereditary Graph Classes](https://arxiv.org/abs/2612.27179v1) — reported open candidate; review required.
+- [Almost flat manifolds bound](https://arxiv.org/abs/2612.27066v1) — reported open candidate; review required.
 
 [Full research radar](docs/RESEARCH-RADAR.md) · [Machine-readable snapshot](data/research-radar.json)
 
