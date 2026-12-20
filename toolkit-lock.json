@@ -1,5 +1,5 @@
 {
-  "captured_at_utc": "2026-12-20T00:55:31.578894+00:00",
+  "captured_at_utc": "2026-12-20T06:17:15.113428+00:00",
   "repositories": [
     {
       "upstream": "leanprover-community/mathlib4",
@@ -33,7 +33,7 @@
       "upstream": "creelie/eBLLM",
       "path": "engines/anaxia",
       "role": "construction engine and public research source catalogue",
-      "commit": "c30ff7ebe7c4120408649977be51bab347c1c0dd",
+      "commit": "d83daadd711642ee64d4aa3fcfe7b4f312e95313",
       "default_branch": "main"
     },
     {
