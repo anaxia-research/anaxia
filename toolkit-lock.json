@@ -1,11 +1,11 @@
 {
-  "captured_at_utc": "2026-12-20T21:34:57.818380+00:00",
+  "captured_at_utc": "2026-12-21T01:15:53.279424+00:00",
   "repositories": [
     {
       "upstream": "leanprover-community/mathlib4",
       "path": "mathematics/mathlib4",
       "role": "formal mathematical library",
-      "commit": "04958f34a63780af8d46fd73b06d781d9dfabf60",
+      "commit": "d39fa88c837ded8b8477652ec73d6b388073ea1a",
       "default_branch": "master"
     },
     {
@@ -33,7 +33,7 @@
       "upstream": "creelie/eBLLM",
       "path": "engines/anaxia",
       "role": "construction engine and public research source catalogue",
-      "commit": "dbe17288a2c4c3a2d603d33a7e257eed961a0bdb",
+      "commit": "1b282e00776c4e70f7840926a9c8f1b5543dc291",
       "default_branch": "main"
     },
     {
