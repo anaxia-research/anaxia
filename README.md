@@ -198,11 +198,11 @@ A scheduled workflow reads public repositories, arXiv, MathOverflow, Mathematics
 
 <!-- ANAXIA:RADAR:START -->
 
-**Public metadata capture · 2026\-12\-21T02:32:52\+00:00**
+**Public metadata capture · 2026\-12\-21T09:32:40\+00:00**
 
 | Repositories | Papers | Community questions | Blog posts | Review candidates | Sources refreshed |
 | ---: | ---: | ---: | ---: | ---: | ---: |
-| 543 | 106 | 80 | 16 | 7 | 10 |
+| 544 | 111 | 80 | 16 | 11 | 10 |
 
 Configured, bounded sources; candidate language and community answer flags do not establish that a conjecture is open or solved.
 
@@ -210,9 +210,9 @@ Coverage: 0 source(s) stale/unavailable; 9 source(s) reached a limit or reported
 
 **Latest review candidates**
 
-- [Non\-attainment of the Ahlfors regular conformal dimension of the Sierpiński carpet](https://arxiv.org/abs/2612.23835v2) — reported open candidate; review required.
-- [The number of Carmichael numbers up to $x$](https://arxiv.org/abs/2612.25606v2) — reported open candidate; review required.
-- [Nonvanishing of the Hankel determinants of Stern's diatomic sequence](https://arxiv.org/abs/2612.26228v2) — reported open candidate; review required.
+- [State\-Dependent Inverse Problems in PDE\-Constrained Optimization: A Survey of Computational Methods and Applications](https://arxiv.org/abs/2601.10920v2) — reported open candidate; review required.
+- [New integer sequence OEIS A392714 counts Wronskians, II. Computing within the permutation group algebra](https://arxiv.org/abs/2611.39941v2) — reported open candidate; review required.
+- [Copositive Matrices with Ordered Off\-Diagonal Entries](https://arxiv.org/abs/2605.15970v2) — reported open candidate; review required.
 
 [Full research radar](docs/RESEARCH-RADAR.md) · [Machine-readable snapshot](data/research-radar.json)
 
