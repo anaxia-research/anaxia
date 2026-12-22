@@ -1,7 +1,7 @@
 {
   "organization": "quantumlib",
   "inventory_source": "https://api.github.com/orgs/quantumlib/repos?type=public&per_page=100",
-  "captured_at_utc": "2026-12-22T00:32:32.467954+00:00",
+  "captured_at_utc": "2026-12-22T21:26:51.679521+00:00",
   "repository_count": 17,
   "repositories": [
     {
@@ -47,7 +47,7 @@
       "clone_url": "https://github.com/quantumlib/Cirq.git",
       "path": "quantumlib/Cirq",
       "default_branch": "main",
-      "commit": "ba11e4f0f2be18338c779451ec2a67611f99bb54",
+      "commit": "4544e505e41d94e0ccf991aee66fa9dec004a582",
       "archived": false,
       "description": "Python framework for creating, editing, and running Noisy Intermediate-Scale Quantum (NISQ) circuits.",
       "license_spdx": "Apache-2.0"
@@ -155,7 +155,7 @@
       "clone_url": "https://github.com/quantumlib/ReCirq.git",
       "path": "quantumlib/ReCirq",
       "default_branch": "main",
-      "commit": "79729651a1d8ca796f73bdbf71a460c59b34b64b",
+      "commit": "ccbc0b1ce06ccbbd04b4d4269d0d11844d44bae2",
       "archived": false,
       "description": "Python modules for quantum computing applications and experiments using Cirq. Research using Cirq!",
       "license_spdx": "Apache-2.0"
