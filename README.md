@@ -198,21 +198,21 @@ A scheduled workflow reads public repositories, arXiv, MathOverflow, Mathematics
 
 <!-- ANAXIA:RADAR:START -->
 
-**Public metadata capture · 2026\-12\-23T02:49:58\+00:00**
+**Public metadata capture · 2026\-12\-23T10:46:08\+00:00**
 
 | Repositories | Papers | Community questions | Blog posts | Review candidates | Sources refreshed |
 | ---: | ---: | ---: | ---: | ---: | ---: |
-| 545 | 106 | 80 | 16 | 7 | 8 |
+| 545 | 103 | 80 | 16 | 8 | 10 |
 
 Configured, bounded sources; candidate language and community answer flags do not establish that a conjecture is open or solved.
 
-Coverage: 2 source(s) stale/unavailable; 9 source(s) reached a limit or reported incomplete results.
+Coverage: 0 source(s) stale/unavailable; 9 source(s) reached a limit or reported incomplete results.
 
 **Latest review candidates**
 
-- [A spinorial proof of rigidity for free boundary minimal annuli](https://arxiv.org/abs/2612.35483v1) — reported open candidate; review required.
-- [Rigidity and Infinitesimal Rigidity of Spherical Codes](https://arxiv.org/abs/2612.21204v2) — reported open candidate; review required.
-- [Optimal LLM Scheduling: What Is Impossible vs. What Is Achievable](https://arxiv.org/abs/2612.35423v1) — reported open candidate; review required.
+- [A proposed involution exchanging area and bounce on Dyck paths](https://arxiv.org/abs/2612.37690v1) — reported open candidate; review required.
+- [Critical Times for Local Controllability and Steady\-State Transfer of a Water Tank](https://arxiv.org/abs/2611.22279v3) — reported open candidate; review required.
+- [Loneliness time with particular denominator](https://arxiv.org/abs/2612.37624v1) — reported open candidate; review required.
 
 [Full research radar](docs/RESEARCH-RADAR.md) · [Machine-readable snapshot](data/research-radar.json)
 
