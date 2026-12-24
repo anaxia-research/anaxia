@@ -198,11 +198,11 @@ A scheduled workflow reads public repositories, arXiv, MathOverflow, Mathematics
 
 <!-- ANAXIA:RADAR:START -->
 
-**Public metadata capture · 2026\-12\-24T03:38:55\+00:00**
+**Public metadata capture · 2026\-12\-24T11:53:04\+00:00**
 
 | Repositories | Papers | Community questions | Blog posts | Review candidates | Sources refreshed |
 | ---: | ---: | ---: | ---: | ---: | ---: |
-| 544 | 109 | 80 | 16 | 9 | 10 |
+| 544 | 102 | 80 | 16 | 7 | 10 |
 
 Configured, bounded sources; candidate language and community answer flags do not establish that a conjecture is open or solved.
 
@@ -210,9 +210,9 @@ Coverage: 0 source(s) stale/unavailable; 9 source(s) reached a limit or reported
 
 **Latest review candidates**
 
-- [On flatness of conic fibrations over singular bases](https://arxiv.org/abs/2612.38841v1) — reported open candidate; review required.
-- [Two conjectures on Lorentzian polynomial and balancing inequality for Witten r\-spin numbers](https://arxiv.org/abs/2612.38730v1) — reported open candidate; review required.
-- [Global existence of classical solutions to the compressible viscoelastic system with large initial data of spherical symmetry](https://arxiv.org/abs/2612.27701v2) — reported open candidate; review required.
+- [Tight examples for the Szemerédi\-\-Trotter theorem](https://arxiv.org/abs/2612.39750v1) — reported open candidate; review required.
+- [A combinatorial characterization of Cohen\-Macaulay binomial edge ideals](https://arxiv.org/abs/2612.39710v1) — reported open candidate; review required.
+- [Smooth Mixing Pseudo\-Rotations of the Disc](https://arxiv.org/abs/2612.39671v1) — reported open candidate; review required.
 
 [Full research radar](docs/RESEARCH-RADAR.md) · [Machine-readable snapshot](data/research-radar.json)
 
