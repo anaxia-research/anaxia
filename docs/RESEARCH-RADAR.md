@@ -1,10 +1,10 @@
 # Anaxia research radar
 
-**Public metadata capture · 2026\-12\-26T15:11:32\+00:00**
+**Public metadata capture · 2026\-12\-26T19:38:40\+00:00**
 
 | Repositories | Papers | Community questions | Blog posts | Review candidates | Sources refreshed |
 | ---: | ---: | ---: | ---: | ---: | ---: |
-| 540 | 108 | 80 | 16 | 10 | 10 |
+| 552 | 108 | 80 | 16 | 10 | 10 |
 
 Configured, bounded sources; candidate language and community answer flags do not establish that a conjecture is open or solved.
 
@@ -22,16 +22,16 @@ Coverage: 0 source(s) stale/unavailable; 9 source(s) reached a limit or reported
 
 | Source | State | Last successful capture | Records | Limited |
 | --- | --- | --- | ---: | --- |
-| github: anaxia\-research | ok | 2026\-12\-26T15:11:32\+00:00 | 266 | False |
-| github: topic:theorem\-proving archived:false | ok | 2026\-12\-26T15:11:32\+00:00 | 99 | True |
-| github: topic:formal\-verification topic:mathematics archived:false | ok | 2026\-12\-26T15:11:32\+00:00 | 100 | True |
-| github: topic:mathematics topic:artificial\-intelligence archived:false | ok | 2026\-12\-26T15:11:32\+00:00 | 100 | True |
-| arxiv: cat:math.\* | ok | 2026\-12\-26T15:11:32\+00:00 | 60 | True |
-| arxiv: cat:math.\* AND \(all:conjecture OR all:"open problem"\) | ok | 2026\-12\-26T15:11:32\+00:00 | 60 | True |
-| stackexchange: mathoverflow | ok | 2026\-12\-26T15:11:32\+00:00 | 40 | True |
-| stackexchange: math | ok | 2026\-12\-26T15:11:32\+00:00 | 40 | True |
-| blogs: https://terrytao.wordpress.com/feed/ | ok | 2026\-12\-26T15:11:32\+00:00 | 8 | True |
-| blogs: https://gowers.wordpress.com/feed/ | ok | 2026\-12\-26T15:11:32\+00:00 | 8 | True |
+| github: anaxia\-research | ok | 2026\-12\-26T19:38:40\+00:00 | 267 | False |
+| github: topic:theorem\-proving archived:false | ok | 2026\-12\-26T19:38:40\+00:00 | 100 | True |
+| github: topic:formal\-verification topic:mathematics archived:false | ok | 2026\-12\-26T19:38:40\+00:00 | 100 | True |
+| github: topic:mathematics topic:artificial\-intelligence archived:false | ok | 2026\-12\-26T19:38:40\+00:00 | 100 | True |
+| arxiv: cat:math.\* | ok | 2026\-12\-26T19:38:40\+00:00 | 60 | True |
+| arxiv: cat:math.\* AND \(all:conjecture OR all:"open problem"\) | ok | 2026\-12\-26T19:38:40\+00:00 | 60 | True |
+| stackexchange: mathoverflow | ok | 2026\-12\-26T19:38:40\+00:00 | 40 | True |
+| stackexchange: math | ok | 2026\-12\-26T19:38:40\+00:00 | 40 | True |
+| blogs: https://terrytao.wordpress.com/feed/ | ok | 2026\-12\-26T19:38:40\+00:00 | 8 | True |
+| blogs: https://gowers.wordpress.com/feed/ | ok | 2026\-12\-26T19:38:40\+00:00 | 8 | True |
 
 ## Conjecture review queue
 
@@ -101,46 +101,46 @@ An abstract may discuss a problem already resolved elsewhere or use open-problem
 
 | Repository | Last update reported by GitHub | License reported by GitHub |
 | --- | --- | --- |
-| [rattle\-foundation/rattle](https://github.com/rattle-foundation/rattle) | 2026\-12\-26T15:07:50Z | Apache\-2.0 |
+| [oamd\-org/research](https://github.com/oamd-org/research) | 2026\-12\-26T19:22:39Z | NOASSERTION |
+| [emrealtindag/ai\-path](https://github.com/emrealtindag/ai-path) | 2026\-12\-26T19:21:18Z | MIT |
+| [HMarcusWH/Riemann\-Encabulator\-2](https://github.com/HMarcusWH/Riemann-Encabulator-2) | 2026\-12\-26T19:20:52Z | Apache\-2.0 |
+| [llostinthesauce/longest\-tunes](https://github.com/llostinthesauce/longest-tunes) | 2026\-12\-26T19:05:09Z | MIT |
+| [stubbi/qed](https://github.com/stubbi/qed) | 2026\-12\-26T18:56:15Z | Apache\-2.0 |
+| [acemoglu/dhtt\-tricategories\-lean4](https://github.com/acemoglu/dhtt-tricategories-lean4) | 2026\-12\-26T18:50:56Z | MIT |
+| [hikashop\-nicolas/rattle\-web](https://github.com/hikashop-nicolas/rattle-web) | 2026\-12\-26T18:45:02Z | MIT |
+| [wlundberg/target\-pebbling\-lean4](https://github.com/wlundberg/target-pebbling-lean4) | 2026\-12\-26T18:32:06Z | NOASSERTION |
+| [HenryNdubuaku/intelligent\-systems\-compendium](https://github.com/HenryNdubuaku/intelligent-systems-compendium) | 2026\-12\-26T18:23:09Z | Apache\-2.0 |
+| [rattle\-foundation/rattle](https://github.com/rattle-foundation/rattle) | 2026\-12\-26T18:19:42Z | Apache\-2.0 |
+| [morluto/jacobian](https://github.com/morluto/jacobian) | 2026\-12\-26T18:13:10Z | MIT |
+| [formalaudit/paperspecdrift\-bench](https://github.com/formalaudit/paperspecdrift-bench) | 2026\-12\-26T17:51:28Z | MIT |
+| [formalaudit/speccone](https://github.com/formalaudit/speccone) | 2026\-12\-26T17:41:34Z | MIT |
+| [anaxia\-research/ten\-conjectures\-combinatorics](https://github.com/anaxia-research/ten-conjectures-combinatorics) | 2026\-12\-26T17:22:05Z | MIT |
+| [Z\-L\-sq/inscribed\-triangles\-on\-jordan\-curves\-lean\-proof](https://github.com/Z-L-sq/inscribed-triangles-on-jordan-curves-lean-proof) | 2026\-12\-26T17:11:08Z | unspecified |
+| [mk1over137\-source/atemporal\-math](https://github.com/mk1over137-source/atemporal-math) | 2026\-12\-26T16:47:31Z | Apache\-2.0 |
+| [MarcosAsh/prooflint](https://github.com/MarcosAsh/prooflint) | 2026\-12\-26T15:35:39Z | Apache\-2.0 |
+| [zuhalsicim/sql\-rewrite\-scorecard](https://github.com/zuhalsicim/sql-rewrite-scorecard) | 2026\-12\-26T15:31:32Z | Apache\-2.0 |
+| [carlok/etp\-conjunctions](https://github.com/carlok/etp-conjunctions) | 2026\-12\-26T15:28:21Z | Apache\-2.0 |
+| [sys1own/mathfax\-agent](https://github.com/sys1own/mathfax-agent) | 2026\-12\-26T15:14:20Z | MIT |
 | [jdhart81/prooflens](https://github.com/jdhart81/prooflens) | 2026\-12\-26T15:05:15Z | Apache\-2.0 |
-| [fabio\-rovai/open\-ontologies](https://github.com/fabio-rovai/open-ontologies) | 2026\-12\-26T14:52:04Z | MIT |
-| [stubbi/qed](https://github.com/stubbi/qed) | 2026\-12\-26T14:50:50Z | Apache\-2.0 |
 | [nocompiler\-dev/NoCompiler](https://github.com/nocompiler-dev/NoCompiler) | 2026\-12\-26T14:36:46Z | Apache\-2.0 |
-| [HenryNdubuaku/intelligent\-systems\-compendium](https://github.com/HenryNdubuaku/intelligent-systems-compendium) | 2026\-12\-26T13:41:13Z | Apache\-2.0 |
 | [MelQiao/open\-math\-notes](https://github.com/MelQiao/open-math-notes) | 2026\-12\-26T13:22:31Z | unspecified |
 | [blader/klingon\-lean](https://github.com/blader/klingon-lean) | 2026\-12\-26T13:04:44Z | unspecified |
-| [carlok/quantum\-walk\-unconditional](https://github.com/carlok/quantum-walk-unconditional) | 2026\-12\-26T13:04:14Z | Apache\-2.0 |
-| [emrealtindag/ai\-path](https://github.com/emrealtindag/ai-path) | 2026\-12\-26T12:47:10Z | MIT |
-| [zuhalsicim/sql\-rewrite\-scorecard](https://github.com/zuhalsicim/sql-rewrite-scorecard) | 2026\-12\-26T11:47:40Z | Apache\-2.0 |
-| [Feyerabend/proof](https://github.com/Feyerabend/proof) | 2026\-12\-26T11:28:39Z | Unlicense |
-| [carlok/circulant\-mixing\-lean](https://github.com/carlok/circulant-mixing-lean) | 2026\-12\-26T10:39:23Z | Apache\-2.0 |
-| [aristk/mod4b2](https://github.com/aristk/mod4b2) | 2026\-12\-26T09:17:27Z | Apache\-2.0 |
 | [c1theo/c22a\-tight\-knot\-certificate](https://github.com/c1theo/c22a-tight-knot-certificate) | 2026\-12\-26T08:42:03Z | unspecified |
-| [jason003355/LeanSprint](https://github.com/jason003355/LeanSprint) | 2026\-12\-26T08:41:29Z | Apache\-2.0 |
-| [formalaudit/paperspecdrift\-bench](https://github.com/formalaudit/paperspecdrift-bench) | 2026\-12\-26T08:23:10Z | MIT |
-| [formalaudit/speccone](https://github.com/formalaudit/speccone) | 2026\-12\-26T08:22:56Z | MIT |
 | [stubbi/lean\-4\-from\-scratch](https://github.com/stubbi/lean-4-from-scratch) | 2026\-12\-26T07:47:40Z | NOASSERTION |
 | [friedman\-max/math](https://github.com/friedman-max/math) | 2026\-12\-26T07:44:56Z | unspecified |
 | [conao3/lean\-leanfran](https://github.com/conao3/lean-leanfran) | 2026\-12\-26T07:30:23Z | Apache\-2.0 |
 | [lluiseriksson/THE\-ERIKSSON\-PROGRAMME](https://github.com/lluiseriksson/THE-ERIKSSON-PROGRAMME) | 2026\-12\-26T07:00:42Z | AGPL\-3.0 |
 | [muhuuh/nikolov\-rafailov\-lean](https://github.com/muhuuh/nikolov-rafailov-lean) | 2026\-12\-26T06:57:44Z | Apache\-2.0 |
 | [vjeux/slean](https://github.com/vjeux/slean) | 2026\-12\-26T06:57:13Z | Apache\-2.0 |
-| [Jin\-cpu/wilf\-010\-inversion\-sequences\-lean4](https://github.com/Jin-cpu/wilf-010-inversion-sequences-lean4) | 2026\-12\-26T06:56:53Z | MIT |
 | [stjordanis/ntua\-certified\-math\-breakthroughs\-2026](https://github.com/stjordanis/ntua-certified-math-breakthroughs-2026) | 2026\-12\-26T06:03:13Z | NOASSERTION |
 | [WhoSia/COLLATZ\-X](https://github.com/WhoSia/COLLATZ-X) | 2026\-12\-26T05:30:20Z | unspecified |
 | [h\-lu/impulsive\-switched\-singular\-limit\-public](https://github.com/h-lu/impulsive-switched-singular-limit-public) | 2026\-12\-26T05:16:18Z | Apache\-2.0 |
+| [michielkosters/lean](https://github.com/michielkosters/lean) | 2026\-12\-26T04:20:56Z | MIT |
 | [stjordanis/black\-hole\-math\-graph\-universe](https://github.com/stjordanis/black-hole-math-graph-universe) | 2026\-12\-26T03:54:54Z | NOASSERTION |
 | [HuggingMath/TheoremOS](https://github.com/HuggingMath/TheoremOS) | 2026\-12\-26T01:37:46Z | NOASSERTION |
 | [GMendeleev/Gaussian\-Fermat\-29](https://github.com/GMendeleev/Gaussian-Fermat-29) | 2026\-12\-26T00:56:48Z | unspecified |
-| [mk1over137\-source/atemporal\-math](https://github.com/mk1over137-source/atemporal-math) | 2026\-12\-26T00:54:13Z | Apache\-2.0 |
 | [formal\-applied\-math/mathfinlib](https://github.com/formal-applied-math/mathfinlib) | 2026\-12\-26T00:32:23Z | Apache\-2.0 |
 | [73is37backwards/loose\-ends](https://github.com/73is37backwards/loose-ends) | 2026\-12\-26T00:02:58Z | Apache\-2.0 |
-| [Hardonian/UNIFORM](https://github.com/Hardonian/UNIFORM) | 2026\-12\-25T23:56:41Z | Apache\-2.0 |
-| [linh\-math\-proofs/polynomial\-progression\-complexity\-equality\-length\-five](https://github.com/linh-math-proofs/polynomial-progression-complexity-equality-length-five) | 2026\-12\-25T23:51:38Z | Apache\-2.0 |
-| [leanprover\-community/physlib](https://github.com/leanprover-community/physlib) | 2026\-12\-25T22:28:48Z | Apache\-2.0 |
-| [anaxia\-research/no\-hawking\-radiation](https://github.com/anaxia-research/no-hawking-radiation) | 2026\-12\-25T20:46:45Z | MIT |
-| [ftooling/fmath](https://github.com/ftooling/fmath) | 2026\-12\-25T18:32:51Z | AGPL\-3.0 |
-| [barangaroo/decomposition\-ai\-papers](https://github.com/barangaroo/decomposition-ai-papers) | 2026\-12\-25T17:50:34Z | unspecified |
 
 ## Mathematics community questions
 
@@ -148,46 +148,46 @@ Answer flags describe discussion on MathOverflow or Mathematics Stack Exchange. 
 
 | Question | Author | Score | Answered / accepted | Content license |
 | --- | --- | ---: | --- | --- |
-| [Is there a closed form for $\\sum\_\{n=p\+1\}^\\infty \\frac\{x^\{\\frac\{2n\+3\}\{2\} \}\}\{\(2 n\+3\) \\left\(1\+x^\{2 n\+3\}\\right\)\}$](https://math.stackexchange.com/questions/5159202) | [Claude Leibovici](https://math.stackexchange.com/users/82404) | 3 | False / none | CC BY\-SA 4.0 |
+| [How to build the algorithmic structure with paraconsistent logic?](https://math.stackexchange.com/questions/5159243) | [ShoutOutAndCalculate](https://math.stackexchange.com/users/603316) | 0 | False / none | CC BY\-SA 4.0 |
+| [Maximum possible difference between hitting times in a connected graph on n vertices](https://math.stackexchange.com/questions/5159235) | [saranshikens](https://math.stackexchange.com/users/1368636) | 0 | False / none | CC BY\-SA 4.0 |
+| [Cyclicity of the multiplicative group of the integers modulo a prime](https://math.stackexchange.com/questions/5110913) | [Kan't](https://math.stackexchange.com/users/1092170) | 3 | True / 5110952 | CC BY\-SA 4.0 |
+| [Is $a$ bigger than $0$ or not?](https://math.stackexchange.com/questions/3978423) | [WuKong](https://math.stackexchange.com/users/560634) | 4 | True / none | CC BY\-SA 4.0 |
+| [Identifying the $\\mathbb\{Z\}\[\\zeta\_5\]$\-multiplier for a torsion period on $y^2=4x^5\+1$](https://math.stackexchange.com/questions/5148235) | [user582761](https://math.stackexchange.com/users/1766181) | 4 | False / none | CC BY\-SA 4.0 |
+| [Extract the equation of a paraboloid, the location of its vertex, and the rotation matrix attached to it](https://math.stackexchange.com/questions/5159196) | [المجد لك يا جيسيكا](https://math.stackexchange.com/users/1711873) | 0 | False / none | CC BY\-SA 4.0 |
+| [How do I calculate the coefficient of determination, $R^2$, using the following data?](https://math.stackexchange.com/questions/2788461) | [Paul Thornton](https://math.stackexchange.com/users/563432) | 0 | False / none | CC BY\-SA 4.0 |
+| [Sequences of pairwise coprime numbers: trade\-off between growth rate and simplicity?](https://math.stackexchange.com/questions/3684860) | [Vincent](https://math.stackexchange.com/users/101420) | 3 | True / none | CC BY\-SA 4.0 |
+| [Can we modify Thomae's function such that it become differentiable at every irrational points?](https://math.stackexchange.com/questions/5159200) | [Satirtha Mondal](https://math.stackexchange.com/users/1793394) | 0 | True / none | CC BY\-SA 4.0 |
+| [Does trimming down the harmonic series in this way make it converge?](https://math.stackexchange.com/questions/5159239) | [user107952](https://math.stackexchange.com/users/107952) | 0 | False / none | CC BY\-SA 4.0 |
+| [natural deduction to prove surjectivity of function composition](https://math.stackexchange.com/questions/5159182) | [Penelope](https://math.stackexchange.com/users/319008) | 1 | True / none | CC BY\-SA 4.0 |
+| [Which is Bigger among $\(2^\{100\}\)\!$ and $2^\{100\!\}$?](https://math.stackexchange.com/questions/5159237) | [Ekaveera Gouribhatla](https://math.stackexchange.com/users/31458) | 2 | True / 5159238 | CC BY\-SA 4.0 |
+| [Every $w\\in \\Omega^2 \(V\)$ is decomposable if $\\operatorname\{dim\}\(V\) =3$](https://math.stackexchange.com/questions/4443610) | user775699 | 0 | True / none | CC BY\-SA 4.0 |
+| [how much can one residue class per prime overlap beyond the square\-root range?](https://mathoverflow.net/questions/520016) | [Oswin David](https://mathoverflow.net/users/606845) | 2 | False / none | CC BY\-SA 4.0 |
+| [Why does boundedness allow us to extract a weakly convergent subsequence in the Galerkin method?](https://math.stackexchange.com/questions/5159236) | [Tobi](https://math.stackexchange.com/users/1774877) | 0 | False / none | CC BY\-SA 4.0 |
+| [bounded\-multiplicity CRT packing for prime moduli near $\\sqrt\{x\}$](https://mathoverflow.net/questions/519997) | [Oswin David](https://mathoverflow.net/users/606845) | -2 | False / none | CC BY\-SA 4.0 |
+| [Is there a better way to define this set of sequences?](https://math.stackexchange.com/questions/5159234) | [abiessu](https://math.stackexchange.com/users/86846) | 0 | False / none | CC BY\-SA 4.0 |
+| [Bounding elementary symmetric polynomials away from zero](https://mathoverflow.net/questions/476077) | [Nathaniel Johnston](https://mathoverflow.net/users/11236) | 6 | False / none | CC BY\-SA 4.0 |
+| [Maximizing volume of convex polytopes with fixed total edge length](https://mathoverflow.net/questions/520015) | [Xiaolong Li](https://mathoverflow.net/users/600137) | 1 | False / none | CC BY\-SA 4.0 |
+| [How to solve for $\\boldsymbol\{\\theta\}$ in $\[A\]^\{\\theta\}x = b$ if $\\boldsymbol\{\[A\]\}$, $\\boldsymbol\{x\}$, and $\\boldsymbol\{b\}$ are known?](https://math.stackexchange.com/questions/4444232) | [Afnan Makhdoom](https://math.stackexchange.com/users/1054996) | 2 | False / none | CC BY\-SA 4.0 |
+| [Does randomly erasing half the power traces conceal the determinant?](https://mathoverflow.net/questions/520014) | [Tony Lee](https://mathoverflow.net/users/606776) | 0 | False / none | CC BY\-SA 4.0 |
 | [Find the maximum of the sum of two consecutive GCDs](https://math.stackexchange.com/questions/5159229) | [MathAddict](https://math.stackexchange.com/users/1785908) | 0 | False / none | CC BY\-SA 4.0 |
-| [Find the equation of the elliptic cylinder](https://math.stackexchange.com/questions/5159225) | [المجد لك يا جيسيكا](https://math.stackexchange.com/users/1711873) | 0 | False / none | CC BY\-SA 4.0 |
+| [Must a smooth map $S^3 \\to S^2$ lifting to an embedding in $S^2 \\times \\mathbb\{R\}^2$ be nullhomotopic?](https://math.stackexchange.com/questions/5154699) | [user582761](https://math.stackexchange.com/users/1766181) | 5 | True / 5157166 | CC BY\-SA 4.0 |
+| [How to plot the phase portrait of this system.](https://math.stackexchange.com/questions/3544586) | [Cloud](https://math.stackexchange.com/users/728663) | 0 | True / none | CC BY\-SA 4.0 |
+| [Is a bivariate normal distribution is only possible \(for rv $X$ and $Y$\) if $aX\+bY \\forall a,b \\in\\mathbb R$ is normal?](https://math.stackexchange.com/questions/3243646) | [Yandle](https://math.stackexchange.com/users/490687) | 0 | False / none | CC BY\-SA 4.0 |
+| [Is there a closed form for $\\sum\_\{n=p\+1\}^\\infty \\frac\{x^\{\\frac\{2n\+3\}\{2\} \}\}\{\(2 n\+3\) \\left\(1\+x^\{2 n\+3\}\\right\)\}$](https://math.stackexchange.com/questions/5159202) | [Claude Leibovici](https://math.stackexchange.com/users/82404) | 3 | True / none | CC BY\-SA 4.0 |
+| [Find the equation of the elliptic cylinder](https://math.stackexchange.com/questions/5159225) | [المجد لك يا جيسيكا](https://math.stackexchange.com/users/1711873) | 1 | True / 5159228 | CC BY\-SA 4.0 |
 | [Are the associated primes of a graded module homogeneous?](https://math.stackexchange.com/questions/2753365) | [Bubaya](https://math.stackexchange.com/users/309916) | 3 | False / none | CC BY\-SA 4.0 |
 | [Prove $\\frac\{4\}\{a^2\+a\+1\}\+\\frac\{3\}\{b^2\+b\+1\}\+\\frac\{5\}\{c^2\+c\+1\}\\ge 4$ for $ab\+2bc\+3ca\\le 6.$](https://math.stackexchange.com/questions/5159109) | [Anonymous](https://math.stackexchange.com/users/1597897) | 1 | True / 5159151 | CC BY\-SA 4.0 |
-| [Is a bivariate normal distribution is only possible \(for rv $X$ and $Y$\) if $aX\+bY \\forall a,b \\in R$ is normal?](https://math.stackexchange.com/questions/3243646) | [Yandle](https://math.stackexchange.com/users/490687) | 0 | False / none | CC BY\-SA 4.0 |
 | [Can I say that derivative is how much a curve bends at a particular point?](https://math.stackexchange.com/questions/5159218) | [Rober hapkin Jr](https://math.stackexchange.com/users/1752988) | 1 | True / none | CC BY\-SA 4.0 |
-| [What are the known implications of “There exists a Berkeley cardinal”?](https://mathoverflow.net/questions/379693) | [Master](https://mathoverflow.net/users/141402) | 10 | True / none | CC BY\-SA 4.0 |
+| [What are the known implications of “There exists a Berkeley cardinal”?](https://mathoverflow.net/questions/379693) | [Master](https://mathoverflow.net/users/141402) | 11 | True / none | CC BY\-SA 4.0 |
 | [A series of conjectures on $\\sum\_\{x=0\}^\{\(p\-1\)/2\}\(\\frac\{x^5\+cx^3\+dx\}p\)$ \(III\)](https://mathoverflow.net/questions/319259) | [Zhi\-Wei Sun](https://mathoverflow.net/users/124654) | 4 | True / none | CC BY\-SA 4.0 |
 | [Choiceless large cardinals and Woodin's Ultimate L](https://mathoverflow.net/questions/519970) | [Dmytro Taranovsky](https://mathoverflow.net/users/113213) | 9 | False / none | CC BY\-SA 4.0 |
 | [Requesting source of an Integration Bee question](https://math.stackexchange.com/questions/5159223) | [Tanish](https://math.stackexchange.com/users/1775510) | 3 | True / 5159224 | CC BY\-SA 4.0 |
-| [A common generalization of two exponential inequalities with sharp cubic bounds at the origin](https://math.stackexchange.com/questions/5159213) | [user582761](https://math.stackexchange.com/users/1766181) | 1 | False / none | CC BY\-SA 4.0 |
-| [What are "The Three Laws of Logic"?](https://mathoverflow.net/questions/520007) | [Matthew Albano](https://mathoverflow.net/users/513897) | 0 | True / none | CC BY\-SA 4.0 |
+| [A common generalization of two exponential inequalities with sharp cubic bounds at the origin](https://math.stackexchange.com/questions/5159213) | [user582761](https://math.stackexchange.com/users/1766181) | 3 | False / none | CC BY\-SA 4.0 |
+| [What are "The Three Laws of Logic"?](https://mathoverflow.net/questions/520007) | [Matthew Albano](https://mathoverflow.net/users/513897) | 0 | True / 520011 | CC BY\-SA 4.0 |
 | [Does Con\(ZF \+ Reinhardt\) really imply Con\(ZFC \+ I0\)?](https://mathoverflow.net/questions/237031) | [Tim Campion](https://mathoverflow.net/users/2362) | 26 | True / none | CC BY\-SA 4.0 |
-| [natural deduction to prove surjectivity of function composition](https://math.stackexchange.com/questions/5159182) | [Penelope](https://math.stackexchange.com/users/319008) | 1 | True / none | CC BY\-SA 4.0 |
 | [Sum of all primes below $n$ without listing all primes below $n$](https://mathoverflow.net/questions/394240) | [vlben](https://mathoverflow.net/users/256374) | 4 | True / none | CC BY\-SA 4.0 |
-| [Extract the equation of a paraboloid, the location of its vertex, and the rotation matrix attached to it](https://math.stackexchange.com/questions/5159196) | [المجد لك يا جيسيكا](https://math.stackexchange.com/users/1711873) | 0 | False / none | CC BY\-SA 4.0 |
 | [Find one solution to a new infinite family $a^4\+b^4\+c^4\+d^4 = \(a\+64b\+64c\+64d\)^4$?](https://mathoverflow.net/questions/515455) | [Vepir](https://mathoverflow.net/users/88524) | 15 | True / 515777 | CC BY\-SA 4.0 |
 | [Characteristic Exponent of Levy Process](https://math.stackexchange.com/questions/2363735) | [Vladimir Nabokov](https://math.stackexchange.com/users/89929) | 1 | False / none | CC BY\-SA 3.0 |
-| [Relativized collapse $\\mathrm\{P\}^G=\\mathrm\{NP\}^G$ for PSPACE\-complete oracles, and standard generalizations](https://mathoverflow.net/questions/519990) | [dfrancis](https://mathoverflow.net/users/606817) | -1 | True / none | CC BY\-SA 4.0 |
-| [Lagrangian: $\\min\_\{\\mathbf\{X\} \\in \\mathbb\{R\}^\{N \\times K\}\} \\left\\\|\\mathbf\{Y\}\-\\mathbf\{X\}\\right\\\|\_F^2$ s.t. $\\mathbf\{A\}\\mathbf\{X\} = \\mathbf\{B\}$](https://math.stackexchange.com/questions/3010352) | [user550103](https://math.stackexchange.com/users/550103) | 5 | True / none | CC BY\-SA 4.0 |
-| [Given a number, how to find the length of its binary representation?](https://math.stackexchange.com/questions/1508902) | [Ka Wa Yip](https://math.stackexchange.com/users/270317) | 5 | True / 1508909 | CC BY\-SA 4.0 |
-| [What is the explicit form of $k^\\mu p^\\mu$?](https://math.stackexchange.com/questions/2729122) | [Y2H](https://math.stackexchange.com/users/421513) | 1 | True / 2729148 | CC BY\-SA 4.0 |
-| [How to prove that if $\[T\]\_B$ is diagonal then there is a scalar $a$ such that $T\(v\)=av$?](https://math.stackexchange.com/questions/1246515) | [Ryan](https://math.stackexchange.com/users/233530) | 2 | True / none | CC BY\-SA 4.0 |
-| [Maximum and minimum area of the shadow of an ellipsoid on a plane due to uniform direction light](https://math.stackexchange.com/questions/5159111) | [المجد لك يا جيسيكا](https://math.stackexchange.com/users/1711873) | 1 | False / none | CC BY\-SA 4.0 |
-| [Every even perfect number proper divisor Congruent Number](https://math.stackexchange.com/questions/5151218) | [DURGA SHANKAR AAKODIA](https://math.stackexchange.com/users/1727554) | 0 | True / 5151225 | CC BY\-SA 4.0 |
-| [Hamilton cycles on a regular icosahedron](https://math.stackexchange.com/questions/5159212) | [PatL](https://math.stackexchange.com/users/1145317) | -4 | False / none | CC BY\-SA 4.0 |
-| [Solve $y''\-3y'\-4y=3\\mathit\{e\}^\{2t\}$ using variation of parameters formula.](https://math.stackexchange.com/questions/3470591) | user482939 | 2 | True / none | CC BY\-SA 4.0 |
-| [Does Nakayama Lemma imply Cayley\-Hamilton Theorem?](https://math.stackexchange.com/questions/1353170) | user158047 | 41 | True / 1353838 | CC BY\-SA 3.0 |
-| [Vector\-valued identity relating face\-area variations and edge midpoints?](https://math.stackexchange.com/questions/5142291) | [user582761](https://math.stackexchange.com/users/1766181) | 2 | False / none | CC BY\-SA 4.0 |
-| [Cardinality of Borel Sets](https://math.stackexchange.com/questions/694908) | [happymath](https://math.stackexchange.com/users/129901) | 3 | True / 694911 | CC BY\-SA 4.0 |
-| [A conjecture about LCM of consecutive composite integers](https://mathoverflow.net/questions/519996) | [MaximkaRpeka123](https://mathoverflow.net/users/561042) | 1 | True / none | CC BY\-SA 4.0 |
-| [Lill's method to solve quintic equation](https://math.stackexchange.com/questions/5159208) | [Mikhail Gaichenkov](https://math.stackexchange.com/users/89595) | 0 | False / none | CC BY\-SA 4.0 |
-| [Jacobian with right inverse](https://math.stackexchange.com/questions/2739850) | [user404332](https://math.stackexchange.com/users/404332) | 1 | False / none | CC BY\-SA 4.0 |
-| [Solving Inequality Exercises](https://math.stackexchange.com/questions/5159215) | [Chheang Chantria](https://math.stackexchange.com/users/1345613) | -6 | False / none | CC BY\-SA 4.0 |
-| [Amenable Banach algebra that shares an approximate diagonal with its subalgebra?](https://mathoverflow.net/questions/513142) | [Onur Oktay](https://mathoverflow.net/users/164350) | 3 | True / none | CC BY\-SA 4.0 |
-| [Find the vertex and angle of inclination of the axis of symmetry from the vertical of this parabola given its algebraic equation](https://math.stackexchange.com/questions/5159123) | [المجد لك يا جيسيكا](https://math.stackexchange.com/users/1711873) | 1 | True / none | CC BY\-SA 4.0 |
-| [What the heck is arithmetic tensor geometry?](https://mathoverflow.net/questions/519908) | [David White](https://mathoverflow.net/users/11540) | 42 | True / none | CC BY\-SA 4.0 |
-| [Is the Monster Group "rounder" than the cube \(in 196883D\)?](https://mathoverflow.net/questions/520004) | [JamesEadon](https://mathoverflow.net/users/152146) | 5 | False / none | CC BY\-SA 4.0 |
-| [Can a simple $AF$ algebra be determined by its underlying Lie algebra structure?](https://mathoverflow.net/questions/519859) | [Ali Taghavi](https://mathoverflow.net/users/36688) | 2 | False / none | CC BY\-SA 4.0 |
 
 ## Primary research blog feeds
 
