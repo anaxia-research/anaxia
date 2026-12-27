@@ -1,11 +1,11 @@
 {
-  "captured_at_utc": "2026-12-27T07:11:47.367785+00:00",
+  "captured_at_utc": "2026-12-27T19:44:35.614195+00:00",
   "repositories": [
     {
       "upstream": "leanprover-community/mathlib4",
       "path": "mathematics/mathlib4",
       "role": "formal mathematical library",
-      "commit": "a9967060a1cfb225fa8dcd032312a7a3a378cee7",
+      "commit": "edb16c160bec3b41b5417345b054a8d0cb069aec",
       "default_branch": "master"
     },
     {
@@ -19,7 +19,7 @@
       "upstream": "flintlib/flint",
       "path": "mathematics/flint",
       "role": "exact and rigorous arithmetic",
-      "commit": "8bc527284acdccee3724a7a9bd7b371f1c1fa176",
+      "commit": "a3fa7903be705bb7b54962c4e1940d8faab849ea",
       "default_branch": "main"
     },
     {
@@ -33,7 +33,7 @@
       "upstream": "creelie/eBLLM",
       "path": "engines/anaxia",
       "role": "construction engine and public research source catalogue",
-      "commit": "fe7a3141f70f145a08a3fd70c62203150d5d49a2",
+      "commit": "a416a497489f471dda5069d79148d268e6e3051a",
       "default_branch": "main"
     },
     {
