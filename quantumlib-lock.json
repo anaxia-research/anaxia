@@ -1,7 +1,7 @@
 {
   "organization": "quantumlib",
   "inventory_source": "https://api.github.com/orgs/quantumlib/repos?type=public&per_page=100",
-  "captured_at_utc": "2026-12-23T02:17:18.491368+00:00",
+  "captured_at_utc": "2026-12-29T01:52:12.008428+00:00",
   "repository_count": 17,
   "repositories": [
     {
@@ -131,7 +131,7 @@
       "clone_url": "https://github.com/quantumlib/qsim.git",
       "path": "quantumlib/qsim",
       "default_branch": "main",
-      "commit": "c5b60fd3ed452d3a95eba007ed4ea39fdce75b4e",
+      "commit": "1af7960170a950f11b989d43dcb71f22466a6dc5",
       "archived": false,
       "description": "Fast C++ and Python library for state-vector simulation of quantum circuits.",
       "license_spdx": "Apache-2.0"

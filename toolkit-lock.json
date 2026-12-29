@@ -1,25 +1,25 @@
 {
-  "captured_at_utc": "2026-12-28T17:46:16.835201+00:00",
+  "captured_at_utc": "2026-12-29T01:52:20.261870+00:00",
   "repositories": [
     {
       "upstream": "leanprover-community/mathlib4",
       "path": "mathematics/mathlib4",
       "role": "formal mathematical library",
-      "commit": "8925ce551b37bcbbcbae8d83fd7e2cbf1fed6f5f",
+      "commit": "c834897a7239da76b026a6646f6ac80dbcf0d908",
       "default_branch": "master"
     },
     {
       "upstream": "sympy/sympy",
       "path": "mathematics/sympy",
       "role": "symbolic algebra",
-      "commit": "5a9d56ac59b6f1eba5e26632e1a99fcbefbf9545",
+      "commit": "89b47922f0b55f33103fc4eb7e237367f2f5ca5c",
       "default_branch": "master"
     },
     {
       "upstream": "flintlib/flint",
       "path": "mathematics/flint",
       "role": "exact and rigorous arithmetic",
-      "commit": "37166dd2bf2ee15dd62b48ef89a8a440bdfc95e8",
+      "commit": "5738c2a285d091c05983a254abc7bfcf26d6ca95",
       "default_branch": "main"
     },
     {
@@ -33,7 +33,7 @@
       "upstream": "creelie/eBLLM",
       "path": "engines/anaxia",
       "role": "construction engine and public research source catalogue",
-      "commit": "ee35519af04603e9abfbb1e0d9d8e7e15a301cc9",
+      "commit": "9ab24ed68ddaeee81bf1a92bdac17ba2e8369d7e",
       "default_branch": "main"
     },
     {
@@ -49,7 +49,7 @@
       "upstream": "harmonic-ai/aristotle",
       "path": "engines/aristotle",
       "role": "optional hosted code-verification client; current API is not a pure-mathematics or Lean verification service",
-      "commit": "f0718f58a9e03462483ceb73069705e5d652ec05",
+      "commit": "c34afb49cea8db2053c38f0cfb31f5c9e6e4f431",
       "default_branch": "main",
       "license_note": "Proprietary Aristotle API terms, with MIT-licensed vendored tomli; source retained unmodified."
     },

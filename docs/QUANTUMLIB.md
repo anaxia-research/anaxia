@@ -31,7 +31,7 @@ On Windows, enabling `git config --global core.longpaths true` may help with lon
 | [OpenFermion-Psi4](https://github.com/quantumlib/OpenFermion-Psi4) | `quantumlib/OpenFermion-Psi4` | `eb037657d2db` | No | OpenFermion plugin to interface with the electronic structure package Psi4. |
 | [OpenFermion-PySCF](https://github.com/quantumlib/OpenFermion-PySCF) | `quantumlib/OpenFermion-PySCF` | `2b18c66ec048` | No | OpenFermion plugin to interface with the electronic structure package PySCF. |
 | [qchack-2021-challenge](https://github.com/quantumlib/qchack-2021-challenge) | `quantumlib/qchack-2021-challenge` | `80c227033c1a` | Yes | The <G\|oogl\|e> challenge for Quantum Coalition Hackathon 2021 |
-| [qsim](https://github.com/quantumlib/qsim) | `quantumlib/qsim` | `c5b60fd3ed45` | No | Fast C++ and Python library for state-vector simulation of quantum circuits. |
+| [qsim](https://github.com/quantumlib/qsim) | `quantumlib/qsim` | `1af7960170a9` | No | Fast C++ and Python library for state-vector simulation of quantum circuits. |
 | [Qualtran](https://github.com/quantumlib/Qualtran) | `quantumlib/Qualtran` | `f559b12af459` | No | Qᴜᴀʟᴛʀᴀɴ is a Python library for expressing and analyzing Fault Tolerant Quantum algorithms. |
 | [ReCirq](https://github.com/quantumlib/ReCirq) | `quantumlib/ReCirq` | `ccbc0b1ce06c` | No | Python modules for quantum computing applications and experiments using Cirq. Research using Cirq! |
 | [Stim](https://github.com/quantumlib/Stim) | `quantumlib/Stim` | `ffe0d043598e` | No | A fast stabilizer circuit library. |
