@@ -198,11 +198,11 @@ A scheduled workflow reads public repositories, arXiv, MathOverflow, Mathematics
 
 <!-- ANAXIA:RADAR:START -->
 
-**Public metadata capture · 2026\-12\-28T22:54:23\+00:00**
+**Public metadata capture · 2026\-12\-29T04:51:51\+00:00**
 
 | Repositories | Papers | Community questions | Blog posts | Review candidates | Sources refreshed |
 | ---: | ---: | ---: | ---: | ---: | ---: |
-| 548 | 108 | 80 | 16 | 10 | 10 |
+| 550 | 111 | 80 | 16 | 7 | 10 |
 
 Configured, bounded sources; candidate language and community answer flags do not establish that a conjecture is open or solved.
 
@@ -210,9 +210,9 @@ Coverage: 0 source(s) stale/unavailable; 9 source(s) reached a limit or reported
 
 **Latest review candidates**
 
-- [Boxicity and Threshold Dimension of Compressed Zero Divisor Graphs](https://arxiv.org/abs/2608.27381v2) — reported open candidate; review required.
-- [Diameter Bounds and Finiteness of Graphs from Local Intersection Data](https://arxiv.org/abs/2610.36620v3) — reported open candidate; review required.
-- [An explicit metric on $\\mathbb\{R\}^3$ with positive Ricci curvature and non\-proper Busemann functions](https://arxiv.org/abs/2612.41208v1) — reported open candidate; review required.
+- [The Riem invariant of closed four\-manifolds: values and maximal metrics](https://arxiv.org/abs/2612.42967v1) — reported open candidate; review required.
+- [On a Thom\-\-Sebastiani Theorem for Lefschetz Fibrations](https://arxiv.org/abs/2612.42855v1) — reported open candidate; review required.
+- [Time Asymmetry, Clairvoyance, and the Fundamental Limits of Optimal LLM Scheduling](https://arxiv.org/abs/2612.35423v2) — reported open candidate; review required.
 
 [Full research radar](docs/RESEARCH-RADAR.md) · [Machine-readable snapshot](data/research-radar.json)
 
