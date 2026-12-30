@@ -1,7 +1,7 @@
 {
   "organization": "quantumlib",
   "inventory_source": "https://api.github.com/orgs/quantumlib/repos?type=public&per_page=100",
-  "captured_at_utc": "2026-12-29T01:52:12.008428+00:00",
+  "captured_at_utc": "2026-12-30T06:20:34.269228+00:00",
   "repository_count": 17,
   "repositories": [
     {
@@ -131,7 +131,7 @@
       "clone_url": "https://github.com/quantumlib/qsim.git",
       "path": "quantumlib/qsim",
       "default_branch": "main",
-      "commit": "1af7960170a950f11b989d43dcb71f22466a6dc5",
+      "commit": "696c2f27b4726938ab3d7b43b67983eef923e267",
       "archived": false,
       "description": "Fast C++ and Python library for state-vector simulation of quantum circuits.",
       "license_spdx": "Apache-2.0"
@@ -155,7 +155,7 @@
       "clone_url": "https://github.com/quantumlib/ReCirq.git",
       "path": "quantumlib/ReCirq",
       "default_branch": "main",
-      "commit": "ccbc0b1ce06ccbbd04b4d4269d0d11844d44bae2",
+      "commit": "651ac175352eeb0ba1beced1a244789e1e7fac55",
       "archived": false,
       "description": "Python modules for quantum computing applications and experiments using Cirq. Research using Cirq!",
       "license_spdx": "Apache-2.0"
