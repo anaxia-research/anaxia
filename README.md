@@ -198,11 +198,11 @@ A scheduled workflow reads public repositories, arXiv, MathOverflow, Mathematics
 
 <!-- ANAXIA:RADAR:START -->
 
-**Public metadata capture · 2026\-12\-29T21:28:42\+00:00**
+**Public metadata capture · 2026\-12\-30T02:07:55\+00:00**
 
 | Repositories | Papers | Community questions | Blog posts | Review candidates | Sources refreshed |
 | ---: | ---: | ---: | ---: | ---: | ---: |
-| 545 | 107 | 80 | 16 | 12 | 10 |
+| 550 | 108 | 80 | 16 | 9 | 10 |
 
 Configured, bounded sources; candidate language and community answer flags do not establish that a conjecture is open or solved.
 
@@ -210,9 +210,9 @@ Coverage: 0 source(s) stale/unavailable; 9 source(s) reached a limit or reported
 
 **Latest review candidates**
 
-- [Connes\-Stormer Bernoulli shifts of same entropy are isomorphic](https://arxiv.org/abs/2612.17299v3) — reported open candidate; review required.
-- [Counterexamples to the relative Andrews\-Curtis conjecture](https://arxiv.org/abs/2612.45227v1) — reported open candidate; review required.
-- [Every pair of non\-classical systems is entangleable: Barker's conjecture in infinite dimensions](https://arxiv.org/abs/2612.45218v1) — reported open candidate; review required.
+- [A Covering Conjecture for the First Lee\-Yang Zero of the Ferromagnetic Ising Model](https://arxiv.org/abs/2612.02542v2) — reported open candidate; review required.
+- [On the Andruskiewitsch\-\-Schneider conjecture](https://arxiv.org/abs/2612.22198v2) — reported open candidate; review required.
+- [Uniqueness and classification of positive solutions to Choquard equations](https://arxiv.org/abs/2612.45646v1) — reported open candidate; review required.
 
 [Full research radar](docs/RESEARCH-RADAR.md) · [Machine-readable snapshot](data/research-radar.json)
 
