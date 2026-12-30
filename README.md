@@ -198,11 +198,11 @@ A scheduled workflow reads public repositories, arXiv, MathOverflow, Mathematics
 
 <!-- ANAXIA:RADAR:START -->
 
-**Public metadata capture · 2026\-12\-30T02:07:55\+00:00**
+**Public metadata capture · 2026\-12\-30T09:47:32\+00:00**
 
 | Repositories | Papers | Community questions | Blog posts | Review candidates | Sources refreshed |
 | ---: | ---: | ---: | ---: | ---: | ---: |
-| 550 | 108 | 80 | 16 | 9 | 10 |
+| 548 | 108 | 80 | 16 | 5 | 10 |
 
 Configured, bounded sources; candidate language and community answer flags do not establish that a conjecture is open or solved.
 
@@ -210,9 +210,9 @@ Coverage: 0 source(s) stale/unavailable; 9 source(s) reached a limit or reported
 
 **Latest review candidates**
 
-- [A Covering Conjecture for the First Lee\-Yang Zero of the Ferromagnetic Ising Model](https://arxiv.org/abs/2612.02542v2) — reported open candidate; review required.
-- [On the Andruskiewitsch\-\-Schneider conjecture](https://arxiv.org/abs/2612.22198v2) — reported open candidate; review required.
-- [Uniqueness and classification of positive solutions to Choquard equations](https://arxiv.org/abs/2612.45646v1) — reported open candidate; review required.
+- [Binary Rank of Tournaments and Biclique Partitions of Split Graphs](https://arxiv.org/abs/2604.05491v2) — reported open candidate; review required.
+- [Comparison Theorems for the Profile Curve Equation of Rotationally Symmetric Self\-Shrinkers](https://arxiv.org/abs/2606.20276v3) — reported open candidate; review required.
+- [Weighted odd\-cycle transversals and fractional colorings of planar graphs](https://arxiv.org/abs/2610.30719v2) — reported open candidate; review required.
 
 [Full research radar](docs/RESEARCH-RADAR.md) · [Machine-readable snapshot](data/research-radar.json)
 
