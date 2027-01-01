@@ -198,11 +198,11 @@ A scheduled workflow reads public repositories, arXiv, MathOverflow, Mathematics
 
 <!-- ANAXIA:RADAR:START -->
 
-**Public metadata capture · 2026\-12\-31T22:05:59\+00:00**
+**Public metadata capture · 2027\-01\-01T03:06:46\+00:00**
 
 | Repositories | Papers | Community questions | Blog posts | Review candidates | Sources refreshed |
 | ---: | ---: | ---: | ---: | ---: | ---: |
-| 546 | 104 | 80 | 16 | 6 | 10 |
+| 545 | 114 | 80 | 16 | 11 | 10 |
 
 Configured, bounded sources; candidate language and community answer flags do not establish that a conjecture is open or solved.
 
@@ -210,9 +210,9 @@ Coverage: 0 source(s) stale/unavailable; 9 source(s) reached a limit or reported
 
 **Latest review candidates**
 
-- [A Proof of Stanley's \\\(P\\\)\-Partition Conjecture](https://arxiv.org/abs/2612.49002v1) — reported open candidate; review required.
-- [Diameters of random plane maps](https://arxiv.org/abs/2612.48978v1) — reported open candidate; review required.
-- [Infinitely many counterexamples to Dujella's conjecture on integral points on the elliptic curve attached to a Diophantine triple](https://arxiv.org/abs/2608.22635v3) — reported open candidate; review required.
+- [Wilde's conjecture and applications](https://arxiv.org/abs/2612.50201v1) — reported open candidate; review required.
+- [Varshamov\-\-Tenengolts Codes Are Optimal up to an Exponentially Small Factor](https://arxiv.org/abs/2612.50189v1) — reported open candidate; review required.
+- [Disproof of Sun's Disjoint Cosets Conjecture and Eight Further Machine\-Verified Results on the Kourovka Notebook](https://arxiv.org/abs/2612.50106v1) — reported open candidate; review required.
 
 [Full research radar](docs/RESEARCH-RADAR.md) · [Machine-readable snapshot](data/research-radar.json)
 
