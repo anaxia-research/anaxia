@@ -1,7 +1,7 @@
 {
   "organization": "quantumlib",
   "inventory_source": "https://api.github.com/orgs/quantumlib/repos?type=public&per_page=100",
-  "captured_at_utc": "2026-12-30T06:20:34.269228+00:00",
+  "captured_at_utc": "2027-01-01T16:44:22.813165+00:00",
   "repository_count": 17,
   "repositories": [
     {
@@ -155,7 +155,7 @@
       "clone_url": "https://github.com/quantumlib/ReCirq.git",
       "path": "quantumlib/ReCirq",
       "default_branch": "main",
-      "commit": "651ac175352eeb0ba1beced1a244789e1e7fac55",
+      "commit": "ab73db5eebe9191491d92fed08def69d55663121",
       "archived": false,
       "description": "Python modules for quantum computing applications and experiments using Cirq. Research using Cirq!",
       "license_spdx": "Apache-2.0"
